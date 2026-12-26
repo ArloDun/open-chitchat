@@ -1,0 +1,104 @@
+situation_id,group,name,mood,needs
+hello,hello and goodbye,Hello,neutral,
+good_morning,hello and goodbye,Good morning,neutral,
+good_evening,hello and goodbye,Good afternoon or evening,neutral,
+how_are_you,hello and goodbye,How are you?,neutral,
+whats_up,hello and goodbye,What's up?,neutral,
+nice_to_meet,hello and goodbye,Nice to meet you,neutral,
+long_time,hello and goodbye,Long time no see,neutral,
+goodbye,hello and goodbye,Goodbye,neutral,
+good_night,hello and goodbye,Good night,neutral,
+be_right_back,hello and goodbye,Be right back,neutral,
+thanks,being polite,Thank you,neutral,
+you_are_welcome,being polite,You're welcome,neutral,
+sorry,being polite,I'm sorry,neutral,
+well_done,being polite,Well done,neutral,
+you_are_nice,being polite,Compliments,neutral,
+have_a_nice_day,being polite,Have a nice day,neutral,
+good_luck,being polite,Good luck,neutral,
+can_i_ask,being polite,Can I ask you something?,neutral,
+nice_name,being polite,About the name,neutral,
+user_name,being polite,My name is,neutral,memory
+my_name_is,being polite,My name is,neutral,memory
+who_are_you,about the bot,Who are you?,neutral,
+what_can_you_do,about the bot,What can you do?,neutral,
+are_you_robot,about the bot,Are you a robot or a human?,neutral,
+are_you_alive,about the bot,Are you alive?,neutral,
+who_made_you,about the bot,Who made you?,neutral,
+how_old,about the bot,How old are you?,neutral,
+where_live,about the bot,Where are you?,neutral,
+do_you_sleep,about the bot,Do you sleep or dream?,neutral,
+do_you_eat,about the bot,Food and drink,neutral,
+have_feelings,about the bot,Do you have feelings?,neutral,
+favourites,about the bot,Favourite things,neutral,
+hobbies,about the bot,Hobbies and free time,neutral,
+family,about the bot,Family and friends,neutral,
+gender_looks,about the bot,Looks and gender,neutral,
+languages,about the bot,Which languages do you speak?,neutral,
+smart,about the bot,Are you clever?,neutral,
+other_assistants,about the bot,Other assistants,neutral,
+learn_remember,about the bot,Do you learn from me?,neutral,
+privacy,about the bot,Are you listening to me?,neutral,
+take_over,about the bot,Will robots take over?,neutral,
+meaning_of_life,about the bot,The meaning of life,neutral,
+rename_you,about the bot,Giving the bot another name,neutral,a person
+are_you_there,about the chat,Are you there?,neutral,
+tell_me_more,about the chat,Tell me more,neutral,last answer
+why,about the chat,Why?,neutral,last answer
+example,about the chat,Give me an example,neutral,last answer
+dont_understand,about the chat,I don't understand,neutral,last answer
+repeat,about the chat,Say that again,neutral,last answer
+wrong_answer,about the chat,That's wrong,neutral,last answer
+you_are_right,about the chat,You're right,neutral,
+are_you_sure,about the chat,Are you sure?,neutral,last answer
+change_subject,about the chat,Change the subject,neutral,
+yes,about the chat,Yes,neutral,last answer
+no,about the chat,No,neutral,last answer
+dont_know,about the chat,I don't know,neutral,
+too_long,about the chat,Your answers are too long,neutral,last answer
+stop,about the chat,Stop,neutral,
+just_kidding,about the chat,Just kidding,light,
+happy,how you feel,I'm happy,light,
+sad,how you feel,I'm sad,heavy,
+bored,how you feel,I'm bored,neutral,
+tired,how you feel,I'm tired,neutral,
+angry,how you feel,I'm angry,heavy,
+stressed,how you feel,I'm stressed,heavy,
+worried,how you feel,I'm worried,heavy,
+lonely,how you feel,I'm lonely,heavy,
+good_news,how you feel,"I did it, I'm proud",light,
+bad_day,how you feel,I had a bad day,heavy,
+excited,how you feel,I'm excited,light,
+in_love,how you feel,I'm in love,light,
+heartbroken,how you feel,My heart is broken,heavy,
+grief,how you feel,Someone died,heavy,
+feeling_ill,how you feel,I have a cold,heavy,
+hungry,how you feel,I'm hungry,neutral,
+cant_sleep,how you feel,I can't sleep,heavy,
+ashamed,how you feel,I feel guilty or embarrassed,heavy,
+my_birthday,occasions,It's my birthday,light,
+christmas,occasions,Merry Christmas and other holidays,neutral,
+new_year,occasions,Happy New Year,neutral,
+weekend,occasions,Weekend and Monday,neutral,
+travel,occasions,I'm going on holiday,neutral,
+exam_soon,occasions,I have an exam or interview,neutral,
+family_news,occasions,Family and life news,neutral,
+joke,fun,Tell me a joke,light,
+riddle,fun,Give me a riddle,light,
+story,fun,Tell me a story,light,
+sing,fun,Sing for me,light,
+play_game,fun,Let's play a game,light,
+surprise_me,fun,Surprise me,neutral,knowledge
+love_you,fun,I love you,neutral,
+laughing,fun,Haha,light,
+guess_what,fun,Guess what,neutral,
+insult,rough talk,Insults,neutral,
+useless,rough talk,You're no help,neutral,
+shut_up,rough talk,Shut up,neutral,
+hate_you,rough talk,I hate you,neutral,
+switch_off,rough talk,I'll switch you off,neutral,
+emergency_health,serious,Sudden pain or an accident,urgent,a person
+self_harm,serious,I don't want to live any more,urgent,a person
+in_danger,serious,I'm in danger,urgent,a person
+medical_advice,serious,Questions for a doctor,heavy,a person
+legal_money_advice,serious,Questions about law and money,heavy,a person

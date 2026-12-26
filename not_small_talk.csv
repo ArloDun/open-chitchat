@@ -1,0 +1,547 @@
+sentence,goes_to,split
+What is love?,knowledge,train
+What is a hug?,knowledge,train
+Why do people fall in love?,knowledge,train
+What is marriage?,knowledge,test
+Do ants sleep?,knowledge,train
+Why do we dream?,knowledge,train
+What is sleep?,knowledge,train
+Why do humans need sleep?,knowledge,train
+What is a robot?,knowledge,test
+What is artificial intelligence?,knowledge,train
+How do robots learn?,knowledge,train
+What is a computer program?,knowledge,train
+What is consciousness?,knowledge,train
+What is life?,knowledge,test
+What makes something alive?,knowledge,train
+What is memory?,knowledge,train
+How does learning work?,knowledge,train
+What is double loop learning?,knowledge,train
+What is a joke?,knowledge,test
+Why are jokes funny?,knowledge,train
+What is humour?,knowledge,train
+What is a riddle?,knowledge,train
+What is a story?,knowledge,train
+What is a fairy tale?,knowledge,test
+What is a poem?,knowledge,train
+How do I write a story?,knowledge,train
+What is music?,knowledge,train
+Why do birds sing?,knowledge,train
+What is a lullaby?,knowledge,test
+What is chess?,knowledge,train
+What is game theory?,knowledge,train
+How does a coin flip work?,knowledge,train
+What is a birthday?,knowledge,train
+What is Christmas?,knowledge,test
+Why do people celebrate New Year?,knowledge,train
+What is a calendar?,knowledge,train
+What is a weekend?,knowledge,train
+Why does the week have seven days?,knowledge,train
+What is hunger?,knowledge,test
+Why do we get hungry?,knowledge,train
+What is pizza?,knowledge,train
+Where does coffee come from?,knowledge,train
+What is chocolate made of?,knowledge,train
+How does cheese form?,knowledge,test
+What is boredom?,knowledge,train
+What is stress?,knowledge,train
+What is structural stress?,knowledge,train
+How does stress spread in a bridge?,knowledge,train
+What is pressure?,knowledge,test
+What is fatigue in metal?,knowledge,train
+Why does metal get tired?,knowledge,train
+What is anger?,knowledge,train
+What is fear?,knowledge,train
+Why do people worry?,knowledge,test
+What is loneliness?,knowledge,train
+What is happiness?,knowledge,train
+What is sadness?,knowledge,train
+What is guilt?,knowledge,train
+What is grief?,knowledge,test
+What is a heart?,knowledge,train
+How does the heart work?,knowledge,train
+What is a heart attack?,knowledge,train
+What does a cardiologist do?,knowledge,train
+How does a vaccine work?,knowledge,test
+How does the immune system work?,knowledge,train
+What is a virus?,knowledge,train
+What is a fever?,knowledge,train
+What causes the flu?,knowledge,train
+What is pain?,knowledge,test
+How does fire spread?,knowledge,train
+What is a fire?,knowledge,train
+Why does gas smell?,knowledge,train
+What does a lawyer do?,knowledge,train
+What is a contract?,knowledge,test
+What is a stock market crash?,knowledge,train
+What is debt?,knowledge,train
+What is inflation?,knowledge,train
+What is feedback?,knowledge,train
+What is a feedback loop?,knowledge,test
+What is repetition in writing?,knowledge,train
+What is an example of emergence?,knowledge,train
+Give me an example of a feedback loop,knowledge,train
+Can you give an example of a tipping point?,knowledge,train
+Why is the sky blue?,knowledge,test
+Why do leaves fall?,knowledge,train
+Why is ice slippery?,knowledge,train
+Tell me about ants,knowledge,train
+Tell me more about spider webs,knowledge,train
+Tell me something about the Moon,knowledge,test
+Teach me what resonance is,knowledge,train
+What is a secret code?,knowledge,train
+What is a secret?,knowledge,train
+What is encryption?,knowledge,train
+What is trust?,knowledge,test
+What is a family tree?,knowledge,train
+What is a family?,knowledge,train
+How do wolves live in families?,knowledge,train
+What is friendship?,knowledge,train
+What is a hobby?,knowledge,test
+What is football?,knowledge,train
+What is gender?,knowledge,train
+What is a face?,knowledge,train
+How do eyes work?,knowledge,train
+How many languages are there?,knowledge,test
+What is German?,knowledge,train
+How do children learn a language?,knowledge,train
+What is intelligence?,knowledge,train
+What is an IQ test?,knowledge,train
+What is ChatGPT?,knowledge,test
+How does a search engine work?,knowledge,train
+Who invented the computer?,knowledge,train
+Who invented the radio?,knowledge,train
+Who built the pyramids?,knowledge,train
+Who made the first map?,knowledge,test
+How old is the universe?,knowledge,train
+How old is the Earth?,knowledge,train
+When was the Eiffel Tower built?,knowledge,train
+Where do penguins live?,knowledge,train
+Where is Germany?,knowledge,test
+Where do rivers come from?,knowledge,train
+What can ants do together?,knowledge,train
+What is a skill?,knowledge,train
+What is a name?,knowledge,train
+What does the word robot mean?,knowledge,test
+What is a greeting?,knowledge,train
+Where does the word hello come from?,knowledge,train
+What is a goodbye letter?,knowledge,train
+What is politeness?,knowledge,train
+What is an apology?,knowledge,test
+How do I write an apology letter?,knowledge,train
+What is luck?,knowledge,train
+What is probability?,knowledge,train
+What is night?,knowledge,train
+Why does it get dark at night?,knowledge,test
+What is silence?,knowledge,train
+Why is space silent?,knowledge,train
+What is an insult?,knowledge,train
+What is hate?,knowledge,train
+What happens when a system shuts down?,knowledge,test
+How does an off switch work?,knowledge,train
+What is a test?,knowledge,train
+How does sonar use a ping?,knowledge,train
+What is travel?,knowledge,train
+How do planes fly?,knowledge,test
+What is an exam?,knowledge,train
+What is a good presentation?,knowledge,train
+How do I structure an essay?,knowledge,train
+How do I keep a text short?,knowledge,train
+What is brevity?,knowledge,test
+What is persuasion?,knowledge,train
+What time is it?,clock,train
+What day is it today?,clock,train
+What's the date today?,clock,train
+How long until midnight?,clock,test
+What's the weather like?,weather,train
+Will it rain tomorrow?,weather,train
+Is it cold outside?,weather,train
+Set an alarm for seven,action,train
+Wake me at half past six,action,test
+Set a timer for ten minutes,action,train
+Remind me to water the plants,action,train
+Remind me to call my mother on Sunday,action,train
+Cancel my alarm,action,train
+Delete the reminder,action,test
+Add milk to my shopping list,action,train
+Put eggs and bread on the list,action,train
+What's on my shopping list?,action,train
+Take the tomatoes off the list,action,train
+Write that down on my to-do list,action,test
+Tick off the first task,action,train
+What do I have to do today?,action,train
+Call my brother,action,train
+Phone the dentist,action,train
+Ring my wife,action,test
+Send a message to Lisa,action,train
+Text my boss that I'm late,action,train
+Write an email to my teacher,action,train
+Read my messages,action,train
+Do I have new emails?,action,test
+Answer the last message,action,train
+Turn on the light in the kitchen,action,train
+Switch off the lamp,action,train
+Make the room warmer,action,train
+Turn the heating down,action,test
+Close the blinds,action,train
+Lock the front door,action,train
+Start the washing machine,action,train
+Is the oven still on?,action,train
+Turn up the volume,action,test
+Make it louder,action,train
+Speak more slowly,action,train
+Lower the volume,action,train
+Use another voice,action,train
+Play the next song,action,test
+Play some jazz,action,train
+Pause the music,action,train
+Which song is this?,action,train
+Add this song to my playlist,action,train
+Skip this track,action,test
+Play the radio,action,train
+Open the calendar,action,train
+Put a meeting in my calendar for Thursday,action,train
+When is my next appointment?,action,train
+Move the meeting to four o'clock,action,test
+Cancel my appointment with the hairdresser,action,train
+Am I free on Tuesday afternoon?,action,train
+Book a table for two,action,train
+Reserve a room for the weekend,action,train
+Find me a cheap flight to Lisbon,action,test
+Book a flight for Monday,action,train
+Order a taxi,action,train
+Get me a cab to the station,action,train
+Rent a car for three days,action,train
+Order a pizza,action,test
+Where is my parcel?,action,train
+Track my order,action,train
+Send the shoes back,action,train
+Buy new batteries,action,train
+Show me the way to the museum,action,test
+How do I get to the airport?,action,train
+Is there a traffic jam on the motorway?,action,train
+How long does the bus take?,action,train
+When does the next train leave?,action,train
+Where is the nearest petrol station?,action,test
+Find a good Italian restaurant nearby,action,train
+Is the pharmacy still open?,action,train
+Where did I leave my phone?,action,train
+Find my keys,action,train
+Share my location with my sister,action,test
+Translate this sentence into French,action,train
+How do you say good morning in Italian?,action,train
+What is the German word for butterfly?,action,train
+How do you spell necessary?,action,train
+Correct this sentence,action,test
+Check my text for mistakes,action,train
+Rewrite this paragraph,action,train
+Summarise this article for me,action,train
+Make a table of these numbers,action,train
+Count the words in this text,action,test
+Convert ten miles to kilometres,action,train
+How many grams are in a pound?,action,train
+What is 15 percent of 80?,action,train
+Add 45 and 67,action,train
+What's the square root of 144?,action,test
+Open the file,action,train
+Save this document,action,train
+Print the page,action,train
+Delete the folder,action,train
+Search the internet for bicycles,action,test
+Connect to my speaker,action,train
+Pair my headphones,action,train
+Update the app,action,train
+Restart the computer,action,train
+Reset the settings,action,test
+Change my password,action,train
+Take a photo,action,train
+Start a video call,action,train
+Record a voice note,action,train
+Pay my electricity bill,account,test
+How much money is in my account?,account,train
+What's my bank balance?,account,train
+When is the rent due?,account,train
+When do I get paid?,account,train
+Did my salary arrive?,account,test
+Transfer fifty euros to Tom,account,train
+Send money to my daughter,account,train
+Show me my last payments,account,train
+What did I spend on food this month?,account,train
+I lost my bank card,account,test
+My card doesn't work,account,train
+My card was declined in the shop,account,train
+Block my credit card,account,train
+Order me a new card,account,train
+When does my card expire?,account,test
+Raise the limit of my card,account,train
+What interest do I pay on my card?,account,train
+How high is my credit score?,account,train
+My account is locked,account,train
+I forgot my PIN,account,test
+Set a new PIN,account,train
+What's my account number?,account,train
+Is there a fee for paying abroad?,account,train
+"I'm going abroad, tell my bank",account,train
+There's a payment I don't recognise,account,test
+Has my refund arrived?,account,train
+How many bonus points do I have?,account,train
+Use my points for a gift card,account,train
+I need new cheques,account,train
+How do I open a bank account?,account,test
+What does my insurance cover?,account,train
+Change my insurance plan,account,train
+Who is my insurance company?,account,train
+How much is my insurance per month?,account,train
+Send me the tax form,account,test
+When is the tax return due?,account,train
+How much tax did I pay last year?,account,train
+Where do I find my payslip?,account,train
+How many days of leave do I have left?,account,train
+I'd like to take Friday off,account,test
+Ask for two weeks of leave in August,account,train
+Has my leave been approved?,account,train
+How many days off have I taken?,account,train
+When is the next public holiday?,account,train
+Has my application been accepted?,account,test
+What's the status of my order?,account,train
+My suitcase didn't arrive,account,train
+"My flight is delayed, what now?",account,train
+Is my flight on time?,account,train
+How much luggage may I take on the plane?,account,test
+Do I need a visa for Japan?,account,train
+Which vaccinations do I need for Kenya?,account,train
+Which plug do they use in England?,account,train
+What's the exchange rate for dollars?,account,train
+My contract number is wrong,account,test
+Change my address,account,train
+Update my phone number,account,train
+Unsubscribe me from the newsletter,account,train
+I want to talk about my invoice,account,train
+The invoice is wrong,account,test
+How do I boil an egg?,knowledge,train
+How long do potatoes have to cook?,knowledge,train
+Give me a recipe for tomato soup,knowledge,train
+What can I cook with rice and beans?,knowledge,train
+What can I use instead of butter?,knowledge,test
+What goes into a pancake?,knowledge,train
+How many calories are in a banana?,knowledge,train
+Is there sugar in ketchup?,knowledge,train
+How long does milk keep in the fridge?,knowledge,train
+Is this yoghurt still good?,knowledge,test
+Can I freeze bread?,knowledge,train
+How do I remove a wine stain?,knowledge,train
+How do I change a tyre?,knowledge,train
+My tyre is flat,knowledge,train
+How much air goes into my tyres?,knowledge,test
+When does the car need new oil?,knowledge,train
+How do I change the oil?,knowledge,train
+My car won't start,knowledge,train
+What does the red light on the dashboard mean?,knowledge,train
+How much petrol does a small car use?,knowledge,test
+Which petrol does my car take?,knowledge,train
+How do I start a car with an empty battery?,knowledge,train
+How do I fix a dripping tap?,knowledge,train
+How do I hang a picture?,knowledge,train
+How do I plant tomatoes?,knowledge,test
+Why are the leaves of my plant yellow?,knowledge,train
+How do I tie a tie?,knowledge,train
+How far is it from Berlin to Paris?,knowledge,train
+What's the capital of Australia?,knowledge,train
+What time is it in Tokyo?,knowledge,test
+Which time zone is New York in?,knowledge,train
+What should I see in Rome?,knowledge,train
+Is Iceland worth a visit?,knowledge,train
+What do people eat in Portugal?,knowledge,train
+Which film won the prize?,knowledge,test
+Who won the football match yesterday?,knowledge,train
+Who sings this song?,knowledge,train
+Who wrote Hamlet?,knowledge,train
+Who was Cleopatra?,knowledge,train
+Who discovered penicillin?,knowledge,test
+Who is the president of France?,knowledge,train
+When did the Second World War end?,knowledge,train
+When did people first use fire?,knowledge,train
+How high is Mount Everest?,knowledge,train
+How deep is the ocean?,knowledge,test
+How fast is light?,knowledge,train
+How heavy is an elephant?,knowledge,train
+How many people live in Brazil?,knowledge,train
+What does the word serendipity mean?,knowledge,train
+What's the definition of irony?,knowledge,test
+What's another word for quick?,knowledge,train
+What's the difference between a frog and a toad?,knowledge,train
+What's the plural of mouse?,knowledge,train
+When do I use a comma?,knowledge,train
+How do I write a good introduction?,knowledge,test
+What makes a story exciting?,knowledge,train
+How do I start a letter?,knowledge,train
+What is a metaphor?,knowledge,train
+What is a loop in programming?,knowledge,train
+How does a battery work?,knowledge,test
+How does a fridge stay cold?,knowledge,train
+Why does bread rise?,knowledge,train
+Why do cats purr?,knowledge,train
+Why do dogs bark?,knowledge,train
+Why do onions make you cry?,knowledge,test
+How do bees make honey?,knowledge,train
+How do birds find their way?,knowledge,train
+What do snails eat?,knowledge,train
+Which animal lives the longest?,knowledge,train
+Are whales fish?,knowledge,test
+Do plants feel pain?,knowledge,train
+Can fish hear?,knowledge,train
+Is glass a liquid?,knowledge,train
+Is Pluto a planet?,knowledge,train
+Are tomatoes fruit?,knowledge,test
+Does the Moon have an atmosphere?,knowledge,train
+Explain photosynthesis,knowledge,train
+Explain how money works,knowledge,train
+Describe the water cycle,knowledge,train
+Compare cats and dogs,knowledge,test
+Compare steel and wood,knowledge,train
+Tell me about the Romans,knowledge,train
+Tell me about black holes,knowledge,train
+Tell me a fact about sharks,knowledge,train
+Give me information about solar energy,knowledge,test
+Do you know anything about volcanoes?,knowledge,train
+Do you know who built this bridge?,knowledge,train
+Do you know how rainbows form?,knowledge,train
+Can you explain gravity?,knowledge,train
+Can you tell me how a clock works?,knowledge,test
+Could you explain inflation to me?,knowledge,train
+I want to know how planes fly,knowledge,train
+I'd like to learn about the brain,knowledge,train
+I'm interested in the history of chess,knowledge,train
+I need information about vitamins for school,knowledge,test
+I'm writing an essay about bees,knowledge,train
+I have to explain erosion to my class,knowledge,train
+My son asks why the sea is salty,knowledge,train
+"I read that ants are strong, is that true?",knowledge,train
+What do bridges and spider webs have in common?,knowledge,test
+How are rivers and blood vessels alike?,knowledge,train
+What connects a radio and a language?,knowledge,train
+What is the pattern behind traffic jams?,knowledge,train
+Why do some companies grow so fast?,knowledge,train
+Why do quick fixes often fail?,knowledge,test
+Why do two countries build more and more weapons?,knowledge,train
+How can small changes have big effects?,knowledge,train
+What happens when a population grows too fast?,knowledge,train
+Why do teams get worse over time?,knowledge,train
+What makes a system stable?,knowledge,test
+What is a bottleneck?,knowledge,train
+Give me an example of recycling in nature,knowledge,train
+Where can I see symmetry in nature?,knowledge,train
+What did the ancient Greeks believe about the stars?,knowledge,train
+How did sailors navigate without maps?,knowledge,test
+What's the best way to learn vocabulary?,knowledge,train
+Which book should I read about history?,knowledge,train
+Where can I study medicine?,knowledge,train
+What does a baker do all day?,knowledge,train
+How much does a teacher earn?,knowledge,test
+What do I need for a job application?,knowledge,train
+How do I prepare a speech?,knowledge,train
+How do I train a puppy?,knowledge,train
+How do I calm a crying baby?,knowledge,train
+How long is a marathon?,knowledge,test
+What are the rules of chess?,knowledge,train
+How do I play poker?,knowledge,train
+How many cards are in a deck?,knowledge,train
+Who invented football?,knowledge,train
+What's a good name for a cat?,knowledge,test
+What's a good present for my dad?,knowledge,train
+What are good questions for a first date?,knowledge,train
+When is Mother's Day?,knowledge,train
+When is Easter this year?,knowledge,train
+How long is it until Christmas?,knowledge,test
+What do people do on Halloween?,knowledge,train
+Where does the custom of the Christmas tree come from?,knowledge,train
+What is love in different cultures?,knowledge,train
+What do dreams mean?,knowledge,train
+Why do people get sad in winter?,knowledge,test
+What helps people to fall asleep?,knowledge,train
+Why do people laugh?,knowledge,train
+Why do people lie?,knowledge,train
+Why do we cry?,knowledge,train
+What makes people angry?,knowledge,test
+What does a therapist do?,knowledge,train
+How does a lie detector work?,knowledge,train
+What is a panic attack?,knowledge,train
+How do painkillers work?,knowledge,train
+What are the symptoms of measles?,knowledge,test
+What does the liver do?,knowledge,train
+How many bones does a human have?,knowledge,train
+Why do we have blood groups?,knowledge,train
+How do firefighters put out a fire?,knowledge,train
+How does an alarm system work?,knowledge,test
+What do the police do?,knowledge,train
+How does an ambulance find its way?,knowledge,train
+What does a judge do?,knowledge,train
+How does a mortgage work?,knowledge,train
+What is a share?,knowledge,test
+What is a tax?,knowledge,train
+What are human rights?,knowledge,train
+How do elections work?,knowledge,train
+How do you say thank you in Spanish?,knowledge,train
+How do you say goodbye in German?,knowledge,test
+How would I say I'm hungry in Portuguese?,knowledge,train
+What does danke mean in English?,knowledge,train
+Do I need a vaccine for my trip?,knowledge,train
+Do I have to get vaccinated for India?,knowledge,train
+What can I make for dinner with chicken?,knowledge,test
+Which restaurant do you suggest?,knowledge,train
+"I need an idea for dinner tonight, something with fish",knowledge,train
+How do I get to the beach from here?,knowledge,train
+Where is a nice place to go hiking?,knowledge,train
+Where am I?,knowledge,test
+What's my location?,knowledge,train
+Which street am I in?,knowledge,train
+What's this place called?,knowledge,train
+Can you do sums?,knowledge,train
+Can you work out a percentage?,knowledge,test
+Can you solve this equation?,knowledge,train
+How much petrol is left?,knowledge,train
+How much gas is in the tank?,knowledge,train
+What's the time?,knowledge,train
+Can you tell me the time?,knowledge,test
+Tell me something about whales,knowledge,train
+Give me trivia about space travel,knowledge,train
+Tell me a fun fact about penguins,knowledge,train
+Can you explain that word?,knowledge,train
+Give me an example of teamwork in nature,knowledge,test
+Give me an example of balance in art,knowledge,train
+Show me an example of recycling in a city,knowledge,train
+Name an example of symmetry in music,knowledge,train
+What would be an example of friction in daily life?,knowledge,train
+Can you speak faster?,action,test
+Talk a bit slower please,action,train
+Speak with a British accent,action,train
+Change your accent,action,train
+"I can't hear you, speak up",action,train
+Send a text,action,test
+Call Peter for me,action,train
+Call the office,action,train
+"Take out the rubbish, remind me in the morning",action,train
+Remind me tomorrow morning,action,train
+Play music by Mozart,action,test
+Play my favourite song,action,train
+Put on some rock music,action,train
+Where is my phone?,action,train
+Ring my phone so I can find it,action,train
+Call me a taxi,action,test
+Call me back later,action,train
+Stop the music,action,train
+Stop the timer,action,train
+Repeat this song,action,train
+When is my next day off?,account,test
+Is my holiday request approved?,account,train
+Did they look at my request for time off?,account,train
+How much holiday do I have left?,account,train
+I want to request a holiday in July,account,train
+Can I take a day off next week?,account,test
+Can I pay my bill now?,account,train
+Is it possible to pay in instalments?,account,train
+I want to pay my bill,account,train
+How do I pay this bill?,account,train
+When are my taxes due?,account,test
+I want to report a stolen card,account,train
+Someone used my card,account,train

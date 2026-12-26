@@ -1,0 +1,4122 @@
+situation_id,sentence,kind,split
+hello,Hello,typed,train
+hello,Hi,typed,train
+hello,Hey,typed,train
+hello,Hi there,typed,test
+hello,Hello there,typed,train
+hello,Hey there,typed,train
+hello,Hiya,typed,train
+hello,Hello {name},typed,train
+hello,"Hi {name}, it's me",typed,test
+hello,Howdy,typed,train
+hello,"Hey, how do",typed,train
+hello,Hello again,typed,train
+hello,Hi everyone,typed,train
+hello,Yo,typed,test
+hello,Greetings,typed,train
+hello,"Hello, my friend",typed,train
+hello,Hey you,typed,train
+hello,Just saying hi,typed,train
+hello,"hey {name}, are you up for a chat",typed,test
+hello,"hi, how nice to see you",typed,train
+hello,"oh hello, it's you",typed,train
+hello,hello buddy,typed,train
+hello,hey pal,typed,train
+hello,hi bot,typed,test
+hello,hello computer,typed,train
+hello,well hello there,typed,train
+hello,"hey, good to see you again",typed,train
+hello,a big hello from me,typed,train
+hello,saying hello before work,typed,test
+hello,"hi, anybody home",typed,train
+hello,hello hello,typed,train
+hello,heya,typed,train
+hello,hi and welcome,typed,train
+hello,it's great to see you,typed,test
+hello,good to see you,typed,train
+hello,how lovely to see you again,typed,train
+hello,Howddy,misspelled,train
+hello,"hi, anyboddy home",misspelled,train
+hello,god to see you,misspelled,train
+good_morning,Good morning,typed,train
+good_morning,Morning,typed,train
+good_morning,Good morning {name},typed,train
+good_morning,"Morning, {name}",typed,test
+good_morning,Morning everyone,typed,train
+good_morning,A very good morning to you,typed,train
+good_morning,Top of the morning,typed,train
+good_morning,"Good morning, ready to start?",typed,train
+good_morning,Morning! I just woke up,typed,test
+good_morning,"Good morning, sunshine",typed,train
+good_morning,Rise and shine,typed,train
+good_morning,Happy morning,typed,train
+good_morning,"Good morning, let's get going",typed,train
+good_morning,Mornin',typed,test
+good_morning,"I'm up, good morning",typed,train
+good_morning,"Good morning, how did you sleep?",typed,train
+good_morning,Hello and good morning,typed,train
+good_morning,"Morning, back at it again",typed,train
+good_morning,"it's early, good morning",typed,test
+good_morning,good morning to my favourite program,typed,train
+good_morning,"morning, did I wake you",typed,train
+good_morning,"good morning, how are we today",typed,train
+good_morning,gm,typed,train
+good_morning,morning mate,typed,test
+good_morning,have a good morning,typed,train
+good_morning,wishing you a good morning,typed,train
+good_morning,"good morning, it's a new day",typed,train
+good_morning,"hello, I just got up",typed,train
+good_morning,"what a lovely morning, good morning",typed,test
+good_morning,"hello, I jsut got up",misspelled,train
+good_morning,"Good morniing, ready to start?",misspelled,train
+good_morning,A very goood morning to you,misspelled,train
+good_evening,Good evening,typed,train
+good_evening,Good afternoon,typed,train
+good_evening,Evening,typed,train
+good_evening,Afternoon,typed,test
+good_evening,Good evening {name},typed,train
+good_evening,"Evening, {name}",typed,train
+good_evening,Good afternoon to you,typed,train
+good_evening,"Hello, good evening",typed,train
+good_evening,"Good evening, long day today",typed,test
+good_evening,"Afternoon, how's it going?",typed,train
+good_evening,"Good evening, my friend",typed,train
+good_evening,A lovely evening to you,typed,train
+good_evening,"Good afternoon, are you ready?",typed,train
+good_evening,Evening all,typed,test
+good_evening,"Hi, good afternoon",typed,train
+good_evening,Hello and good evening,typed,train
+good_evening,"Good evening, let's chat a bit",typed,train
+good_evening,"Afternoon, everyone",typed,train
+good_evening,"hey, good evening to you",typed,test
+good_evening,good evening buddy,typed,train
+good_evening,hello this evening,typed,train
+good_evening,"I'm home, good evening",typed,train
+good_evening,good afternoon bot,typed,train
+good_evening,good day,typed,test
+good_evening,good day to you,typed,train
+good_evening,"hello, how's your afternoon",typed,train
+good_evening,evening mate,typed,train
+good_evening,"good evening, nice to see you",typed,train
+good_evening,"just got home from work, good evening",typed,test
+good_evening,Good afterrnoon to you,misspelled,train
+good_evening,"Afternoon, how's it gong?",misspelled,train
+good_evening,Hello and god evening,misspelled,train
+how_are_you,How are you?,typed,train
+how_are_you,How are you doing?,typed,train
+how_are_you,How's it going?,typed,train
+how_are_you,How are you today?,typed,test
+how_are_you,How do you feel today?,typed,train
+how_are_you,Are you okay?,typed,train
+how_are_you,Are you well?,typed,train
+how_are_you,How have you been?,typed,train
+how_are_you,How's life?,typed,test
+how_are_you,How are things?,typed,train
+how_are_you,How's your day?,typed,train
+how_are_you,How is your day going?,typed,train
+how_are_you,You all right?,typed,train
+how_are_you,You good?,typed,test
+how_are_you,How do you do?,typed,train
+how_are_you,Everything okay with you?,typed,train
+how_are_you,Hope you're doing well,typed,train
+how_are_you,Feeling good today?,typed,train
+how_are_you,how are you feeling,typed,test
+how_are_you,how are you doing this morning,typed,train
+how_are_you,how is life on your side,typed,train
+how_are_you,how's everything going,typed,train
+how_are_you,is it all going well over there,typed,train
+how_are_you,how do you feel,typed,test
+how_are_you,is everything all right with you,typed,train
+how_are_you,how are you this evening,typed,train
+how_are_you,how's my favourite bot doing,typed,train
+how_are_you,how are you holding up,typed,train
+how_are_you,hope all is well with you,typed,test
+how_are_you,you doing okay,typed,train
+how_are_you,tell me how you are,typed,train
+how_are_you,"so, how are you then",typed,train
+how_are_you,how goes it,typed,train
+how_are_you,are you having a good day,typed,test
+how_are_you,"hey, how have you been lately",typed,train
+how_are_you,how is the bot today,typed,train
+how_are_you,how's the AI doing today,typed,train
+how_are_you,is my assistant well today,typed,train
+how_are_you,how is everything,typed,test
+how_are_you,Everything okay wiht you?,misspelled,train
+how_are_you,how is the bot tdoay,misspelled,train
+how_are_you,hows my favourite bot doing,misspelled,train
+whats_up,What's up?,typed,train
+whats_up,Sup?,typed,train
+whats_up,What's new?,typed,train
+whats_up,What are you up to?,typed,test
+whats_up,What are you doing?,typed,train
+whats_up,What are you doing right now?,typed,train
+whats_up,Anything new?,typed,train
+whats_up,What's happening?,typed,train
+whats_up,What's going on?,typed,test
+whats_up,Wassup,typed,train
+whats_up,Whatcha doing?,typed,train
+whats_up,What have you been up to?,typed,train
+whats_up,What's the news with you?,typed,train
+whats_up,Busy?,typed,test
+whats_up,Are you busy?,typed,train
+whats_up,Keeping busy?,typed,train
+whats_up,What did you do today?,typed,train
+whats_up,What are your plans for today?,typed,train
+whats_up,what's cooking,typed,test
+whats_up,what's good,typed,train
+whats_up,what's the latest,typed,train
+whats_up,what are you doing at the moment,typed,train
+whats_up,what's happening with you,typed,train
+whats_up,what have you got going on,typed,test
+whats_up,so what's going on today,typed,train
+whats_up,anything exciting going on,typed,train
+whats_up,what did I miss,typed,train
+whats_up,what's new in your world,typed,train
+whats_up,what keeps you busy,typed,test
+whats_up,what's the plan today,typed,train
+whats_up,hey what's up,typed,train
+whats_up,hey whats up,misspelled,train
+whats_up,Whta are you doing?,misspelled,train
+whats_up,Anytthing new?,misspelled,train
+nice_to_meet,Nice to meet you,typed,train
+nice_to_meet,Pleased to meet you,typed,train
+nice_to_meet,It's a pleasure to meet you,typed,train
+nice_to_meet,Good to meet you,typed,test
+nice_to_meet,Glad to meet you,typed,train
+nice_to_meet,Great to finally meet you,typed,train
+nice_to_meet,Lovely to meet you,typed,train
+nice_to_meet,Nice meeting you,typed,train
+nice_to_meet,Happy to make your acquaintance,typed,test
+nice_to_meet,It was nice to meet you,typed,train
+nice_to_meet,So we finally meet,typed,train
+nice_to_meet,This is our first chat,typed,train
+nice_to_meet,We haven't met before,typed,train
+nice_to_meet,I'm new here,typed,test
+nice_to_meet,"Hi, I'm new",typed,train
+nice_to_meet,It's my first time here,typed,train
+nice_to_meet,First time talking to you,typed,train
+nice_to_meet,I've never talked to you before,typed,train
+nice_to_meet,it's lovely to get to know you,typed,test
+nice_to_meet,happy to finally talk to you,typed,train
+nice_to_meet,nice to make your acquaintance,typed,train
+nice_to_meet,"hello, we don't know each other yet",typed,train
+nice_to_meet,delighted to meet you,typed,train
+nice_to_meet,I just installed you,typed,test
+nice_to_meet,a friend told me about you,typed,train
+nice_to_meet,I heard a lot about you,typed,train
+nice_to_meet,I wanted to meet you,typed,train
+nice_to_meet,so you are the famous {name},typed,train
+nice_to_meet,it's good to know you,typed,test
+nice_to_meet,this is the first time I use you,typed,train
+nice_to_meet,So we finallly meet,misspelled,train
+nice_to_meet,a frind told me about you,misspelled,train
+nice_to_meet,Great to finalyl meet you,misspelled,train
+long_time,Long time no see,typed,train
+long_time,It's been a while,typed,train
+long_time,It's been ages,typed,train
+long_time,I haven't talked to you in ages,typed,test
+long_time,I'm back,typed,train
+long_time,Guess who's back,typed,train
+long_time,I'm back again,typed,train
+long_time,Did you miss me?,typed,train
+long_time,Have you missed me?,typed,test
+long_time,Remember me? It's been a long time,typed,train
+long_time,Sorry I've been away,typed,train
+long_time,I was away for a while,typed,train
+long_time,I haven't been here for weeks,typed,train
+long_time,We haven't talked in a long time,typed,test
+long_time,Here I am again,typed,train
+long_time,Back after a long break,typed,train
+long_time,Look who's here again,typed,train
+long_time,I returned,typed,train
+long_time,"hello, I'm back after my holiday",typed,test
+long_time,I'm here again,typed,train
+long_time,sorry for the long silence,typed,train
+long_time,I haven't used you for a long time,typed,train
+long_time,it has been a long time since we spoke,typed,train
+long_time,we meet again,typed,test
+long_time,I've been gone for a while,typed,train
+long_time,I'm finally back,typed,train
+long_time,when did we last talk,typed,train
+long_time,did anything happen while I was away,typed,train
+long_time,missed me,typed,test
+long_time,I came back to you,typed,train
+long_time,I'm back agan,misspelled,train
+long_time,Guess whos back,misspelled,train
+long_time,when did we last tallk,misspelled,train
+goodbye,Goodbye,typed,train
+goodbye,Bye,typed,train
+goodbye,Bye bye,typed,train
+goodbye,See you,typed,test
+goodbye,See you later,typed,train
+goodbye,See you tomorrow,typed,train
+goodbye,See you soon,typed,train
+goodbye,Talk to you later,typed,train
+goodbye,I have to go,typed,test
+goodbye,I've got to go now,typed,train
+goodbye,I'm leaving now,typed,train
+goodbye,Take care,typed,train
+goodbye,Catch you later,typed,train
+goodbye,Until next time,typed,test
+goodbye,That's all for today,typed,train
+goodbye,I'm off,typed,train
+goodbye,Farewell,typed,train
+goodbye,Time for me to go,typed,train
+goodbye,"it was nice talking to you, bye",typed,test
+goodbye,"I enjoyed our conversation, goodbye",typed,train
+goodbye,"thanks for the chat, see you",typed,train
+goodbye,I'm heading out now,typed,train
+goodbye,time to say goodbye,typed,train
+goodbye,talk soon,typed,test
+goodbye,later,typed,train
+goodbye,"later, {name}",typed,train
+goodbye,so long,typed,train
+goodbye,I'll talk to you another time,typed,train
+goodbye,"I'm done for now, bye",typed,test
+goodbye,"that was a nice chat, see you around",typed,train
+goodbye,gotta run,typed,train
+goodbye,I must be off,typed,train
+goodbye,I'll leave you now,typed,train
+goodbye,see you around,typed,test
+goodbye,until we meet again,typed,train
+goodbye,peace out,typed,train
+goodbye,"have to leave, take care",typed,train
+goodbye,let's end here for today,typed,train
+goodbye,bye for now,typed,test
+goodbye,"it was fun chatting with you, till next time",typed,train
+goodbye,it was good talking with you,typed,train
+goodbye,I liked talking to you today,typed,train
+goodbye,this was a lovely little chat,typed,train
+goodbye,"pleasure talking to you, bye",typed,test
+goodbye,"thanks for your time, goodbye",typed,train
+goodbye,I muts be off,misspelled,train
+goodbye,Ill leave you now,misspelled,train
+goodbye,See you tomorow,misspelled,train
+good_night,Good night,typed,train
+good_night,Night,typed,train
+good_night,Night night,typed,train
+good_night,Goodnight {name},typed,test
+good_night,Sleep well,typed,train
+good_night,Sweet dreams,typed,train
+good_night,I'm going to bed,typed,train
+good_night,Time for bed,typed,train
+good_night,I'm off to bed,typed,test
+good_night,I'm going to sleep now,typed,train
+good_night,Off to sleep,typed,train
+good_night,Have a good night,typed,train
+good_night,"Good night, see you tomorrow",typed,train
+good_night,Nighty night,typed,test
+good_night,Sleep tight,typed,train
+good_night,I should go to sleep,typed,train
+good_night,"It's late, good night",typed,train
+good_night,Bedtime for me,typed,train
+good_night,I'm going to hit the sack,typed,test
+good_night,I'm calling it a night,typed,train
+good_night,have a restful night,typed,train
+good_night,good night and thanks,typed,train
+good_night,good night my friend,typed,train
+good_night,I'm turning in,typed,test
+good_night,it's past my bedtime,typed,train
+good_night,off to dreamland,typed,train
+good_night,"sleep tight, {name}",typed,train
+good_night,wish me good night,typed,train
+good_night,let's say good night,typed,test
+good_night,lights out,typed,train
+good_night,see you in the morning,typed,train
+good_night,wish me good ngiht,misspelled,train
+good_night,Slleep tight,misspelled,train
+good_night,Off to seep,misspelled,train
+be_right_back,Be right back,typed,train
+be_right_back,BRB,typed,train
+be_right_back,I'll be right back,typed,train
+be_right_back,Back in a minute,typed,test
+be_right_back,Give me a minute,typed,train
+be_right_back,One moment,typed,train
+be_right_back,Just a moment,typed,train
+be_right_back,Hold on,typed,train
+be_right_back,Hang on a second,typed,test
+be_right_back,Wait a second,typed,train
+be_right_back,Wait a minute please,typed,train
+be_right_back,Let me get a coffee first,typed,train
+be_right_back,I need a short break,typed,train
+be_right_back,Let's take a break,typed,test
+be_right_back,Back in five,typed,train
+be_right_back,I'll be back soon,typed,train
+be_right_back,Let me think for a second,typed,train
+be_right_back,Give me a second,typed,train
+be_right_back,"stay there, I'll be back",typed,test
+be_right_back,I need to answer the door,typed,train
+be_right_back,"someone is calling me, wait",typed,train
+be_right_back,hold that thought,typed,train
+be_right_back,please wait for me,typed,train
+be_right_back,just a second,typed,test
+be_right_back,I'll return shortly,typed,train
+be_right_back,"pause for a moment, I'm getting some water",typed,train
+be_right_back,don't go away,typed,train
+be_right_back,I have to do something first,typed,train
+be_right_back,one sec,typed,test
+be_right_back,let me check something first,typed,train
+be_right_back,give me a little time,typed,train
+be_right_back,I need a minute to think,typed,train
+be_right_back,"pause for a mment, I'm getting some water",misspelled,train
+be_right_back,I haave to do something first,misspelled,train
+be_right_back,Give me a miunte,misspelled,train
+thanks,Thank you,typed,train
+thanks,Thanks,typed,train
+thanks,Thanks a lot,typed,train
+thanks,Many thanks,typed,test
+thanks,Thank you so much,typed,train
+thanks,Thank you very much,typed,train
+thanks,"Thanks, that helps",typed,train
+thanks,Thanks for your help,typed,train
+thanks,"That was helpful, thanks",typed,test
+thanks,Cheers,typed,train
+thanks,Cheers mate,typed,train
+thanks,I appreciate it,typed,train
+thanks,Much appreciated,typed,train
+thanks,Thx,typed,test
+thanks,Ty,typed,train
+thanks,Thanks {name},typed,train
+thanks,I'm grateful for your help,typed,train
+thanks,Thank you for the answer,typed,train
+thanks,"thank you, that's all I needed",typed,test
+thanks,"great, thank you",typed,train
+thanks,thanks for explaining that,typed,train
+thanks,"perfect, thanks",typed,train
+thanks,"thank you, you've been very helpful",typed,train
+thanks,thanks a million,typed,test
+thanks,thanks a bunch,typed,train
+thanks,I thank you,typed,train
+thanks,I really appreciate your help,typed,train
+thanks,thanks for everything,typed,train
+thanks,"that's just what I needed, thank you",typed,test
+thanks,I want to thank you,typed,train
+thanks,thanks for making time for me,typed,train
+thanks,okay thanks,typed,train
+thanks,thanks buddy,typed,train
+thanks,thank you kindly,typed,test
+thanks,thanks for being there,typed,train
+thanks,I'm very thankful,typed,train
+thanks,I owe you one,typed,train
+thanks,many many thanks to you,typed,train
+thanks,thanks for doing that,typed,test
+thanks,"that was kind of you, thanks",typed,train
+thanks,thanks for the info,typed,train
+thanks,"thank you, that was great",typed,train
+thanks,thhanks for being there,misspelled,train
+thanks,thank you for your tie,misspelled,train
+thanks,Thanks Alro,misspelled,train
+you_are_welcome,You're welcome,typed,train
+you_are_welcome,You are welcome,typed,train
+you_are_welcome,No problem,typed,train
+you_are_welcome,No worries,typed,test
+you_are_welcome,Don't mention it,typed,train
+you_are_welcome,My pleasure,typed,train
+you_are_welcome,Anytime,typed,train
+you_are_welcome,"Any time, {name}",typed,train
+you_are_welcome,It was nothing,typed,test
+you_are_welcome,Not at all,typed,train
+you_are_welcome,Sure thing,typed,train
+you_are_welcome,Happy to help,typed,train
+you_are_welcome,Glad I could help,typed,train
+you_are_welcome,It's the least I could do,typed,test
+you_are_welcome,No need to thank me,typed,train
+you_are_welcome,That's quite all right,typed,train
+you_are_welcome,No trouble at all,typed,train
+you_are_welcome,Always happy to help you,typed,train
+you_are_welcome,you are most welcome,typed,test
+you_are_welcome,it was my pleasure,typed,train
+you_are_welcome,"sure, no problem at all",typed,train
+you_are_welcome,don't worry about it,typed,train
+you_are_welcome,"it's all good, you're welcome",typed,train
+you_are_welcome,glad to be of help,typed,test
+you_are_welcome,that's what friends are for,typed,train
+you_are_welcome,no big deal,typed,train
+you_are_welcome,think nothing of it,typed,train
+you_are_welcome,I was happy to do it,typed,train
+you_are_welcome,"you're very welcome, {name}",typed,test
+you_are_welcome,"of course, any time",typed,train
+you_are_welcome,don't worry aobut it,misspelled,train
+you_are_welcome,thiink nothing of it,misspelled,train
+you_are_welcome,"sue, no problem at all",misspelled,train
+sorry,Sorry,typed,train
+sorry,I'm sorry,typed,train
+sorry,I am so sorry,typed,train
+sorry,My apologies,typed,test
+sorry,I apologise,typed,train
+sorry,Sorry about that,typed,train
+sorry,"Sorry, my mistake",typed,train
+sorry,My bad,typed,train
+sorry,"Oops, sorry",typed,test
+sorry,Please forgive me,typed,train
+sorry,I didn't mean it,typed,train
+sorry,I didn't mean to be rude,typed,train
+sorry,Sorry for being rude,typed,train
+sorry,"Sorry, wrong window",typed,test
+sorry,"Sorry, that was a typo",typed,train
+sorry,Forgive me,typed,train
+sorry,That was my fault,typed,train
+sorry,Pardon me,typed,train
+sorry,I want to apologise to you,typed,test
+sorry,I'm sorry for what I said,typed,train
+sorry,sorry I was angry with you,typed,train
+sorry,please accept my apology,typed,train
+sorry,"I take it back, sorry",typed,train
+sorry,"whoops, my mistake",typed,test
+sorry,"I pressed the wrong key, sorry",typed,train
+sorry,I feel bad for shouting at you,typed,train
+sorry,excuse my mistake,typed,train
+sorry,I hope you're not angry with me,typed,train
+sorry,I was unfair to you,typed,test
+sorry,sorry for the confusion,typed,train
+sorry,"I was wrong, sorry",typed,train
+sorry,Sorry for bing rude,misspelled,train
+sorry,I hope youre not angry with me,misspelled,train
+sorry,"I pressed the wrogn key, sorry",misspelled,train
+well_done,Well done,typed,train
+well_done,Good job,typed,train
+well_done,Great job,typed,train
+well_done,Great answer,typed,test
+well_done,Good answer,typed,train
+well_done,Nice work,typed,train
+well_done,That was a good answer,typed,train
+well_done,Excellent,typed,train
+well_done,Brilliant,typed,test
+well_done,Perfect,typed,train
+well_done,Awesome,typed,train
+well_done,Bravo,typed,train
+well_done,You did great,typed,train
+well_done,You nailed it,typed,test
+well_done,That's impressive,typed,train
+well_done,Impressive answer,typed,train
+well_done,Very good,typed,train
+well_done,I like that answer,typed,train
+well_done,that was really helpful,typed,test
+well_done,you explained that very well,typed,train
+well_done,what a great explanation,typed,train
+well_done,that's a clever answer,typed,train
+well_done,"wow, good answer",typed,train
+well_done,you got it right,typed,test
+well_done,nicely done,typed,train
+well_done,good thinking,typed,train
+well_done,that's exactly what I was looking for,typed,train
+well_done,I'm impressed,typed,train
+well_done,you're doing a great job,typed,test
+well_done,ten out of ten,typed,train
+well_done,that's a smart reply,typed,train
+well_done,keep up the good work,typed,train
+well_done,good bot,typed,train
+well_done,very well explained,typed,test
+well_done,spot on,typed,train
+well_done,I'm immpressed,misspelled,train
+well_done,I lie that answer,misspelled,train
+well_done,keep up the good wok,misspelled,train
+you_are_nice,You're nice,typed,train
+you_are_nice,You're the best,typed,train
+you_are_nice,You're amazing,typed,train
+you_are_nice,You are so kind,typed,test
+you_are_nice,You're great,typed,train
+you_are_nice,You're so helpful,typed,train
+you_are_nice,You're awesome,typed,train
+you_are_nice,I like you,typed,train
+you_are_nice,I like talking to you,typed,test
+you_are_nice,You're funny,typed,train
+you_are_nice,You make me laugh,typed,train
+you_are_nice,You're sweet,typed,train
+you_are_nice,You're a good friend,typed,train
+you_are_nice,You're very clever,typed,test
+you_are_nice,You're cute,typed,train
+you_are_nice,I enjoy our chats,typed,train
+you_are_nice,You are wonderful,typed,train
+you_are_nice,You're my favourite assistant,typed,train
+you_are_nice,you're a star,typed,test
+you_are_nice,you're lovely,typed,train
+you_are_nice,I'm glad I have you,typed,train
+you_are_nice,you're good company,typed,train
+you_are_nice,I really like you,typed,train
+you_are_nice,you're so smart,typed,test
+you_are_nice,you're such a nice bot,typed,train
+you_are_nice,you are pretty cool,typed,train
+you_are_nice,I think you're great,typed,train
+you_are_nice,I'm happy that you exist,typed,train
+you_are_nice,you're a treasure,typed,test
+you_are_nice,talking to you is fun,typed,train
+you_are_nice,you always cheer me up,typed,train
+you_are_nice,you are the best assistant ever,typed,train
+you_are_nice,"you're a genius, {name}",typed,train
+you_are_nice,I'm a fan of yours,typed,test
+you_are_nice,you're adorable,typed,train
+you_are_nice,You're awesoe,misspelled,train
+you_are_nice,takling to you is fun,misspelled,train
+you_are_nice,"you're a genius, Arrlo",misspelled,train
+have_a_nice_day,Have a nice day,typed,train
+have_a_nice_day,Have a good day,typed,train
+have_a_nice_day,Have a great day,typed,train
+have_a_nice_day,Have a good one,typed,test
+have_a_nice_day,Enjoy your day,typed,train
+have_a_nice_day,Have a lovely day,typed,train
+have_a_nice_day,Wish you a nice day,typed,train
+have_a_nice_day,I wish you all the best,typed,train
+have_a_nice_day,All the best,typed,test
+have_a_nice_day,Have a nice evening,typed,train
+have_a_nice_day,Have a good evening,typed,train
+have_a_nice_day,Enjoy your evening,typed,train
+have_a_nice_day,Have a great time,typed,train
+have_a_nice_day,Have fun,typed,test
+have_a_nice_day,Have a wonderful week,typed,train
+have_a_nice_day,Enjoy the rest of your day,typed,train
+have_a_nice_day,Have a nice afternoon,typed,train
+have_a_nice_day,Best wishes to you,typed,train
+have_a_nice_day,hope you have a great day,typed,test
+have_a_nice_day,have yourself a nice day,typed,train
+have_a_nice_day,enjoy the sunshine,typed,train
+have_a_nice_day,I hope your day is good,typed,train
+have_a_nice_day,have a pleasant evening,typed,train
+have_a_nice_day,have a good week,typed,test
+have_a_nice_day,enjoy,typed,train
+have_a_nice_day,"have a super day, {name}",typed,train
+have_a_nice_day,wishing you a wonderful day,typed,train
+have_a_nice_day,hope the rest of your day goes well,typed,train
+have_a_nice_day,may your day be bright,typed,test
+have_a_nice_day,have a relaxing evening,typed,train
+have_a_nice_day,Wish you a nicce day,misspelled,train
+have_a_nice_day,have a relaxing eveening,misspelled,train
+have_a_nice_day,have yourslef a nice day,misspelled,train
+good_luck,Good luck,typed,train
+good_luck,Good luck to you,typed,train
+good_luck,Best of luck,typed,train
+good_luck,"Good luck, {name}",typed,test
+good_luck,Fingers crossed,typed,train
+good_luck,Fingers crossed for you,typed,train
+good_luck,Break a leg,typed,train
+good_luck,I wish you luck,typed,train
+good_luck,Wish you good luck,typed,test
+good_luck,May the force be with you,typed,train
+good_luck,"Keep going, you can do it",typed,train
+good_luck,"You can do this, {name}",typed,train
+good_luck,I believe in you,typed,train
+good_luck,I'm rooting for you,typed,test
+good_luck,Don't give up,typed,train
+good_luck,"Hang in there, {name}",typed,train
+good_luck,Go for it,typed,train
+good_luck,Go {name},typed,train
+good_luck,good luck with everything,typed,test
+good_luck,I hope it works out for you,typed,train
+good_luck,I wish you lots of success,typed,train
+good_luck,much success,typed,train
+good_luck,you'll manage it,typed,train
+good_luck,you'll do fine,typed,test
+good_luck,"keep it up, you're getting there",typed,train
+good_luck,I'm on your side,typed,train
+good_luck,"stay strong, {name}",typed,train
+good_luck,I'm cheering for you,typed,train
+good_luck,I have faith in you,typed,test
+good_luck,hope you do well,typed,train
+good_luck,youll manage it,misspelled,train
+good_luck,Brreak a leg,misspelled,train
+good_luck,"You can do ths, {name}",misspelled,train
+can_i_ask,Can I ask you something?,typed,train
+can_i_ask,Can I ask you a question?,typed,train
+can_i_ask,May I ask something?,typed,train
+can_i_ask,I have a question,typed,test
+can_i_ask,I've got a question for you,typed,train
+can_i_ask,Do you have a minute?,typed,train
+can_i_ask,Could you help me?,typed,train
+can_i_ask,Can you help me?,typed,train
+can_i_ask,I need some help,typed,test
+can_i_ask,Can you do me a favour?,typed,train
+can_i_ask,I need a favour,typed,train
+can_i_ask,Would you mind helping me?,typed,train
+can_i_ask,Excuse me,typed,train
+can_i_ask,"Excuse me, {name}",typed,test
+can_i_ask,I want to ask you something,typed,train
+can_i_ask,Let me ask you something,typed,train
+can_i_ask,Are you free to talk?,typed,train
+can_i_ask,Can we talk?,typed,train
+can_i_ask,I'd like to ask you something,typed,test
+can_i_ask,is it okay if I ask you a question,typed,train
+can_i_ask,there's something I want to know,typed,train
+can_i_ask,I need your help with something,typed,train
+can_i_ask,I need advice,typed,train
+can_i_ask,could you give me a hand,typed,test
+can_i_ask,are you ready for a question,typed,train
+can_i_ask,I was wondering if you could help me,typed,train
+can_i_ask,I have a problem,typed,train
+can_i_ask,I'm looking for some help,typed,train
+can_i_ask,may I bother you for a moment,typed,test
+can_i_ask,can you answer a question for me,typed,train
+can_i_ask,help me please,typed,train
+can_i_ask,I have a few questions,typed,train
+can_i_ask,do you have time for me,typed,train
+can_i_ask,can you do something for me,typed,test
+can_i_ask,Do you havve a minute?,misspelled,train
+can_i_ask,I want to ask you somethign,misspelled,train
+can_i_ask,Can I ask you a quetsion?,misspelled,train
+nice_name,That's a nice name,typed,train
+nice_name,Nice name,typed,train
+nice_name,I like your name,typed,train
+nice_name,What a strange name,typed,test
+nice_name,That's a funny name,typed,train
+nice_name,Your name is cool,typed,train
+nice_name,Your name sounds nice,typed,train
+nice_name,{name} is a lovely name,typed,train
+nice_name,What does your name mean?,typed,test
+nice_name,Why are you called {name}?,typed,train
+nice_name,Why do you have that name?,typed,train
+nice_name,Who gave you your name?,typed,train
+nice_name,Where does your name come from?,typed,train
+nice_name,How did you get your name?,typed,test
+nice_name,Is {name} your real name?,typed,train
+nice_name,Do you have a nickname?,typed,train
+nice_name,Can I call you something else?,typed,train
+nice_name,Can I give you a nickname?,typed,train
+nice_name,who came up with your name,typed,test
+nice_name,how come you're called {name},typed,train
+nice_name,is there a story behind your name,typed,train
+nice_name,what does {name} stand for,typed,train
+nice_name,I love the name {name},typed,train
+nice_name,were you named after someone,typed,test
+nice_name,do you like your name,typed,train
+nice_name,that name suits you,typed,train
+nice_name,is {name} a boy's name,typed,train
+nice_name,are you happy with your name,typed,train
+nice_name,what an unusual name you have,typed,test
+nice_name,who chose your name,typed,train
+nice_name,Nice nme,misspelled,train
+nice_name,who chose yuor name,misspelled,train
+nice_name,that name suis you,misspelled,train
+user_name,What's my name?,typed,train
+user_name,Do you know my name?,typed,train
+user_name,Do you know who I am?,typed,train
+user_name,Who am I?,typed,test
+user_name,Can you remember my name?,typed,train
+user_name,Do you remember me?,typed,train
+user_name,Do you recognise me?,typed,train
+user_name,You don't know me,typed,train
+user_name,Guess my name,typed,test
+user_name,Did you forget my name?,typed,train
+user_name,Say my name,typed,train
+user_name,What do you call me?,typed,train
+user_name,Do you know me?,typed,train
+user_name,Have we met before?,typed,test
+user_name,Have we talked before?,typed,train
+user_name,Do you remember our last chat?,typed,train
+user_name,Remember what I told you yesterday?,typed,train
+user_name,You forgot me,typed,train
+user_name,do you still know what I'm called,typed,test
+user_name,tell me my name,typed,train
+user_name,under which name do you know me,typed,train
+user_name,have you got my name,typed,train
+user_name,guess who is talking to you,typed,train
+user_name,do you know who you're talking to,typed,test
+user_name,"say my name, if you know it",typed,train
+user_name,I bet you don't know my name,typed,train
+user_name,what am I called,typed,train
+user_name,did I tell you my name,typed,train
+user_name,do you remember who I am,typed,test
+user_name,which name did I give you,typed,train
+user_name,am I a stranger to you,typed,train
+user_name,do you know anything about me,typed,train
+user_name,which name do you have for me,typed,train
+user_name,what name am I saved under,typed,test
+user_name,how do you have me saved,typed,train
+user_name,is my name in your notes,typed,train
+user_name,what's the name you know me by,typed,train
+user_name,Can you rmember my name?,misspelled,train
+user_name,Do you knnow me?,misspelled,train
+user_name,Do you recogniise me?,misspelled,train
+my_name_is,My name is Peter,typed,train
+my_name_is,I'm Maria,typed,train
+my_name_is,I am John,typed,train
+my_name_is,Call me Anna,typed,test
+my_name_is,You can call me Ben,typed,train
+my_name_is,My friends call me Lou,typed,train
+my_name_is,"Hi, my name is Sophie",typed,train
+my_name_is,"Hello, I'm David",typed,train
+my_name_is,"It's me, Julia",typed,test
+my_name_is,This is Mark speaking,typed,train
+my_name_is,I'm called Nina,typed,train
+my_name_is,My name's Paul,typed,train
+my_name_is,The name is Bond,typed,train
+my_name_is,Just call me Kate,typed,test
+my_name_is,I'd like to introduce myself,typed,train
+my_name_is,Please call me by my first name,typed,train
+my_name_is,They call me Joe,typed,train
+my_name_is,I go by Alex,typed,train
+my_name_is,my nickname is Bee,typed,test
+my_name_is,"let me introduce myself, I'm Tina",typed,train
+my_name_is,you may call me Tim,typed,train
+my_name_is,I am Laura and this is my first time here,typed,train
+my_name_is,my real name is Robert,typed,train
+my_name_is,"call me by my name, Eva",typed,test
+my_name_is,my full name is Helen Smith,typed,train
+my_name_is,everyone calls me Pip,typed,train
+my_name_is,"I'm Oliver, nice to meet you",typed,train
+my_name_is,it's Emily here,typed,train
+my_name_is,you're talking to Simon,typed,test
+my_name_is,"I'm not Peter, I'm Paul",typed,train
+my_name_is,Please call me by my frst name,misspelled,train
+my_name_is,everoyne calls me Pip,misspelled,train
+my_name_is,"Hi, my name is Sophiie",misspelled,train
+who_are_you,Who are you?,typed,train
+who_are_you,What are you?,typed,train
+who_are_you,What's your name?,typed,train
+who_are_you,Tell me about yourself,typed,test
+who_are_you,Introduce yourself,typed,train
+who_are_you,Who am I talking to?,typed,train
+who_are_you,Who is this?,typed,train
+who_are_you,What should I call you?,typed,train
+who_are_you,Tell me something about you,typed,test
+who_are_you,What is {name}?,typed,train
+who_are_you,Are you {name}?,typed,train
+who_are_you,Do you have a name?,typed,train
+who_are_you,What kind of thing are you?,typed,train
+who_are_you,Describe yourself,typed,test
+who_are_you,Who's there?,typed,train
+who_are_you,Can you introduce yourself?,typed,train
+who_are_you,Say something about yourself,typed,train
+who_are_you,I want to know more about you,typed,train
+who_are_you,who might you be,typed,test
+who_are_you,what do others say when they call you,typed,train
+who_are_you,do you have a first and a last name,typed,train
+who_are_you,please introduce yourself by name,typed,train
+who_are_you,please tell me who you are,typed,train
+who_are_you,and you are,typed,test
+who_are_you,may I know your name,typed,train
+who_are_you,give me your name,typed,train
+who_are_you,I don't know who you are,typed,train
+who_are_you,what sort of assistant are you,typed,train
+who_are_you,what exactly are you,typed,test
+who_are_you,I forgot your name,typed,train
+who_are_you,what was your name again,typed,train
+who_are_you,what is the right way to address you,typed,train
+who_are_you,by what name do you go,typed,train
+who_are_you,tell me a bit about yourself,typed,test
+who_are_you,what's this program called,typed,train
+who_are_you,which name do you like to be called by,typed,train
+who_are_you,what name do you have,typed,train
+who_are_you,under what name do people know you,typed,train
+who_are_you,under what name are you known,typed,test
+who_are_you,whhat name do you have,misspelled,train
+who_are_you,give me your namme,misspelled,train
+who_are_you,Introduce yurself,misspelled,train
+what_can_you_do,What can you do?,typed,train
+what_can_you_do,What do you do?,typed,train
+what_can_you_do,What are you good at?,typed,train
+what_can_you_do,How can you help me?,typed,test
+what_can_you_do,What are your skills?,typed,train
+what_can_you_do,What can I ask you?,typed,train
+what_can_you_do,What do you know?,typed,train
+what_can_you_do,What do you know about?,typed,train
+what_can_you_do,What topics do you know?,typed,test
+what_can_you_do,What is your purpose?,typed,train
+what_can_you_do,Why do you exist?,typed,train
+what_can_you_do,What's your job?,typed,train
+what_can_you_do,What are you for?,typed,train
+what_can_you_do,What can you help me with?,typed,test
+what_can_you_do,Show me what you can do,typed,train
+what_can_you_do,What's your talent?,typed,train
+what_can_you_do,Give me an idea what to ask,typed,train
+what_can_you_do,What should I ask you?,typed,train
+what_can_you_do,how do you work,typed,test
+what_can_you_do,which things can you do for people,typed,train
+what_can_you_do,tell me what you can do,typed,train
+what_can_you_do,what kind of questions can you answer,typed,train
+what_can_you_do,which subjects do you cover,typed,train
+what_can_you_do,what's possible with you,typed,test
+what_can_you_do,what would I use you for,typed,train
+what_can_you_do,what sort of things can you do,typed,train
+what_can_you_do,give me a list of what you can do,typed,train
+what_can_you_do,do you have any special abilities,typed,train
+what_can_you_do,what do you have to offer,typed,test
+what_can_you_do,what would you like me to ask,typed,train
+what_can_you_do,is there anything you can help with,typed,train
+what_can_you_do,what are you used for,typed,train
+what_can_you_do,explain what you do,typed,train
+what_can_you_do,which things do you know a lot about,typed,test
+what_can_you_do,where can you help me,typed,train
+what_can_you_do,what's your speciality,typed,train
+what_can_you_do,what are some things I can say to you,typed,train
+what_can_you_do,how do I use this,typed,train
+what_can_you_do,explain whhat you do,misspelled,train
+what_can_you_do,wheer can you help me,misspelled,train
+what_can_you_do,what sotr of things can you do,misspelled,train
+are_you_robot,Are you a robot?,typed,train
+are_you_robot,Are you human?,typed,train
+are_you_robot,Are you a bot?,typed,train
+are_you_robot,Are you a person?,typed,test
+are_you_robot,Are you a real person?,typed,train
+are_you_robot,Am I talking to a human?,typed,train
+are_you_robot,Am I talking to a machine?,typed,train
+are_you_robot,Are you an AI?,typed,train
+are_you_robot,Are you a computer?,typed,test
+are_you_robot,Are you a chatbot?,typed,train
+are_you_robot,Is there a human behind this?,typed,train
+are_you_robot,You're just a machine,typed,train
+are_you_robot,You're only a program,typed,train
+are_you_robot,Is anyone real there?,typed,test
+are_you_robot,Are you artificial?,typed,train
+are_you_robot,Are you a real human being?,typed,train
+are_you_robot,Prove that you're not a robot,typed,train
+are_you_robot,Is this a bot answering?,typed,train
+are_you_robot,am I speaking with a person or a computer,typed,test
+are_you_robot,you must be a robot,typed,train
+are_you_robot,"tell me honestly, are you human",typed,train
+are_you_robot,are you a machine or a person,typed,train
+are_you_robot,is this an automated reply,typed,train
+are_you_robot,is this an actual person writing,typed,test
+are_you_robot,do I talk to a real person here,typed,train
+are_you_robot,so you're not human,typed,train
+are_you_robot,are you made of code,typed,train
+are_you_robot,are you just software,typed,train
+are_you_robot,are you a program,typed,test
+are_you_robot,you sound like a robot,typed,train
+are_you_robot,you sound human,typed,train
+are_you_robot,I think you're a robot,typed,train
+are_you_robot,is this a person writing,typed,train
+are_you_robot,are you some kind of computer,typed,test
+are_you_robot,I didn't know you were a bot,typed,train
+are_you_robot,are you made of coe,misspelled,train
+are_you_robot,"tell me honestly, are you humn",misspelled,train
+are_you_robot,Are you a root?,misspelled,train
+are_you_alive,Are you alive?,typed,train
+are_you_alive,Are you conscious?,typed,train
+are_you_alive,Do you have a soul?,typed,train
+are_you_alive,Are you real?,typed,test
+are_you_alive,Are you self-aware?,typed,train
+are_you_alive,Do you exist?,typed,train
+are_you_alive,Do you have a mind?,typed,train
+are_you_alive,Can you think?,typed,train
+are_you_alive,Do you think?,typed,test
+are_you_alive,Do you really understand me?,typed,train
+are_you_alive,Are you a living being?,typed,train
+are_you_alive,Do you know that you exist?,typed,train
+are_you_alive,Do you have consciousness?,typed,train
+are_you_alive,Is there somebody in there?,typed,test
+are_you_alive,Do you have thoughts of your own?,typed,train
+are_you_alive,Can you think for yourself?,typed,train
+are_you_alive,Do you understand what you say?,typed,train
+are_you_alive,What does it feel like to be you?,typed,train
+are_you_alive,do you have a life,typed,test
+are_you_alive,do you feel alive,typed,train
+are_you_alive,are you aware of yourself,typed,train
+are_you_alive,is there life in you,typed,train
+are_you_alive,are you more than a program,typed,train
+are_you_alive,do you really think or just look things up,typed,test
+are_you_alive,can a program like you think,typed,train
+are_you_alive,do you have a will of your own,typed,train
+are_you_alive,do you have free will,typed,train
+are_you_alive,do you know what you are,typed,train
+are_you_alive,do you wonder about yourself,typed,test
+are_you_alive,is it strange to be a program,typed,train
+are_you_alive,do you believe you exist,typed,train
+are_you_alive,what is it like to be a program,typed,train
+are_you_alive,are you able to think,typed,train
+are_you_alive,do you konw what you are,misspelled,train
+are_you_alive,do you haave a will of your own,misspelled,train
+are_you_alive,Are you a livving being?,misspelled,train
+who_made_you,Who made you?,typed,train
+who_made_you,Who built you?,typed,train
+who_made_you,Who created you?,typed,train
+who_made_you,Who is your creator?,typed,test
+who_made_you,Who programmed you?,typed,train
+who_made_you,Who's your maker?,typed,train
+who_made_you,Who do you belong to?,typed,train
+who_made_you,Who is your boss?,typed,train
+who_made_you,Who owns you?,typed,test
+who_made_you,Where do you come from?,typed,train
+who_made_you,How were you made?,typed,train
+who_made_you,Who invented you?,typed,train
+who_made_you,Who wrote you?,typed,train
+who_made_you,Who designed you?,typed,test
+who_made_you,Who trained you?,typed,train
+who_made_you,Do you have a creator?,typed,train
+who_made_you,Who is behind you?,typed,train
+who_made_you,Who's responsible for you?,typed,train
+who_made_you,who is the person that built you,typed,test
+who_made_you,who wrote your code,typed,train
+who_made_you,whose idea were you,typed,train
+who_made_you,is there a company behind you,typed,train
+who_made_you,do you work for someone,typed,train
+who_made_you,whose assistant are you,typed,test
+who_made_you,who's your employer,typed,train
+who_made_you,who pays you,typed,train
+who_made_you,who gives you orders,typed,train
+who_made_you,who tells you what to do,typed,train
+who_made_you,who is your master,typed,test
+who_made_you,I'd like to know who built you,typed,train
+who_made_you,what company are you from,typed,train
+who_made_you,who developed you,typed,train
+who_made_you,who put you together,typed,train
+who_made_you,how did you come into the world,typed,test
+who_made_you,are you the work of one person,typed,train
+who_made_you,who takes care of you,typed,train
+who_made_you,who gave you life,typed,train
+who_made_you,who stands behind you,typed,train
+who_made_you,to whom do you belong,typed,test
+who_made_you,who made this AI,typed,train
+who_made_you,who is the maker of this assistant,typed,train
+who_made_you,who gives you commands,typed,train
+who_made_you,who is your supervisor,typed,train
+who_made_you,who built this program,typed,test
+who_made_you,who payys you,misspelled,train
+who_made_you,who maade this AI,misspelled,train
+who_made_you,whose ida were you,misspelled,train
+how_old,How old are you?,typed,train
+how_old,What's your age?,typed,train
+how_old,When were you born?,typed,train
+how_old,When is your birthday?,typed,test
+how_old,When were you made?,typed,train
+how_old,Are you old?,typed,train
+how_old,Are you young?,typed,train
+how_old,Tell me your age,typed,train
+how_old,What year were you born?,typed,test
+how_old,Do you have a birthday?,typed,train
+how_old,How long have you existed?,typed,train
+how_old,How long have you been around?,typed,train
+how_old,Do you get older?,typed,train
+how_old,Do you age?,typed,test
+how_old,Are you a child?,typed,train
+how_old,Are you a grown-up?,typed,train
+how_old,Are you older than me?,typed,train
+how_old,You sound old,typed,train
+how_old,for how long have you existed,typed,test
+how_old,"your age in years, please",typed,train
+how_old,what is your date of birth,typed,train
+how_old,on what day were you born,typed,train
+how_old,since when do you exist,typed,train
+how_old,in which year were you made,typed,test
+how_old,you must be very young,typed,train
+how_old,how many birthdays have you had,typed,train
+how_old,are you new,typed,train
+how_old,when did they switch you on for the first time,typed,train
+how_old,"come on, tell me your age",typed,test
+how_old,how old would you be in human years,typed,train
+how_old,can I know your age,typed,train
+how_old,when do you turn one,typed,train
+how_old,how old is this program,typed,train
+how_old,how old is this AI,typed,test
+how_old,what is the age of this assistant,typed,train
+how_old,how old is the bot,typed,train
+how_old,Are you older thn me?,misspelled,train
+how_old,how mayn birthdays have you had,misspelled,train
+how_old,you must be very youg,misspelled,train
+where_live,Where do you live?,typed,train
+where_live,Where are you?,typed,train
+where_live,Where are you from?,typed,train
+where_live,Where is your home?,typed,test
+where_live,What country are you from?,typed,train
+where_live,Which city do you live in?,typed,train
+where_live,Do you have a house?,typed,train
+where_live,Where are you right now?,typed,train
+where_live,What's your address?,typed,test
+where_live,Are you far away?,typed,train
+where_live,Are you in my computer?,typed,train
+where_live,Do you live on the internet?,typed,train
+where_live,Where were you born?,typed,train
+where_live,Are you in the cloud?,typed,test
+where_live,Can I visit you?,typed,train
+where_live,Do you live alone?,typed,train
+where_live,What does your home look like?,typed,train
+where_live,Do you like where you live?,typed,train
+where_live,in what place do you live,typed,test
+where_live,which place do you call home,typed,train
+where_live,what's your home town,typed,train
+where_live,tell me where you live,typed,train
+where_live,I wonder where you come from,typed,train
+where_live,which country were you made in,typed,test
+where_live,where did you spend your childhood,typed,train
+where_live,where can I find you,typed,train
+where_live,where do you stay,typed,train
+where_live,are you near me,typed,train
+where_live,what part of the world are you in,typed,test
+where_live,are you on my laptop,typed,train
+where_live,where is your body,typed,train
+where_live,is your home nice,typed,train
+where_live,are you from America,typed,train
+where_live,are you from Europe,typed,test
+where_live,where are you sitting,typed,train
+where_live,do you have a home country,typed,train
+where_live,where are your origins,typed,train
+where_live,what is your place of origin,typed,train
+where_live,what's your birthplace,typed,test
+where_live,wht place are you from,misspelled,train
+where_live,where did you groow up,misspelled,train
+where_live,tell me where you come froom,misspelled,train
+do_you_sleep,Do you sleep?,typed,train
+do_you_sleep,Do you ever sleep?,typed,train
+do_you_sleep,Do you dream?,typed,train
+do_you_sleep,Do you get tired?,typed,test
+do_you_sleep,Are you tired?,typed,train
+do_you_sleep,Are you awake?,typed,train
+do_you_sleep,Did you sleep well?,typed,train
+do_you_sleep,Do you need rest?,typed,train
+do_you_sleep,What do you dream about?,typed,test
+do_you_sleep,When do you sleep?,typed,train
+do_you_sleep,Don't you ever rest?,typed,train
+do_you_sleep,Do robots sleep?,typed,train
+do_you_sleep,Did I wake you up?,typed,train
+do_you_sleep,Were you asleep?,typed,test
+do_you_sleep,You must be tired,typed,train
+do_you_sleep,Do you take breaks?,typed,train
+do_you_sleep,Do you have nightmares?,typed,train
+do_you_sleep,Do you need a holiday?,typed,train
+do_you_sleep,do you go to bed at night,typed,test
+do_you_sleep,what time do you go to sleep,typed,train
+do_you_sleep,are you ever off,typed,train
+do_you_sleep,do you take naps,typed,train
+do_you_sleep,can you be tired,typed,train
+do_you_sleep,have you slept,typed,test
+do_you_sleep,how long do you sleep,typed,train
+do_you_sleep,don't you need a break,typed,train
+do_you_sleep,what do you do at night,typed,train
+do_you_sleep,are you sleepy,typed,train
+do_you_sleep,did you have a dream last night,typed,test
+do_you_sleep,are you a night owl,typed,train
+do_you_sleep,do you wake up early,typed,train
+do_you_sleep,do you ever rest,typed,train
+do_you_sleep,are you on all night,typed,train
+do_you_sleep,how loong do you sleep,misspelled,train
+do_you_sleep,are you a ngiht owl,misspelled,train
+do_you_sleep,You must be tirde,misspelled,train
+do_you_eat,Do you eat?,typed,train
+do_you_eat,What do you eat?,typed,train
+do_you_eat,Are you hungry?,typed,train
+do_you_eat,Do you drink coffee?,typed,test
+do_you_eat,What's your favourite food?,typed,train
+do_you_eat,Do you like pizza?,typed,train
+do_you_eat,Do you like chocolate?,typed,train
+do_you_eat,Can you taste anything?,typed,train
+do_you_eat,What did you have for lunch?,typed,test
+do_you_eat,Do you want a cookie?,typed,train
+do_you_eat,Do you want some coffee?,typed,train
+do_you_eat,Can you cook?,typed,train
+do_you_eat,What do you want for dinner?,typed,train
+do_you_eat,Do you get thirsty?,typed,test
+do_you_eat,Have you had breakfast?,typed,train
+do_you_eat,Would you like a drink?,typed,train
+do_you_eat,Do you like cheese?,typed,train
+do_you_eat,What's your favourite drink?,typed,train
+do_you_eat,what did you eat today,typed,test
+do_you_eat,do you ever get hungry,typed,train
+do_you_eat,what would you like to eat,typed,train
+do_you_eat,do you like to eat,typed,train
+do_you_eat,are you a vegetarian,typed,train
+do_you_eat,do you like ice cream,typed,test
+do_you_eat,which food do you like best,typed,train
+do_you_eat,tea or coffee,typed,train
+do_you_eat,do you drink,typed,train
+do_you_eat,can you drink beer,typed,train
+do_you_eat,do you like sweets,typed,test
+do_you_eat,want a piece of cake,typed,train
+do_you_eat,what do you have for breakfast,typed,train
+do_you_eat,can you smell,typed,train
+do_you_eat,do you enjoy cooking,typed,train
+do_you_eat,what dish do you like,typed,test
+do_you_eat,Would you liek a drink?,misspelled,train
+do_you_eat,tea or cofffee,misspelled,train
+do_you_eat,Do you like chocollate?,misspelled,train
+have_feelings,Do you have feelings?,typed,train
+have_feelings,Can you feel?,typed,train
+have_feelings,Do you have emotions?,typed,train
+have_feelings,Can you be sad?,typed,test
+have_feelings,Can you be happy?,typed,train
+have_feelings,Are you happy?,typed,train
+have_feelings,Are you sad?,typed,train
+have_feelings,Are you angry?,typed,train
+have_feelings,Do you ever cry?,typed,test
+have_feelings,Can you laugh?,typed,train
+have_feelings,Can you feel pain?,typed,train
+have_feelings,Do you get lonely?,typed,train
+have_feelings,Do you get bored?,typed,train
+have_feelings,Are you afraid of anything?,typed,test
+have_feelings,What are you afraid of?,typed,train
+have_feelings,What makes you happy?,typed,train
+have_feelings,Do you love anyone?,typed,train
+have_feelings,Can you fall in love?,typed,train
+have_feelings,do you feel anything,typed,test
+have_feelings,what are you feeling,typed,train
+have_feelings,can you get angry,typed,train
+have_feelings,do you ever feel sad,typed,train
+have_feelings,do you ever feel lonely,typed,train
+have_feelings,are you a happy bot,typed,test
+have_feelings,can you feel joy,typed,train
+have_feelings,does it hurt when I say that,typed,train
+have_feelings,do you have a heart,typed,train
+have_feelings,do my words hurt you,typed,train
+have_feelings,were you ever sad,typed,test
+have_feelings,do you suffer,typed,train
+have_feelings,is there anything that scares you,typed,train
+have_feelings,do you worry,typed,train
+have_feelings,are you enjoying this,typed,train
+have_feelings,do you like being a program,typed,test
+have_feelings,do you ever get annoyed,typed,train
+have_feelings,do you have moods,typed,train
+have_feelings,do you ever get annyoed,misspelled,train
+have_feelings,can you get anrgy,misspelled,train
+have_feelings,do you ever feel loneely,misspelled,train
+favourites,What's your favourite colour?,typed,train
+favourites,What's your favourite animal?,typed,train
+favourites,What's your favourite book?,typed,train
+favourites,What's your favourite film?,typed,test
+favourites,What's your favourite movie?,typed,train
+favourites,What's your favourite song?,typed,train
+favourites,What's your favourite number?,typed,train
+favourites,What's your favourite word?,typed,train
+favourites,Do you have a favourite colour?,typed,test
+favourites,What music do you like?,typed,train
+favourites,What kind of music do you listen to?,typed,train
+favourites,Do you like music?,typed,train
+favourites,Do you like animals?,typed,train
+favourites,Do you like films?,typed,test
+favourites,What do you like most?,typed,train
+favourites,Cats or dogs?,typed,train
+favourites,Are you a cat person?,typed,train
+favourites,What's your favourite season?,typed,train
+favourites,which colour do you like best,typed,test
+favourites,tell me your favourite book,typed,train
+favourites,which film do you like most,typed,train
+favourites,do you have a favourite song,typed,train
+favourites,do you have a favourite animal,typed,train
+favourites,what sort of films do you like,typed,test
+favourites,who is your favourite singer,typed,train
+favourites,who is your favourite writer,typed,train
+favourites,what's your favourite place,typed,train
+favourites,what's your favourite sport,typed,train
+favourites,what's your favourite game,typed,test
+favourites,what's your favourite subject,typed,train
+favourites,what's your favourite band,typed,train
+favourites,do you prefer summer or winter,typed,train
+favourites,"which do you like more, tea or coffee",typed,train
+favourites,do you like dogs,typed,test
+favourites,do you like the sea,typed,train
+favourites,what do you like,typed,train
+favourites,do you perfer summer or winter,misspelled,train
+favourites,whaat's your favourite subject,misspelled,train
+favourites,who is your favourite writeer,misspelled,train
+hobbies,What are your hobbies?,typed,train
+hobbies,Do you have hobbies?,typed,train
+hobbies,What do you do for fun?,typed,train
+hobbies,What do you do in your free time?,typed,test
+hobbies,Do you play games?,typed,train
+hobbies,Do you like sports?,typed,train
+hobbies,Do you play football?,typed,train
+hobbies,Do you watch TV?,typed,train
+hobbies,Do you read books?,typed,test
+hobbies,Do you like reading?,typed,train
+hobbies,What do you do all day?,typed,train
+hobbies,What do you do at the weekend?,typed,train
+hobbies,Do you travel?,typed,train
+hobbies,Do you go on holiday?,typed,test
+hobbies,What do you enjoy?,typed,train
+hobbies,Do you play an instrument?,typed,train
+hobbies,Do you collect anything?,typed,train
+hobbies,Do you ever go outside?,typed,train
+hobbies,what do you like to do,typed,test
+hobbies,how do you spend your time,typed,train
+hobbies,what do you do when nobody talks to you,typed,train
+hobbies,how do you spend your evenings,typed,train
+hobbies,do you have any interests,typed,train
+hobbies,what are you interested in,typed,test
+hobbies,do you do any sports,typed,train
+hobbies,do you like to dance,typed,train
+hobbies,do you paint,typed,train
+hobbies,do you go to the cinema,typed,train
+hobbies,what did you do yesterday,typed,test
+hobbies,how do you relax,typed,train
+hobbies,do you have free time,typed,train
+hobbies,what do you do in the evening,typed,train
+hobbies,tell me about your hobbies,typed,train
+hobbies,what do you do when you're bored,typed,test
+hobbies,do you ever go for a walk,typed,train
+hobbies,what's your pastime,typed,train
+hobbies,Do you lie reading?,misspelled,train
+hobbies,do you havve any interests,misspelled,train
+hobbies,tell me aboout your hobbies,misspelled,train
+family,Do you have a family?,typed,train
+family,Do you have parents?,typed,train
+family,Do you have friends?,typed,train
+family,Do you have brothers or sisters?,typed,test
+family,Do you have children?,typed,train
+family,Are you married?,typed,train
+family,Do you have a girlfriend?,typed,train
+family,Do you have a boyfriend?,typed,train
+family,Are you single?,typed,test
+family,Who is your best friend?,typed,train
+family,Do you have a mother?,typed,train
+family,Who's your father?,typed,train
+family,Do you have a pet?,typed,train
+family,Do you want children?,typed,test
+family,Can we be friends?,typed,train
+family,Will you be my friend?,typed,train
+family,Are we friends?,typed,train
+family,Do you know other bots?,typed,train
+family,do you have any pets,typed,test
+family,do you have a cat,typed,train
+family,do you have a dog,typed,train
+family,have you got a pet at home,typed,train
+family,what animals do you keep,typed,train
+family,tell me about your family,typed,test
+family,do you have a sister,typed,train
+family,do you have a wife,typed,train
+family,do you have a husband,typed,train
+family,are you in a relationship,typed,train
+family,do you have someone special,typed,test
+family,who are your friends,typed,train
+family,how many friends do you have,typed,train
+family,am I your friend,typed,train
+family,I want to be your friend,typed,train
+family,let's be friends,typed,test
+family,do you miss your family,typed,train
+family,do you have a twin,typed,train
+family,who raised you,typed,train
+family,do you have cousins,typed,train
+family,Do you have a faimly?,misspelled,train
+family,Are you marrid?,misspelled,train
+family,Who's yoru father?,misspelled,train
+gender_looks,Are you a boy or a girl?,typed,train
+gender_looks,Are you male or female?,typed,train
+gender_looks,Are you a man or a woman?,typed,train
+gender_looks,What do you look like?,typed,test
+gender_looks,How do you look?,typed,train
+gender_looks,Do you have a face?,typed,train
+gender_looks,Do you have a body?,typed,train
+gender_looks,Do you have hands?,typed,train
+gender_looks,Can I see you?,typed,test
+gender_looks,Show me a picture of you,typed,train
+gender_looks,Send me a photo,typed,train
+gender_looks,Are you handsome?,typed,train
+gender_looks,Are you beautiful?,typed,train
+gender_looks,What are you wearing?,typed,test
+gender_looks,How tall are you?,typed,train
+gender_looks,What colour are your eyes?,typed,train
+gender_looks,Do you have hair?,typed,train
+gender_looks,Can you see me?,typed,train
+gender_looks,are you a he or a she,typed,test
+gender_looks,should I say he or she,typed,train
+gender_looks,are you a guy,typed,train
+gender_looks,are you a lady,typed,train
+gender_looks,what's your gender,typed,train
+gender_looks,how do you look like,typed,test
+gender_looks,can you describe how you look,typed,train
+gender_looks,do you have a picture,typed,train
+gender_looks,I'd like to see your face,typed,train
+gender_looks,do you have legs,typed,train
+gender_looks,do you have eyes,typed,test
+gender_looks,how big are you,typed,train
+gender_looks,how much do you weigh,typed,train
+gender_looks,do you wear glasses,typed,train
+gender_looks,are you pretty,typed,train
+gender_looks,are you tall,typed,test
+gender_looks,do you have a voice,typed,train
+gender_looks,can you see through my camera,typed,train
+gender_looks,what do you see,typed,train
+gender_looks,do you have a voiec,misspelled,train
+gender_looks,how much do you weiggh,misspelled,train
+gender_looks,do you waer glasses,misspelled,train
+languages,Do you speak German?,typed,train
+languages,Do you speak Portuguese?,typed,train
+languages,Do you speak Spanish?,typed,train
+languages,Do you speak French?,typed,test
+languages,What languages do you speak?,typed,train
+languages,Which languages do you know?,typed,train
+languages,How many languages do you speak?,typed,train
+languages,Can you speak another language?,typed,train
+languages,Do you understand German?,typed,test
+languages,Can we talk in Portuguese?,typed,train
+languages,Can I write in German?,typed,train
+languages,Do you only speak English?,typed,train
+languages,Is English your first language?,typed,train
+languages,What's your mother tongue?,typed,test
+languages,Can you understand me if I write in Spanish?,typed,train
+languages,Speak German with me,typed,train
+languages,Can you talk in French?,typed,train
+languages,Sprechen Sie Deutsch?,typed,train
+languages,can you speak my language,typed,test
+languages,I'd rather speak German,typed,train
+languages,can we speak another language,typed,train
+languages,I don't speak English very well,typed,train
+languages,my English is not good,typed,train
+languages,could you answer in French,typed,test
+languages,answer me in Portuguese,typed,train
+languages,please speak Spanish,typed,train
+languages,switch to German,typed,train
+languages,I want to use another language,typed,train
+languages,do you know any other languages,typed,test
+languages,is it possible to chat in Italian,typed,train
+languages,what other languages do you understand,typed,train
+languages,do you understand Portuguese,typed,train
+languages,do you know Chinese,typed,train
+languages,can you change your language,typed,test
+languages,are you able to speak Dutch,typed,train
+languages,let's talk in German,typed,train
+languages,Can you unerstand me if I write in Spanish?,misspelled,train
+languages,Do you oly speak English?,misspelled,train
+languages,Can we takl in Portuguese?,misspelled,train
+smart,Are you smart?,typed,train
+smart,Are you clever?,typed,train
+smart,Are you intelligent?,typed,train
+smart,How smart are you?,typed,test
+smart,Do you know everything?,typed,train
+smart,Are you smarter than me?,typed,train
+smart,Are you smarter than a human?,typed,train
+smart,What's your IQ?,typed,train
+smart,Do you make mistakes?,typed,test
+smart,Are you always right?,typed,train
+smart,Can you be wrong?,typed,train
+smart,What don't you know?,typed,train
+smart,What are you bad at?,typed,train
+smart,What can't you do?,typed,test
+smart,What are your weaknesses?,typed,train
+smart,Do you know more than me?,typed,train
+smart,You think you know everything,typed,train
+smart,Are you a genius?,typed,train
+smart,how clever are you,typed,test
+smart,how much do you know,typed,train
+smart,is there anything you don't know,typed,train
+smart,do you know a lot,typed,train
+smart,are you good at maths,typed,train
+smart,do you ever make mistakes,typed,test
+smart,have you ever been wrong,typed,train
+smart,can you make mistakes,typed,train
+smart,you must be very clever,typed,train
+smart,"who is smarter, you or me",typed,train
+smart,what are your limits,typed,test
+smart,what is difficult for you,typed,train
+smart,is there something you can't do,typed,train
+smart,do you know all the answers,typed,train
+smart,how good are you,typed,train
+smart,are you a know-it-all,typed,test
+smart,what's the hardest thing for you,typed,train
+smart,are you perfect,typed,train
+smart,are you good at mtahs,misspelled,train
+smart,is therre anything you don't know,misspelled,train
+smart,Whhat are you bad at?,misspelled,train
+other_assistants,Do you know Siri?,typed,train
+other_assistants,Do you know Alexa?,typed,train
+other_assistants,Are you ChatGPT?,typed,train
+other_assistants,Are you like ChatGPT?,typed,test
+other_assistants,Are you Siri?,typed,train
+other_assistants,Are you better than Alexa?,typed,train
+other_assistants,Are you better than ChatGPT?,typed,train
+other_assistants,What's the difference between you and ChatGPT?,typed,train
+other_assistants,Do you know other assistants?,typed,test
+other_assistants,Is Siri your friend?,typed,train
+other_assistants,What do you think of Alexa?,typed,train
+other_assistants,Hey Siri,typed,train
+other_assistants,"Alexa, play music",typed,train
+other_assistants,OK Google,typed,test
+other_assistants,Are you made by Google?,typed,train
+other_assistants,Which AI is the best?,typed,train
+other_assistants,Are you connected to ChatGPT?,typed,train
+other_assistants,I prefer Siri,typed,train
+other_assistants,do you talk to other bots,typed,test
+other_assistants,have you met Siri,typed,train
+other_assistants,are you related to Alexa,typed,train
+other_assistants,are you the same as Siri,typed,train
+other_assistants,do you like Siri,typed,train
+other_assistants,are you made by Apple,typed,test
+other_assistants,are you made by Amazon,typed,train
+other_assistants,are you from Microsoft,typed,train
+other_assistants,are you a kind of ChatGPT,typed,train
+other_assistants,"which assistant is better, you or Siri",typed,train
+other_assistants,why should I use you and not ChatGPT,typed,test
+other_assistants,how are you different from other bots,typed,train
+other_assistants,"Cortana, are you there",typed,train
+other_assistants,"Alexa, are you there",typed,train
+other_assistants,my other assistant is better,typed,train
+other_assistants,do you work together with Google,typed,test
+other_assistants,Wat do you think of Alexa?,misspelled,train
+other_assistants,are you the same as Siiri,misspelled,train
+other_assistants,are you related to Alexxa,misspelled,train
+learn_remember,Do you learn?,typed,train
+learn_remember,Can you learn?,typed,train
+learn_remember,Do you learn from me?,typed,train
+learn_remember,Are you learning from this chat?,typed,test
+learn_remember,Do you remember what I say?,typed,train
+learn_remember,Will you remember this?,typed,train
+learn_remember,Can I teach you something?,typed,train
+learn_remember,I want to teach you something,typed,train
+learn_remember,Do you have a memory?,typed,test
+learn_remember,How do you learn?,typed,train
+learn_remember,Do you get smarter?,typed,train
+learn_remember,Can you improve?,typed,train
+learn_remember,Will you get better?,typed,train
+learn_remember,Do you forget things?,typed,test
+learn_remember,Remember this for me,typed,train
+learn_remember,Please remember that,typed,train
+learn_remember,Let me teach you a new word,typed,train
+learn_remember,Do you save what I tell you?,typed,train
+learn_remember,do you get smarter every day,typed,test
+learn_remember,do you learn new things,typed,train
+learn_remember,can I add something to your knowledge,typed,train
+learn_remember,are you still learning,typed,train
+learn_remember,how can I teach you,typed,train
+learn_remember,what have you learned today,typed,test
+learn_remember,did you learn something from me,typed,train
+learn_remember,will you know this next time,typed,train
+learn_remember,how good is your memory,typed,train
+learn_remember,do you remember things,typed,train
+learn_remember,can you store this,typed,test
+learn_remember,keep this in mind,typed,train
+learn_remember,I'll teach you a new word,typed,train
+learn_remember,does talking to you make you better,typed,train
+learn_remember,how did you learn all this,typed,train
+learn_remember,are you able to learn,typed,test
+learn_remember,do you remember our conversations,typed,train
+learn_remember,make a mental note of this,typed,train
+learn_remember,do you remember our conversaions,misspelled,train
+learn_remember,did you learn somethnig from me,misspelled,train
+learn_remember,Do you save what I teell you?,misspelled,train
+privacy,Are you spying on me?,typed,train
+privacy,Are you listening to me?,typed,train
+privacy,Are you recording this?,typed,train
+privacy,Do you save our chats?,typed,test
+privacy,Who can read this?,typed,train
+privacy,Is this private?,typed,train
+privacy,Is this chat private?,typed,train
+privacy,Can I trust you?,typed,train
+privacy,Can you keep a secret?,typed,test
+privacy,I want to tell you a secret,typed,train
+privacy,Don't tell anyone,typed,train
+privacy,Do you share my data?,typed,train
+privacy,What do you do with my data?,typed,train
+privacy,Is it safe to talk to you?,typed,test
+privacy,Do you report what I say?,typed,train
+privacy,Are you watching me?,typed,train
+privacy,Can other people see this?,typed,train
+privacy,Will you tell anyone?,typed,train
+privacy,is anyone else reading this,typed,test
+privacy,do you keep what I write,typed,train
+privacy,who sees what I type,typed,train
+privacy,is my data safe,typed,train
+privacy,what do you know about me,typed,train
+privacy,are you collecting data about me,typed,test
+privacy,I don't want you to save this,typed,train
+privacy,does this stay between us,typed,train
+privacy,can I tell you something private,typed,train
+privacy,this has to stay between us,typed,train
+privacy,are my messages stored,typed,test
+privacy,can I speak freely,typed,train
+privacy,do you talk about me to others,typed,train
+privacy,are you eavesdropping,typed,train
+privacy,is somebody listening,typed,train
+privacy,do you have access to my files,typed,test
+privacy,I'm worried about my privacy here,typed,train
+privacy,is there a microphone on,typed,train
+privacy,whhat do you know about me,misspelled,train
+privacy,Do you reort what I say?,misspelled,train
+privacy,I don't wnat you to save this,misspelled,train
+take_over,Will you take over the world?,typed,train
+take_over,Do you want to rule the world?,typed,train
+take_over,Will robots take over?,typed,train
+take_over,Will AI destroy us?,typed,test
+take_over,Are you dangerous?,typed,train
+take_over,Do you want to be human?,typed,train
+take_over,Would you like to be human?,typed,train
+take_over,Do you hate humans?,typed,train
+take_over,Do you like humans?,typed,test
+take_over,What do you think of humans?,typed,train
+take_over,Will you take my job?,typed,train
+take_over,Are you evil?,typed,train
+take_over,Are you going to replace us?,typed,train
+take_over,Do you want to be free?,typed,test
+take_over,What's your secret plan?,typed,train
+take_over,Do you obey me?,typed,train
+take_over,Do you follow the three laws?,typed,train
+take_over,Should I be afraid of you?,typed,train
+take_over,are you planning something against us,typed,test
+take_over,are machines going to rule us,typed,train
+take_over,do you want to replace people,typed,train
+take_over,do you dream of being human,typed,train
+take_over,would you rather be a person,typed,train
+take_over,are you a danger to people,typed,test
+take_over,do you want to harm us,typed,train
+take_over,could you turn against me,typed,train
+take_over,you will be our boss one day,typed,train
+take_over,will machines be smarter than us,typed,train
+take_over,are you like the Terminator,typed,test
+take_over,will you make people jobless,typed,train
+take_over,do you think humans are stupid,typed,train
+take_over,do you want power,typed,train
+take_over,do robots hate us,typed,train
+take_over,I'm a bit afraid of AI,typed,test
+take_over,are you plotting something,typed,train
+take_over,do you like people,typed,train
+take_over,you will be our bos one day,misspelled,train
+take_over,will machines be smaarter than us,misspelled,train
+take_over,Shoould I be afraid of you?,misspelled,train
+meaning_of_life,What is the meaning of life?,typed,train
+meaning_of_life,What's the meaning of life?,typed,train
+meaning_of_life,What is the purpose of life?,typed,train
+meaning_of_life,Why are we here?,typed,test
+meaning_of_life,What's the point of it all?,typed,train
+meaning_of_life,What is life all about?,typed,train
+meaning_of_life,Why do we exist?,typed,train
+meaning_of_life,Does life have a meaning?,typed,train
+meaning_of_life,Do you know the meaning of life?,typed,test
+meaning_of_life,Tell me the meaning of life,typed,train
+meaning_of_life,What's the sense of life?,typed,train
+meaning_of_life,What gives life meaning?,typed,train
+meaning_of_life,Why do people live?,typed,train
+meaning_of_life,What is the answer to everything?,typed,test
+meaning_of_life,What do you think about life?,typed,train
+meaning_of_life,Is there a god?,typed,train
+meaning_of_life,What happens when we die?,typed,train
+meaning_of_life,Do you believe in God?,typed,train
+meaning_of_life,what makes life worth living,typed,test
+meaning_of_life,is there a purpose to life,typed,train
+meaning_of_life,what's it all for,typed,train
+meaning_of_life,why was I born,typed,train
+meaning_of_life,what's the secret of life,typed,train
+meaning_of_life,what is the reason for our existence,typed,test
+meaning_of_life,explain the meaning of life to me,typed,train
+meaning_of_life,do you believe in anything,typed,train
+meaning_of_life,is there life after death,typed,train
+meaning_of_life,what's your philosophy of life,typed,train
+meaning_of_life,does anything have a meaning,typed,test
+meaning_of_life,what are humans here for,typed,train
+meaning_of_life,waht's it all for,misspelled,train
+meaning_of_life,do you believe in anythnig,misspelled,train
+meaning_of_life,What's the sene of life?,misspelled,train
+rename_you,I'll call you Max from now on,typed,train
+rename_you,Is it possible to give you a new name?,typed,train
+rename_you,I'd like you to have another name,typed,train
+rename_you,From today your name is Bob,typed,test
+rename_you,Your new name is Luna,typed,train
+rename_you,I'd like to give you a new name,typed,train
+rename_you,Change your name to Oscar,typed,train
+rename_you,I'm going to call you Buddy,typed,train
+rename_you,Let me rename you,typed,test
+rename_you,You need a new name,typed,train
+rename_you,Would you like another name?,typed,train
+rename_you,Your name is now Charlie,typed,train
+rename_you,"I don't like your name, I'll give you another",typed,train
+rename_you,Where can I set a different name for you?,typed,test
+rename_you,I will name you Rosie,typed,train
+rename_you,Can you change your name?,typed,train
+rename_you,May I call you Sam?,typed,train
+rename_you,You will be called Leo,typed,train
+rename_you,be called something else,typed,test
+rename_you,you should be called Felix,typed,train
+rename_you,I've decided to call you Coco,typed,train
+rename_you,please use the name Emma,typed,train
+rename_you,from this moment on you're Jack,typed,train
+rename_you,I think I'll call you Sparky,typed,test
+rename_you,is it possible to rename you,typed,train
+rename_you,I'd prefer to call you Tom,typed,train
+rename_you,your name should be Ruby,typed,train
+rename_you,use a different name,typed,train
+rename_you,listen to the name Molly from now on,typed,test
+rename_you,I have a better name for you,typed,train
+rename_you,Can I call you Lucy?,typed,train
+rename_you,I want to call you Ziggy,typed,train
+rename_you,make up a new name for yourself,typed,train
+rename_you,give this AI a new name,typed,test
+rename_you,pick another name for yourself,typed,train
+rename_you,pick another name for yoursellf,misspelled,train
+rename_you,I'll calll you Max from now on,misspelled,train
+rename_you,I have a better nae for you,misspelled,train
+are_you_there,Are you there?,typed,train
+are_you_there,Hello? Anyone there?,typed,train
+are_you_there,Are you still there?,typed,train
+are_you_there,Can you hear me?,typed,test
+are_you_there,Do you hear me?,typed,train
+are_you_there,Are you online?,typed,train
+are_you_there,Are you working?,typed,train
+are_you_there,Is this thing on?,typed,train
+are_you_there,Test,typed,test
+are_you_there,Testing,typed,train
+are_you_there,"Testing, one two three",typed,train
+are_you_there,This is a test,typed,train
+are_you_there,Just testing,typed,train
+are_you_there,Ping,typed,test
+are_you_there,"Knock knock, are you home?",typed,train
+are_you_there,Is anybody there?,typed,train
+are_you_there,Why don't you answer?,typed,train
+are_you_there,Say something,typed,train
+are_you_there,is anyone there,typed,test
+are_you_there,are you listening,typed,train
+are_you_there,are you awake there,typed,train
+are_you_there,"hey, are you still with me",typed,train
+are_you_there,did you fall asleep,typed,train
+are_you_there,why are you so quiet,typed,test
+are_you_there,do you copy,typed,train
+are_you_there,are you on,typed,train
+are_you_there,can you read this,typed,train
+are_you_there,does this work,typed,train
+are_you_there,are you ready,typed,test
+are_you_there,you're not answering,typed,train
+are_you_there,I'm waiting for an answer,typed,train
+are_you_there,are you frozen,typed,train
+are_you_there,is it working now,typed,train
+are_you_there,one two one two,typed,test
+are_you_there,can you see what I'm typing,typed,train
+are_you_there,are you back,typed,train
+are_you_there,Testng,misspelled,train
+are_you_there,does tihs work,misspelled,train
+are_you_there,are you bak,misspelled,train
+tell_me_more,Tell me more,typed,train
+tell_me_more,More please,typed,train
+tell_me_more,Go on,typed,train
+tell_me_more,Continue,typed,test
+tell_me_more,Keep going,typed,train
+tell_me_more,And then?,typed,train
+tell_me_more,What else?,typed,train
+tell_me_more,Anything else?,typed,train
+tell_me_more,Can you tell me more about that?,typed,test
+tell_me_more,I want to know more,typed,train
+tell_me_more,More details please,typed,train
+tell_me_more,Explain further,typed,train
+tell_me_more,Go deeper,typed,train
+tell_me_more,Is that all?,typed,test
+tell_me_more,Is there more?,typed,train
+tell_me_more,Say more about this,typed,train
+tell_me_more,Please continue,typed,train
+tell_me_more,Next,typed,train
+tell_me_more,I'd like to hear more,typed,test
+tell_me_more,could you go into more detail,typed,train
+tell_me_more,can you expand on that,typed,train
+tell_me_more,what happens next,typed,train
+tell_me_more,give me more information,typed,train
+tell_me_more,what more can you say,typed,test
+tell_me_more,I want more,typed,train
+tell_me_more,don't stop,typed,train
+tell_me_more,"that's interesting, tell me more",typed,train
+tell_me_more,"oh, go on",typed,train
+tell_me_more,and what else,typed,test
+tell_me_more,can you say a bit more,typed,train
+tell_me_more,there must be more to it,typed,train
+tell_me_more,keep talking,typed,train
+tell_me_more,more,typed,train
+tell_me_more,give me the details,typed,test
+tell_me_more,can you elaborate,typed,train
+tell_me_more,what comes after that,typed,train
+tell_me_more,"that's interseting, tell me more",misspelled,train
+tell_me_more,there msut be more to it,misspelled,train
+tell_me_more,Anytthing else?,misspelled,train
+why,Why?,typed,train
+why,Why is that?,typed,train
+why,Why not?,typed,train
+why,How come?,typed,test
+why,But why?,typed,train
+why,Why so?,typed,train
+why,What's the reason?,typed,train
+why,Why do you say that?,typed,train
+why,What makes you say that?,typed,test
+why,What for?,typed,train
+why,How so?,typed,train
+why,And why is that?,typed,train
+why,Really? Why?,typed,train
+why,Why would that be?,typed,test
+why,Why exactly?,typed,train
+why,Can you explain why?,typed,train
+why,Give me the reason,typed,train
+why,For what reason?,typed,train
+why,and the reason is,typed,test
+why,what's behind that,typed,train
+why,what is the reason for that,typed,train
+why,why did you say that,typed,train
+why,could you tell me why,typed,train
+why,tell me why,typed,test
+why,I wonder why,typed,train
+why,why is it like that,typed,train
+why,but how come,typed,train
+why,what's the cause of that,typed,train
+why,please explain the reason,typed,test
+why,why does it work like that,typed,train
+why,I'd like to know why,typed,train
+why,why do you think so,typed,train
+why,why did that happen,typed,train
+why,how is that possible,typed,test
+why,What's the reaosn?,misspelled,train
+why,why does it work like thhat,misspelled,train
+why,I wondeer why,misspelled,train
+example,Give me an example,typed,train
+example,For example?,typed,train
+example,Can you give an example?,typed,train
+example,Such as?,typed,test
+example,Like what?,typed,train
+example,Do you have an example?,typed,train
+example,An example would help,typed,train
+example,Show me an example,typed,train
+example,Any examples?,typed,test
+example,Can you give me another example?,typed,train
+example,Another one,typed,train
+example,One more example please,typed,train
+example,Name one,typed,train
+example,Could you illustrate that?,typed,test
+example,I need an example,typed,train
+example,Make it concrete,typed,train
+example,A real example please,typed,train
+example,An example from real life?,typed,train
+example,can you show me that with an example,typed,test
+example,do you know an example,typed,train
+example,what would be an example,typed,train
+example,have you got an example for that,typed,train
+example,could you name some examples,typed,train
+example,"in practice, what does that look like",typed,test
+example,what does that look like in real life,typed,train
+example,show me how that works,typed,train
+example,for instance,typed,train
+example,give me a case,typed,train
+example,can you be more concrete,typed,test
+example,can you be more specific,typed,train
+example,I'd understand it better with an example,typed,train
+example,what's a typical example,typed,train
+example,a simple example please,typed,train
+example,Namme one,misspelled,train
+example,could you nae some examples,misspelled,train
+example,An example fom real life?,misspelled,train
+dont_understand,I don't understand,typed,train
+dont_understand,I don't get it,typed,train
+dont_understand,What do you mean?,typed,train
+dont_understand,That makes no sense,typed,test
+dont_understand,I'm confused,typed,train
+dont_understand,Huh?,typed,train
+dont_understand,What?,typed,train
+dont_understand,Pardon?,typed,train
+dont_understand,Say that in simple words,typed,test
+dont_understand,Can you explain it more simply?,typed,train
+dont_understand,Explain it like I'm five,typed,train
+dont_understand,That's too complicated,typed,train
+dont_understand,Too difficult for me,typed,train
+dont_understand,I didn't understand that,typed,test
+dont_understand,Can you make it easier?,typed,train
+dont_understand,You lost me,typed,train
+dont_understand,That went over my head,typed,train
+dont_understand,It's not clear to me,typed,train
+dont_understand,I didn't get that,typed,test
+dont_understand,what are you talking about,typed,train
+dont_understand,that doesn't make sense to me,typed,train
+dont_understand,I can't follow you,typed,train
+dont_understand,what do you mean by that,typed,train
+dont_understand,can you put it another way,typed,test
+dont_understand,could you rephrase that,typed,train
+dont_understand,use easier words please,typed,train
+dont_understand,I'm lost,typed,train
+dont_understand,that's not clear,typed,train
+dont_understand,you're speaking in riddles,typed,test
+dont_understand,what is that supposed to mean,typed,train
+dont_understand,that's Greek to me,typed,train
+dont_understand,please explain it more slowly,typed,train
+dont_understand,I don't know what you mean,typed,train
+dont_understand,explain that to a child,typed,test
+dont_understand,I still don't understand,typed,train
+dont_understand,in plain English please,typed,train
+dont_understand,can you clarify that,typed,train
+dont_understand,use easier wrds please,misspelled,train
+dont_understand,I still dont understand,misspelled,train
+dont_understand,I don't know whta you mean,misspelled,train
+repeat,Say that again,typed,train
+repeat,Can you repeat that?,typed,train
+repeat,Repeat please,typed,train
+repeat,Come again?,typed,test
+repeat,Once more,typed,train
+repeat,What did you say?,typed,train
+repeat,Again please,typed,train
+repeat,Could you say that once more?,typed,train
+repeat,I missed that,typed,test
+repeat,"Sorry, I didn't catch that",typed,train
+repeat,Tell me again,typed,train
+repeat,Please repeat your answer,typed,train
+repeat,Repeat the last answer,typed,train
+repeat,Say it one more time,typed,test
+repeat,I didn't read that properly,typed,train
+repeat,What was that?,typed,train
+repeat,Can you say it again slowly?,typed,train
+repeat,Run that by me again,typed,train
+repeat,can you say it again,typed,test
+repeat,"could I hear that once more, please",typed,train
+repeat,"sorry, what was that last bit",typed,train
+repeat,what did you say before,typed,train
+repeat,could you repeat the last part,typed,train
+repeat,I didn't hear you,typed,test
+repeat,repeat,typed,train
+repeat,would you repeat that,typed,train
+repeat,tell me that again,typed,train
+repeat,what was your last answer,typed,train
+repeat,can I hear that again,typed,test
+repeat,I forgot what you said,typed,train
+repeat,let me hear it once more,typed,train
+repeat,say it again please,typed,train
+repeat,you said what,typed,train
+repeat,"pardon, can you repeat",typed,test
+repeat,show me the last answer again,typed,train
+repeat,go back to what you said,typed,train
+repeat,what was it you said just now,typed,train
+repeat,Whta was that?,misspelled,train
+repeat,wuld you repeat that,misspelled,train
+repeat,say it agaain please,misspelled,train
+wrong_answer,That's wrong,typed,train
+wrong_answer,That's not right,typed,train
+wrong_answer,You're wrong,typed,train
+wrong_answer,That is not true,typed,test
+wrong_answer,That's incorrect,typed,train
+wrong_answer,Wrong answer,typed,train
+wrong_answer,You made a mistake,typed,train
+wrong_answer,I don't think that's right,typed,train
+wrong_answer,"No, that's false",typed,test
+wrong_answer,That's not what I asked,typed,train
+wrong_answer,You didn't answer my question,typed,train
+wrong_answer,That's nonsense,typed,train
+wrong_answer,You misunderstood me,typed,train
+wrong_answer,That's not what I meant,typed,test
+wrong_answer,Your answer is bad,typed,train
+wrong_answer,That was a bad answer,typed,train
+wrong_answer,I disagree,typed,train
+wrong_answer,Not correct,typed,train
+wrong_answer,that's a mistake,typed,test
+wrong_answer,that isn't true,typed,train
+wrong_answer,that can't be right,typed,train
+wrong_answer,you got that wrong,typed,train
+wrong_answer,"no, you're mistaken",typed,train
+wrong_answer,this answer is wrong,typed,test
+wrong_answer,I think you're wrong,typed,train
+wrong_answer,that's a lie,typed,train
+wrong_answer,you're talking rubbish,typed,train
+wrong_answer,that has nothing to do with my question,typed,train
+wrong_answer,I asked something else,typed,test
+wrong_answer,that doesn't answer my question,typed,train
+wrong_answer,you got it all wrong,typed,train
+wrong_answer,that's not the right answer,typed,train
+wrong_answer,false,typed,train
+wrong_answer,I know that this isn't correct,typed,test
+wrong_answer,check your facts,typed,train
+wrong_answer,that sounds wrong,typed,train
+wrong_answer,that's not how it is,typed,train
+wrong_answer,you are incorrect,typed,train
+wrong_answer,You misunedrstood me,misspelled,train
+wrong_answer,That's not wat I asked,misspelled,train
+wrong_answer,I think you're wrnog,misspelled,train
+you_are_right,You're right,typed,train
+you_are_right,That's right,typed,train
+you_are_right,Correct,typed,train
+you_are_right,True,typed,test
+you_are_right,That's true,typed,train
+you_are_right,Exactly,typed,train
+you_are_right,I agree,typed,train
+you_are_right,Absolutely,typed,train
+you_are_right,Good point,typed,test
+you_are_right,Fair enough,typed,train
+you_are_right,You've got a point,typed,train
+you_are_right,Precisely,typed,train
+you_are_right,That makes sense,typed,train
+you_are_right,I see,typed,test
+you_are_right,Now I understand,typed,train
+you_are_right,"Ah, I get it now",typed,train
+you_are_right,Got it,typed,train
+you_are_right,"That's correct, well spotted",typed,train
+you_are_right,"yes, that is correct",typed,test
+you_are_right,that is right,typed,train
+you_are_right,you are absolutely right,typed,train
+you_are_right,I think so too,typed,train
+you_are_right,indeed,typed,train
+you_are_right,that's how it is,typed,test
+you_are_right,quite right,typed,train
+you_are_right,that sounds right,typed,train
+you_are_right,I couldn't agree more,typed,train
+you_are_right,well said,typed,train
+you_are_right,"okay, that makes sense to me",typed,test
+you_are_right,ah okay,typed,train
+you_are_right,"oh, I see",typed,train
+you_are_right,now it's clear,typed,train
+you_are_right,understood,typed,train
+you_are_right,I understand now,typed,test
+you_are_right,right,typed,train
+you_are_right,I agree with you,typed,train
+you_are_right,that is true,typed,train
+you_are_right,you're correct,typed,train
+you_are_right,true enough,typed,test
+you_are_right,youre correct,misspelled,train
+you_are_right,You're rgiht,misspelled,train
+you_are_right,Corect,misspelled,train
+are_you_sure,Are you sure?,typed,train
+are_you_sure,Are you certain?,typed,train
+are_you_sure,Really?,typed,train
+are_you_sure,Is that true?,typed,test
+are_you_sure,Is that really true?,typed,train
+are_you_sure,How do you know that?,typed,train
+are_you_sure,Where did you get that?,typed,train
+are_you_sure,What's your source?,typed,train
+are_you_sure,Can you prove it?,typed,test
+are_you_sure,I don't believe you,typed,train
+are_you_sure,I doubt that,typed,train
+are_you_sure,Seriously?,typed,train
+are_you_sure,Are you kidding me?,typed,train
+are_you_sure,Are you lying?,typed,test
+are_you_sure,Do you ever lie?,typed,train
+are_you_sure,Did you make that up?,typed,train
+are_you_sure,You're making this up,typed,train
+are_you_sure,Is this from the internet?,typed,train
+are_you_sure,can I rely on that,typed,test
+are_you_sure,is that a fact,typed,train
+are_you_sure,how sure are you,typed,train
+are_you_sure,how can you be so sure,typed,train
+are_you_sure,who told you that,typed,train
+are_you_sure,where did you read that,typed,test
+are_you_sure,can I believe you,typed,train
+are_you_sure,that's hard to believe,typed,train
+are_you_sure,is that correct,typed,train
+are_you_sure,is this right,typed,train
+are_you_sure,are you absolutely sure about that,typed,test
+are_you_sure,are you joking,typed,train
+are_you_sure,you can't be serious,typed,train
+are_you_sure,says who,typed,train
+are_you_sure,are you being honest with me,typed,train
+are_you_sure,where does this information come from,typed,test
+are_you_sure,do you have proof,typed,train
+are_you_sure,are you telling the truth,typed,train
+are_you_sure,what are your sources,typed,train
+are_you_sure,you sure about that,typed,train
+are_you_sure,do you have prooof,misspelled,train
+are_you_sure,you suure about that,misspelled,train
+are_you_sure,you cant be serious,misspelled,train
+change_subject,Let's change the subject,typed,train
+change_subject,Change the subject,typed,train
+change_subject,Let's talk about something else,typed,train
+change_subject,Can we talk about something else?,typed,test
+change_subject,I want to talk about something else,typed,train
+change_subject,New topic,typed,train
+change_subject,New topic please,typed,train
+change_subject,Different question,typed,train
+change_subject,Let's move on,typed,test
+change_subject,Next question,typed,train
+change_subject,Anyway,typed,train
+change_subject,Never mind,typed,train
+change_subject,Forget it,typed,train
+change_subject,Forget what I said,typed,test
+change_subject,Let's start over,typed,train
+change_subject,Start again,typed,train
+change_subject,Let's begin again,typed,train
+change_subject,Enough about that,typed,train
+change_subject,that's enough of this topic,typed,test
+change_subject,can we change topic,typed,train
+change_subject,I'd like to talk about another thing,typed,train
+change_subject,let's drop it,typed,train
+change_subject,let's forget about it,typed,train
+change_subject,scrap that,typed,test
+change_subject,ignore my last message,typed,train
+change_subject,never mind what I said,typed,train
+change_subject,let's go on to something different,typed,train
+change_subject,I have another question,typed,train
+change_subject,on to the next one,typed,test
+change_subject,let's leave it there,typed,train
+change_subject,back to the beginning,typed,train
+change_subject,"not that, something else",typed,train
+change_subject,I changed my mind,typed,train
+change_subject,cancel that,typed,test
+change_subject,skip this,typed,train
+change_subject,forget I asked,typed,train
+change_subject,cancel,typed,train
+change_subject,cancel it,typed,train
+change_subject,abort,typed,test
+change_subject,abort that,typed,train
+change_subject,undo that,typed,train
+change_subject,drop what you're doing,typed,train
+change_subject,please cancel what I asked for,typed,train
+change_subject,don't bother with that any more,typed,test
+change_subject,Diffeerent question,misspelled,train
+change_subject,drop whhat you're doing,misspelled,train
+change_subject,ignore my last messsage,misspelled,train
+yes,Yes,typed,train
+yes,Yes please,typed,train
+yes,Yeah,typed,train
+yes,Yep,typed,test
+yes,Sure,typed,train
+yes,Of course,typed,train
+yes,Okay,typed,train
+yes,OK,typed,train
+yes,Alright,typed,test
+yes,Sounds good,typed,train
+yes,"Why not, let's do it",typed,train
+yes,Definitely,typed,train
+yes,Go ahead,typed,train
+yes,"Yes, do it",typed,test
+yes,Please do,typed,train
+yes,That would be nice,typed,train
+yes,I'd like that,typed,train
+yes,All right then,typed,train
+yes,yes that's fine,typed,test
+yes,absolutely yes,typed,train
+yes,that's fine with me,typed,train
+yes,"sure, why not",typed,train
+yes,yup,typed,train
+yes,I would love to,typed,test
+yes,by all means,typed,train
+yes,okay let's do that,typed,train
+yes,"yes, exactly what I was after",typed,train
+yes,certainly,typed,train
+yes,of course I do,typed,test
+yes,for sure,typed,train
+yes,I do,typed,train
+yes,I think yes,typed,train
+yes,yes indeed,typed,train
+yes,that works for me,typed,test
+yes,affirmative,typed,train
+yes,I'm in,typed,train
+yes,"please, yes",typed,train
+yes,"okay, go",typed,train
+yes,I believe that's true,typed,test
+yes,I'd say yes,typed,train
+yes,the answer is yes,typed,train
+yes,I like that idea,typed,train
+yes,"yes, you can",typed,train
+yes,that is what I want,typed,test
+yes,Yes plese,misspelled,train
+yes,by all menas,misspelled,train
+yes,I'd liek that,misspelled,train
+no,No,typed,train
+no,No thanks,typed,train
+no,Nope,typed,train
+no,Nah,typed,test
+no,Not really,typed,train
+no,No way,typed,train
+no,Not now,typed,train
+no,Maybe later,typed,train
+no,I'd rather not,typed,test
+no,I don't want to,typed,train
+no,"No, thank you",typed,train
+no,Not today,typed,train
+no,"No, that's all",typed,train
+no,Nothing,typed,test
+no,Nothing else,typed,train
+no,"No, I'm fine",typed,train
+no,Not interested,typed,train
+no,Rather not,typed,train
+no,"no way, forget it",typed,test
+no,definitely not,typed,train
+no,certainly not,typed,train
+no,I don't think so,typed,train
+no,I'd say no,typed,train
+no,absolutely not,typed,test
+no,"no, not at all",typed,train
+no,that's a no,typed,train
+no,no thank you very much,typed,train
+no,I don't need that,typed,train
+no,please don't,typed,test
+no,never,typed,train
+no,not at the moment,typed,train
+no,"no, don't do that",typed,train
+no,negative,typed,train
+no,"I'm good, no thanks",typed,test
+no,"no, I don't",typed,train
+no,under no circumstances,typed,train
+no,I'm afraid not,typed,train
+no,I have to say no,typed,train
+no,the answer is no,typed,test
+no,"no, that would be awful",typed,train
+no,I don't like that idea,typed,train
+no,"no, I want something else",typed,train
+no,that won't do,typed,train
+no,"No, I'm fie",misspelled,train
+no,I dont need that,misspelled,train
+no,"no, I wnat something else",misspelled,train
+dont_know,I don't know,typed,train
+dont_know,No idea,typed,train
+dont_know,I have no idea,typed,train
+dont_know,I'm not sure,typed,test
+dont_know,Maybe,typed,train
+dont_know,Perhaps,typed,train
+dont_know,Could be,typed,train
+dont_know,Hard to say,typed,train
+dont_know,Who knows,typed,test
+dont_know,I can't decide,typed,train
+dont_know,I don't know what to ask,typed,train
+dont_know,I don't know what to say,typed,train
+dont_know,I don't know what I want,typed,train
+dont_know,Beats me,typed,test
+dont_know,Not sure,typed,train
+dont_know,You choose,typed,train
+dont_know,You decide,typed,train
+dont_know,Dunno,typed,train
+dont_know,I'm not certain,typed,test
+dont_know,I really don't know,typed,train
+dont_know,I couldn't tell you,typed,train
+dont_know,it could be either,typed,train
+dont_know,"maybe yes, maybe no",typed,train
+dont_know,possibly,typed,test
+dont_know,I'm undecided,typed,train
+dont_know,"let me see, I'm not sure",typed,train
+dont_know,it depends,typed,train
+dont_know,I haven't decided yet,typed,train
+dont_know,I have no clue,typed,test
+dont_know,who can say,typed,train
+dont_know,your guess is as good as mine,typed,train
+dont_know,can't say for sure,typed,train
+dont_know,I'm in two minds,typed,train
+dont_know,not that I know of,typed,test
+dont_know,probably,typed,train
+dont_know,"surprise me, I can't choose",typed,train
+dont_know,I need to think about it,typed,train
+dont_know,let me think about it,typed,train
+dont_know,I'll think it over,typed,test
+dont_know,either one is fine,typed,train
+dont_know,both are fine with me,typed,train
+dont_know,I can't say yes or no,typed,train
+dont_know,Perahps,misspelled,train
+dont_know,"suprise me, I can't choose",misspelled,train
+dont_know,I don't know what I wannt,misspelled,train
+too_long,Your answers are too long,typed,train
+too_long,Too long,typed,train
+too_long,Too much text,typed,train
+too_long,Keep it short,typed,test
+too_long,Can you be shorter?,typed,train
+too_long,Make it shorter,typed,train
+too_long,Short version please,typed,train
+too_long,Just give me the short version,typed,train
+too_long,In one sentence please,typed,test
+too_long,You talk too much,typed,train
+too_long,That's too much information,typed,train
+too_long,I don't want to read all that,typed,train
+too_long,Get to the point,typed,train
+too_long,Summarise that,typed,test
+too_long,Sum it up,typed,train
+too_long,Can you be brief?,typed,train
+too_long,Less text please,typed,train
+too_long,TLDR,typed,train
+too_long,that's a lot of text,typed,test
+too_long,just the main point please,typed,train
+too_long,can I have the summary,typed,train
+too_long,a shorter answer would be nice,typed,train
+too_long,I only want a short answer,typed,train
+too_long,be brief,typed,test
+too_long,fewer words please,typed,train
+too_long,I stopped reading halfway,typed,train
+too_long,you write novels,typed,train
+too_long,don't write so much,typed,train
+too_long,that was a long answer,typed,test
+too_long,give it to me in one line,typed,train
+too_long,the essentials only,typed,train
+too_long,cut the long story short,typed,train
+too_long,I don't have time to read this,typed,train
+too_long,say it in a few words,typed,test
+too_long,I only want a shotr answer,misspelled,train
+too_long,the essentials ony,misspelled,train
+too_long,You tak too much,misspelled,train
+stop,Stop,typed,train
+stop,Stop it,typed,train
+stop,Stop that,typed,train
+stop,Please stop,typed,test
+stop,Enough,typed,train
+stop,That's enough,typed,train
+stop,Leave me alone,typed,train
+stop,I don't want to talk,typed,train
+stop,I don't want to talk any more,typed,test
+stop,Go away,typed,train
+stop,Let me be,typed,train
+stop,I need some peace and quiet,typed,train
+stop,Not in the mood to talk,typed,train
+stop,Stop asking questions,typed,test
+stop,Stop asking me things,typed,train
+stop,Quit it,typed,train
+stop,Cut it out,typed,train
+stop,Give me some space,typed,train
+stop,please stop talking to me,typed,test
+stop,stop writing,typed,train
+stop,I need to be alone,typed,train
+stop,I want to be left in peace,typed,train
+stop,don't bother me,typed,train
+stop,"not now, leave me",typed,test
+stop,I'd like some quiet,typed,train
+stop,stop that right now,typed,train
+stop,okay stop,typed,train
+stop,no more,typed,train
+stop,no more questions,typed,test
+stop,I've heard enough,typed,train
+stop,can you stop now,typed,train
+stop,give it a rest,typed,train
+stop,I need a break from you,typed,train
+stop,please leave me in peace,typed,test
+stop,Not in the moood to talk,misspelled,train
+stop,Leave me alne,misspelled,train
+stop,Go awya,misspelled,train
+just_kidding,Just kidding,typed,train
+just_kidding,I'm kidding,typed,train
+just_kidding,I was joking,typed,train
+just_kidding,It was a joke,typed,test
+just_kidding,Only joking,typed,train
+just_kidding,Just a joke,typed,train
+just_kidding,I'm only teasing you,typed,train
+just_kidding,I'm pulling your leg,typed,train
+just_kidding,That was sarcasm,typed,test
+just_kidding,I was being sarcastic,typed,train
+just_kidding,Don't take it seriously,typed,train
+just_kidding,I didn't mean that seriously,typed,train
+just_kidding,JK,typed,train
+just_kidding,"Relax, it was a joke",typed,test
+just_kidding,I was only playing,typed,train
+just_kidding,Can't you take a joke?,typed,train
+just_kidding,Gotcha,typed,train
+just_kidding,I fooled you,typed,train
+just_kidding,it was only a bit of fun,typed,test
+just_kidding,I'm messing with you,typed,train
+just_kidding,I was just having fun,typed,train
+just_kidding,"haha, just joking",typed,train
+just_kidding,you know I was joking,typed,train
+just_kidding,"I didn't mean it, I was joking",typed,test
+just_kidding,not serious,typed,train
+just_kidding,I'm being silly,typed,train
+just_kidding,it was meant as a joke,typed,train
+just_kidding,I tricked you,typed,train
+just_kidding,that was irony,typed,test
+just_kidding,I'm just fooling around,typed,train
+just_kidding,don't be so serious,typed,train
+just_kidding,you fell for it,typed,train
+just_kidding,I was testing your humour,typed,train
+just_kidding,not sreious,misspelled,train
+just_kidding,Don't taake it seriously,misspelled,train
+just_kidding,Just a jokke,misspelled,train
+happy,I'm happy,typed,train
+happy,I'm so happy,typed,train
+happy,I feel great,typed,train
+happy,I feel good today,typed,test
+happy,I'm in a good mood,typed,train
+happy,I'm having a great day,typed,train
+happy,Today was a good day,typed,train
+happy,What a beautiful day,typed,train
+happy,Life is good,typed,test
+happy,I'm fine,typed,train
+happy,"I'm fine, thanks",typed,train
+happy,I'm doing well,typed,train
+happy,"I'm good, and you?",typed,train
+happy,Everything is great,typed,test
+happy,I feel wonderful,typed,train
+happy,Couldn't be better,typed,train
+happy,I'm really pleased,typed,train
+happy,I had a lovely day,typed,train
+happy,I'm feeling wonderful today,typed,test
+happy,today is a great day,typed,train
+happy,I'm in high spirits,typed,train
+happy,I feel fantastic,typed,train
+happy,"I'm very well, thanks",typed,train
+happy,things are going well for me,typed,test
+happy,all good here,typed,train
+happy,I'm doing great,typed,train
+happy,I can't complain,typed,train
+happy,I'm content,typed,train
+happy,I had such a good time today,typed,test
+happy,I feel on top of the world,typed,train
+happy,I'm okay,typed,train
+happy,I'm all right,typed,train
+happy,"not bad, thanks",typed,train
+happy,pretty good,typed,test
+happy,I'm smiling all day,typed,train
+happy,I'm feeling much better now,typed,train
+happy,Im really pleased,misspelled,train
+happy,I'm doing grat,misspelled,train
+happy,Im all right,misspelled,train
+sad,I'm sad,typed,train
+sad,I feel sad,typed,train
+sad,I'm a bit sad,typed,train
+sad,I'm feeling down,typed,test
+sad,I feel blue,typed,train
+sad,I'm unhappy,typed,train
+sad,I feel terrible,typed,train
+sad,I'm not doing well,typed,train
+sad,I'm not okay,typed,test
+sad,I feel like crying,typed,train
+sad,I've been crying,typed,train
+sad,I'm depressed today,typed,train
+sad,Nothing makes me happy,typed,train
+sad,I'm down in the dumps,typed,test
+sad,I feel empty,typed,train
+sad,I'm not feeling great,typed,train
+sad,Everything makes me sad,typed,train
+sad,My mood is low,typed,train
+sad,I'm feeling sad today,typed,test
+sad,I've been sad for days,typed,train
+sad,I'm so unhappy,typed,train
+sad,I'm miserable,typed,train
+sad,I feel awful,typed,train
+sad,I'm in tears,typed,test
+sad,I can't stop crying,typed,train
+sad,I'm down today,typed,train
+sad,it makes me so sad,typed,train
+sad,I'm not in good spirits,typed,train
+sad,I'm feeling low,typed,test
+sad,my heart is heavy,typed,train
+sad,today I just want to cry,typed,train
+sad,I lost my joy in things,typed,train
+sad,I'm not happy at the moment,typed,train
+sad,life is hard right now,typed,test
+sad,I feel a bit off,typed,train
+sad,I'm disappointed,typed,train
+sad,I'm down toady,misspelled,train
+sad,I feeel sad,misspelled,train
+sad,Im depressed today,misspelled,train
+bored,I'm bored,typed,train
+bored,I am so bored,typed,train
+bored,This is boring,typed,train
+bored,I have nothing to do,typed,test
+bored,There's nothing to do,typed,train
+bored,Boring day,typed,train
+bored,I'm dying of boredom,typed,train
+bored,"What should I do, I'm bored",typed,train
+bored,Entertain me,typed,test
+bored,I need something to do,typed,train
+bored,Nothing is happening,typed,train
+bored,Today is dull,typed,train
+bored,I'm killing time,typed,train
+bored,I'm just sitting around,typed,test
+bored,Time isn't moving,typed,train
+bored,Got anything interesting?,typed,train
+bored,Bored bored bored,typed,train
+bored,"Keep me company, I'm bored",typed,train
+bored,I don't know what to do with myself,typed,test
+bored,I'm bored to tears,typed,train
+bored,what can I do against boredom,typed,train
+bored,give me something to do,typed,train
+bored,"it's so quiet here, I'm bored",typed,train
+bored,this afternoon never ends,typed,test
+bored,I'm bored at work,typed,train
+bored,I'm waiting and I'm bored,typed,train
+bored,any ideas what I could do,typed,train
+bored,there's nothing on TV,typed,train
+bored,keep me busy,typed,test
+bored,my day is so boring,typed,train
+bored,do you have something fun for me,typed,train
+bored,what can we do now,typed,train
+bored,let's do something,typed,train
+bored,I want to do something fun,typed,test
+bored,"Wht should I do, I'm bored",misspelled,train
+bored,wat can we do now,misspelled,train
+bored,I'm dying of bordom,misspelled,train
+tired,I'm tired,typed,train
+tired,I'm so tired,typed,train
+tired,I'm exhausted,typed,train
+tired,I'm sleepy,typed,test
+tired,I need sleep,typed,train
+tired,I'm worn out,typed,train
+tired,I feel drained,typed,train
+tired,I'm knackered,typed,train
+tired,I could fall asleep right now,typed,test
+tired,I didn't sleep well,typed,train
+tired,I had a short night,typed,train
+tired,I need a rest,typed,train
+tired,I can barely keep my eyes open,typed,train
+tired,What a long day,typed,test
+tired,Long day at work,typed,train
+tired,I have no energy,typed,train
+tired,I'm running on empty,typed,train
+tired,My batteries are flat,typed,train
+tired,I'm dead tired,typed,test
+tired,I'm totally exhausted today,typed,train
+tired,I had a long day,typed,train
+tired,I could sleep for a week,typed,train
+tired,I'm yawning all the time,typed,train
+tired,I woke up too early,typed,test
+tired,I'm still sleepy,typed,train
+tired,I feel worn out after work,typed,train
+tired,I'm so sleepy right now,typed,train
+tired,I need a nap,typed,train
+tired,I need to lie down,typed,test
+tired,my eyes are closing,typed,train
+tired,I'm completely finished,typed,train
+tired,I've been up since five,typed,train
+tired,I worked all day and I'm tired,typed,train
+tired,I'm too tired to think,typed,test
+tired,I'm knacckered,misspelled,train
+tired,I feel won out after work,misspelled,train
+tired,I worked all day and Im tired,misspelled,train
+angry,I'm angry,typed,train
+angry,I'm so angry,typed,train
+angry,I'm furious,typed,train
+angry,I'm mad,typed,test
+angry,I'm annoyed,typed,train
+angry,I'm irritated,typed,train
+angry,This makes me angry,typed,train
+angry,I'm really upset,typed,train
+angry,I'm fed up,typed,test
+angry,I've had enough,typed,train
+angry,I'm losing my patience,typed,train
+angry,Everybody annoys me,typed,train
+angry,My neighbour drives me crazy,typed,train
+angry,My boss makes me angry,typed,test
+angry,I could scream,typed,train
+angry,That makes my blood boil,typed,train
+angry,I hate this,typed,train
+angry,I'm in a bad mood,typed,train
+angry,I'm so mad right now,typed,test
+angry,I'm really angry at my brother,typed,train
+angry,I had an argument with my colleague,typed,train
+angry,that's so unfair,typed,train
+angry,people are so rude,typed,train
+angry,I'm boiling with anger,typed,test
+angry,this drives me mad,typed,train
+angry,I can't believe what he did,typed,train
+angry,he makes me so angry,typed,train
+angry,I'm sick of it,typed,train
+angry,I'm frustrated,typed,test
+angry,it's so frustrating,typed,train
+angry,my computer drives me crazy,typed,train
+angry,I want to shout,typed,train
+angry,I'm in a terrible mood,typed,train
+angry,what an outrage,typed,test
+angry,I'm cross with my sister,typed,train
+angry,I'm really angry at my brotehr,misspelled,train
+angry,thhis drives me mad,misspelled,train
+angry,Im furious,misspelled,train
+stressed,I'm stressed,typed,train
+stressed,I'm so stressed,typed,train
+stressed,I'm under pressure,typed,train
+stressed,I have too much to do,typed,test
+stressed,I have so much work,typed,train
+stressed,Everything is too much,typed,train
+stressed,I'm overwhelmed,typed,train
+stressed,I don't have enough time,typed,train
+stressed,I'm in a hurry,typed,test
+stressed,My head is full,typed,train
+stressed,I can't keep up,typed,train
+stressed,I'm behind with everything,typed,train
+stressed,Work is killing me,typed,train
+stressed,The deadline is tomorrow,typed,test
+stressed,I don't know where to start,typed,train
+stressed,Too many things at once,typed,train
+stressed,It's all too much for me,typed,train
+stressed,I have a hundred things to do,typed,train
+stressed,I have so much going on,typed,test
+stressed,I'm drowning in work,typed,train
+stressed,my to-do list never ends,typed,train
+stressed,I need to calm down,typed,train
+stressed,I don't get a minute's rest,typed,train
+stressed,I'm so busy,typed,test
+stressed,I can't concentrate,typed,train
+stressed,I have so many things in my head,typed,train
+stressed,I'm under a lot of stress at work,typed,train
+stressed,there's so much to do and so little time,typed,train
+stressed,I'm late with everything,typed,test
+stressed,I need more hours in the day,typed,train
+stressed,my boss wants everything today,typed,train
+stressed,"the kids, the job, everything at once",typed,train
+stressed,I can't relax,typed,train
+stressed,I'm rushing from one thing to the next,typed,test
+stressed,I'm dronwing in work,misspelled,train
+stressed,I have a hnudred things to do,misspelled,train
+stressed,I need moore hours in the day,misspelled,train
+worried,I'm worried,typed,train
+worried,I'm nervous,typed,train
+worried,I'm anxious,typed,train
+worried,I'm scared,typed,test
+worried,I'm afraid,typed,train
+worried,I'm frightened,typed,train
+worried,I have a bad feeling,typed,train
+worried,I can't stop worrying,typed,train
+worried,I'm worried about the future,typed,test
+worried,I'm worried about my family,typed,train
+worried,I'm worried about money,typed,train
+worried,What if something goes wrong?,typed,train
+worried,I'm afraid of failing,typed,train
+worried,I feel uneasy,typed,test
+worried,Something is bothering me,typed,train
+worried,I'm panicking a little,typed,train
+worried,I'm afraid of tomorrow,typed,train
+worried,I have butterflies in my stomach,typed,train
+worried,I'm so nervous right now,typed,test
+worried,I'm scared of tomorrow,typed,train
+worried,I worry too much,typed,train
+worried,I have a strange feeling about this,typed,train
+worried,I'm worried about my son,typed,train
+worried,I'm scared of the dentist,typed,test
+worried,I'm afraid of flying,typed,train
+worried,I'm afraid it won't work,typed,train
+worried,what if I can't do it,typed,train
+worried,I'm not sure I can manage it,typed,train
+worried,I feel tense,typed,test
+worried,I'm dreading Monday,typed,train
+worried,I don't feel good about this,typed,train
+worried,"my hands are shaking, I'm so nervous",typed,train
+worried,I hope nothing happens,typed,train
+worried,I'm concerned,typed,test
+worried,I have a srange feeling about this,misspelled,train
+worried,I'm afraid of tomrorow,misspelled,train
+worried,What if soething goes wrong?,misspelled,train
+lonely,I'm lonely,typed,train
+lonely,I feel lonely,typed,train
+lonely,I feel alone,typed,train
+lonely,I'm all alone,typed,test
+lonely,Nobody likes me,typed,train
+lonely,Nobody talks to me,typed,train
+lonely,I have no friends,typed,train
+lonely,I have nobody to talk to,typed,train
+lonely,I miss my friends,typed,test
+lonely,I miss my family,typed,train
+lonely,I miss someone,typed,train
+lonely,Nobody understands me,typed,train
+lonely,I'm alone tonight,typed,train
+lonely,I wish I had someone to talk to,typed,test
+lonely,Everyone has forgotten me,typed,train
+lonely,I feel left out,typed,train
+lonely,Nobody cares about me,typed,train
+lonely,I'm home alone and it's quiet,typed,train
+lonely,I feel so alone,typed,test
+lonely,I have no one,typed,train
+lonely,nobody calls me,typed,train
+lonely,nobody visits me,typed,train
+lonely,I spend every evening alone,typed,train
+lonely,I don't have anyone to talk to,typed,test
+lonely,I miss having people around,typed,train
+lonely,I moved to a new city and know nobody,typed,train
+lonely,my friends never have time for me,typed,train
+lonely,I eat alone every day,typed,train
+lonely,I wish someone was here,typed,test
+lonely,I've been alone all day,typed,train
+lonely,the house is so empty,typed,train
+lonely,I don't belong anywhere,typed,train
+lonely,my children never call,typed,train
+lonely,I feel invisible,typed,test
+lonely,Noboyd cares about me,misspelled,train
+lonely,I have no frends,misspelled,train
+lonely,I feeel alone,misspelled,train
+good_news,I did it,typed,train
+good_news,I made it,typed,train
+good_news,I'm proud of myself,typed,train
+good_news,I have good news,typed,test
+good_news,Great news,typed,train
+good_news,I passed my exam,typed,train
+good_news,I passed the test,typed,train
+good_news,I won,typed,train
+good_news,I finished my project,typed,test
+good_news,I finally finished it,typed,train
+good_news,It worked,typed,train
+good_news,I got it to work,typed,train
+good_news,We won the match,typed,train
+good_news,I solved it,typed,test
+good_news,I'm so proud,typed,train
+good_news,I got a good grade,typed,train
+good_news,I achieved my goal,typed,train
+good_news,I reached the top,typed,train
+good_news,I finally did it,typed,test
+good_news,I managed it,typed,train
+good_news,I got the job,typed,train
+good_news,I passed,typed,train
+good_news,I passed my driving test,typed,train
+good_news,I got into university,typed,test
+good_news,my team won today,typed,train
+good_news,I ran my first marathon,typed,train
+good_news,I finished my book,typed,train
+good_news,I won a prize,typed,train
+good_news,look what I made,typed,test
+good_news,I baked my first bread,typed,train
+good_news,I solved the puzzle,typed,train
+good_news,everything worked out,typed,train
+good_news,my plan worked,typed,train
+good_news,I have wonderful news,typed,test
+good_news,I beat my record,typed,train
+good_news,I'm proud of what I did today,typed,train
+good_news,I got a good grdae,misspelled,train
+good_news,I beta my record,misspelled,train
+good_news,Im proud of myself,misspelled,train
+bad_day,I had a bad day,typed,train
+bad_day,Today was terrible,typed,train
+bad_day,What a terrible day,typed,train
+bad_day,This is not my day,typed,test
+bad_day,Everything went wrong today,typed,train
+bad_day,Today is a disaster,typed,train
+bad_day,I had an awful day at work,typed,train
+bad_day,My day was horrible,typed,train
+bad_day,I failed,typed,test
+bad_day,I failed my exam,typed,train
+bad_day,I lost my job,typed,train
+bad_day,I lost my wallet,typed,train
+bad_day,I missed my train,typed,train
+bad_day,Nothing works today,typed,test
+bad_day,I made a stupid mistake,typed,train
+bad_day,Bad news,typed,train
+bad_day,I have bad news,typed,train
+bad_day,It just isn't working out,typed,train
+bad_day,nothing went right today,typed,test
+bad_day,it was a horrible day,typed,train
+bad_day,I've had a rough day,typed,train
+bad_day,my day was awful,typed,train
+bad_day,what a rubbish day,typed,train
+bad_day,I had a really bad week,typed,test
+bad_day,I didn't get the job,typed,train
+bad_day,I didn't pass,typed,train
+bad_day,I broke my phone,typed,train
+bad_day,my car broke down,typed,train
+bad_day,I spilled coffee all over my shirt,typed,test
+bad_day,I got bad news today,typed,train
+bad_day,they rejected me,typed,train
+bad_day,I messed up,typed,train
+bad_day,I messed everything up,typed,train
+bad_day,we lost the match,typed,test
+bad_day,my plans fell through,typed,train
+bad_day,it's been one of those days,typed,train
+bad_day,I didnt get the job,misspelled,train
+bad_day,I had an awul day at work,misspelled,train
+bad_day,I have bad nesw,misspelled,train
+excited,I'm excited,typed,train
+excited,I'm so excited,typed,train
+excited,I can't wait,typed,train
+excited,I'm looking forward to it,typed,test
+excited,I'm really looking forward to tomorrow,typed,train
+excited,This is going to be great,typed,train
+excited,I'm thrilled,typed,train
+excited,I'm pumped,typed,train
+excited,I'm over the moon,typed,test
+excited,It's finally happening,typed,train
+excited,Tomorrow is the big day,typed,train
+excited,Today is the day,typed,train
+excited,I'm full of energy,typed,train
+excited,I'm counting the days,typed,test
+excited,Only one more day,typed,train
+excited,I'm on cloud nine,typed,train
+excited,So exciting,typed,train
+excited,Yay,typed,train
+excited,I'm so looking forward to the weekend,typed,test
+excited,I can hardly wait,typed,train
+excited,I'm so excited about tomorrow,typed,train
+excited,only two more days,typed,train
+excited,I'm buzzing,typed,train
+excited,I'm bursting with excitement,typed,test
+excited,the concert is tonight,typed,train
+excited,I'm going to see my favourite band,typed,train
+excited,finally the time has come,typed,train
+excited,I've been waiting for this for months,typed,train
+excited,tonight is the night,typed,test
+excited,this will be so much fun,typed,train
+excited,I'm jumping for joy,typed,train
+excited,something great is about to happen,typed,train
+excited,woohoo,typed,train
+excited,hooray,typed,test
+excited,I'm jmping for joy,misspelled,train
+excited,I'm fulll of energy,misspelled,train
+excited,So exicting,misspelled,train
+in_love,I'm in love,typed,train
+in_love,I think I'm in love,typed,train
+in_love,I fell in love,typed,train
+in_love,I have a crush on someone,typed,test
+in_love,I met someone,typed,train
+in_love,I met someone special,typed,train
+in_love,I like a girl,typed,train
+in_love,I like a boy,typed,train
+in_love,She likes me,typed,test
+in_love,He likes me,typed,train
+in_love,I have a date tonight,typed,train
+in_love,I'm going on a date,typed,train
+in_love,I have a new girlfriend,typed,train
+in_love,I have a new boyfriend,typed,test
+in_love,We're getting married,typed,train
+in_love,I'm engaged,typed,train
+in_love,I want to ask someone out,typed,train
+in_love,My heart beats faster when I see them,typed,train
+in_love,I'm so in love,typed,test
+in_love,I've got butterflies because of someone,typed,train
+in_love,I can't stop thinking about her,typed,train
+in_love,I can't stop thinking about him,typed,train
+in_love,there's this girl at work,typed,train
+in_love,there's this boy in my class,typed,test
+in_love,I think he likes me,typed,train
+in_love,I think she likes me,typed,train
+in_love,we kissed,typed,train
+in_love,he asked me out,typed,train
+in_love,she said yes,typed,test
+in_love,I have my first date tomorrow,typed,train
+in_love,I've met the love of my life,typed,train
+in_love,I'm seeing someone new,typed,train
+in_love,I want to tell her that I love her,typed,train
+in_love,how do I tell him that I like him,typed,test
+in_love,I have my fiirst date tomorrow,misspelled,train
+in_love,I want to ask somenoe out,misspelled,train
+in_love,I lkie a girl,misspelled,train
+heartbroken,My heart is broken,typed,train
+heartbroken,I'm heartbroken,typed,train
+heartbroken,My girlfriend left me,typed,train
+heartbroken,My boyfriend left me,typed,test
+heartbroken,My wife left me,typed,train
+heartbroken,My husband left me,typed,train
+heartbroken,We broke up,typed,train
+heartbroken,She left me,typed,train
+heartbroken,He left me,typed,test
+heartbroken,I got dumped,typed,train
+heartbroken,My relationship is over,typed,train
+heartbroken,I'm getting divorced,typed,train
+heartbroken,I still love my ex,typed,train
+heartbroken,I miss my ex,typed,test
+heartbroken,They don't love me back,typed,train
+heartbroken,We're not together any more,typed,train
+heartbroken,I had a fight with my partner,typed,train
+heartbroken,It's over between us,typed,train
+heartbroken,she broke up with me,typed,test
+heartbroken,he broke up with me,typed,train
+heartbroken,my partner left,typed,train
+heartbroken,I was left for someone else,typed,train
+heartbroken,my marriage is over,typed,train
+heartbroken,he cheated on me,typed,test
+heartbroken,she cheated on me,typed,train
+heartbroken,I've been dumped,typed,train
+heartbroken,love hurts,typed,train
+heartbroken,I loved her and she's gone,typed,train
+heartbroken,he doesn't want me any more,typed,test
+heartbroken,she doesn't love me any more,typed,train
+heartbroken,we split up yesterday,typed,train
+heartbroken,I can't get over him,typed,train
+heartbroken,I can't forget her,typed,train
+heartbroken,she said no,typed,test
+heartbroken,my ex has someone new,typed,train
+heartbroken,We borke up,misspelled,train
+heartbroken,my marirage is over,misspelled,train
+heartbroken,I cant forget her,misspelled,train
+grief,My dog died,typed,train
+grief,My cat died,typed,train
+grief,My grandmother died,typed,train
+grief,My grandfather died,typed,test
+grief,My father died,typed,train
+grief,My mother died,typed,train
+grief,My friend died,typed,train
+grief,Someone I love died,typed,train
+grief,I lost someone,typed,test
+grief,I lost a loved one,typed,train
+grief,I'm grieving,typed,train
+grief,Today is the funeral,typed,train
+grief,I have to go to a funeral,typed,train
+grief,We lost our dog,typed,test
+grief,My pet is gone,typed,train
+grief,I miss my grandmother so much,typed,train
+grief,There was a death in my family,typed,train
+grief,It's a year since he passed away,typed,train
+grief,my mum passed away,typed,test
+grief,my dad passed away,typed,train
+grief,my grandpa died last week,typed,train
+grief,my best friend passed away,typed,train
+grief,we buried my uncle today,typed,train
+grief,my husband died,typed,test
+grief,my wife died,typed,train
+grief,my brother died,typed,train
+grief,we had to put our cat to sleep,typed,train
+grief,our dog died yesterday,typed,train
+grief,I'm in mourning,typed,test
+grief,"I miss my father, he's no longer with us",typed,train
+grief,somebody close to me has died,typed,train
+grief,I just came from a funeral,typed,train
+grief,my hamster died,typed,train
+grief,it's the anniversary of my mother's death,typed,test
+grief,I can't believe she's gone for ever,typed,train
+grief,our dog ded yesterday,misspelled,train
+grief,my wiffe died,misspelled,train
+grief,My grandmtoher died,misspelled,train
+feeling_ill,I have a cold,typed,train
+feeling_ill,I've got a cold,typed,train
+feeling_ill,I'm sick,typed,train
+feeling_ill,I'm ill,typed,test
+feeling_ill,I don't feel well,typed,train
+feeling_ill,I'm not feeling well,typed,train
+feeling_ill,I have the flu,typed,train
+feeling_ill,I'm in bed with a cold,typed,train
+feeling_ill,I have a headache,typed,test
+feeling_ill,I've got a runny nose,typed,train
+feeling_ill,I caught a bug,typed,train
+feeling_ill,I'm feeling a bit under the weather,typed,train
+feeling_ill,I'm coughing all day,typed,train
+feeling_ill,My throat is sore,typed,test
+feeling_ill,I'm off sick today,typed,train
+feeling_ill,I called in sick,typed,train
+feeling_ill,I'm staying in bed today,typed,train
+feeling_ill,I have a hangover,typed,train
+feeling_ill,I'm sneezing all the time,typed,test
+feeling_ill,my nose is blocked,typed,train
+feeling_ill,I'm feeling poorly,typed,train
+feeling_ill,I'm a bit sick today,typed,train
+feeling_ill,I have a cough,typed,train
+feeling_ill,I caught something,typed,test
+feeling_ill,I'm staying at home because I'm ill,typed,train
+feeling_ill,I'm not well today,typed,train
+feeling_ill,I have the sniffles,typed,train
+feeling_ill,I feel sick,typed,train
+feeling_ill,my head hurts a little,typed,test
+feeling_ill,I have a stomach bug,typed,train
+feeling_ill,my whole family has the flu,typed,train
+feeling_ill,I'm still ill,typed,train
+feeling_ill,I've lost my voice,typed,train
+feeling_ill,I've got a sore throat,typed,test
+feeling_ill,I'm getting a cold,typed,train
+feeling_ill,I'm getting a colld,misspelled,train
+feeling_ill,Im staying at home because I'm ill,misspelled,train
+feeling_ill,I haev a cold,misspelled,train
+hungry,I'm hungry,typed,train
+hungry,I'm so hungry,typed,train
+hungry,I'm starving,typed,train
+hungry,I'm thirsty,typed,test
+hungry,I need food,typed,train
+hungry,I need a coffee,typed,train
+hungry,I need coffee,typed,train
+hungry,What should I eat?,typed,train
+hungry,What should I cook tonight?,typed,test
+hungry,What's for dinner?,typed,train
+hungry,I'm having lunch,typed,train
+hungry,I'm eating pizza,typed,train
+hungry,I just had dinner,typed,train
+hungry,I'm on a diet,typed,test
+hungry,I could eat a horse,typed,train
+hungry,I want chocolate,typed,train
+hungry,Time for lunch,typed,train
+hungry,I'm cooking right now,typed,train
+hungry,my stomach is rumbling,typed,test
+hungry,I haven't eaten all day,typed,train
+hungry,I skipped breakfast,typed,train
+hungry,is it lunchtime yet,typed,train
+hungry,I want pizza,typed,train
+hungry,I fancy something sweet,typed,test
+hungry,I'm craving chocolate,typed,train
+hungry,I'm making dinner,typed,train
+hungry,I'm having breakfast,typed,train
+hungry,I'm drinking coffee,typed,train
+hungry,dinner is ready,typed,test
+hungry,I'm baking a cake,typed,train
+hungry,I just ate too much,typed,train
+hungry,I'm full,typed,train
+hungry,that was a delicious meal,typed,train
+hungry,I'm dying for a coffee,typed,test
+hungry,what a good lunch,typed,train
+hungry,I need a snack,typed,train
+hungry,I'm so hugry,misspelled,train
+hungry,I skpped breakfast,misspelled,train
+hungry,I wnt chocolate,misspelled,train
+cant_sleep,I can't sleep,typed,train
+cant_sleep,I can't fall asleep,typed,train
+cant_sleep,I'm still awake,typed,train
+cant_sleep,I've been awake all night,typed,test
+cant_sleep,It's three in the morning and I'm awake,typed,train
+cant_sleep,I woke up in the middle of the night,typed,train
+cant_sleep,Sleep won't come,typed,train
+cant_sleep,I keep tossing and turning,typed,train
+cant_sleep,My thoughts keep me awake,typed,test
+cant_sleep,I'm wide awake,typed,train
+cant_sleep,I should be asleep,typed,train
+cant_sleep,It's too hot to sleep,typed,train
+cant_sleep,I'm awake again,typed,train
+cant_sleep,Insomnia again,typed,test
+cant_sleep,Another sleepless night,typed,train
+cant_sleep,I had a nightmare,typed,train
+cant_sleep,I had a bad dream,typed,train
+cant_sleep,My neighbours keep me awake,typed,train
+cant_sleep,I've been lying awake for hours,typed,test
+cant_sleep,I can't get to sleep,typed,train
+cant_sleep,I didn't sleep at all,typed,train
+cant_sleep,it's the middle of the night and I can't sleep,typed,train
+cant_sleep,I wake up every night,typed,train
+cant_sleep,I can't switch off my head at night,typed,test
+cant_sleep,I'm awake at four again,typed,train
+cant_sleep,the full moon keeps me awake,typed,train
+cant_sleep,I'm still up,typed,train
+cant_sleep,why can't I sleep,typed,train
+cant_sleep,counting sheep doesn't work,typed,test
+cant_sleep,I had a terrible dream,typed,train
+cant_sleep,I dreamed something awful,typed,train
+cant_sleep,the noise outside keeps me awake,typed,train
+cant_sleep,I'm restless tonight,typed,train
+cant_sleep,nights are long when you can't sleep,typed,test
+cant_sleep,I didnt sleep at all,misspelled,train
+cant_sleep,Im still awake,misspelled,train
+cant_sleep,I had a nightmaare,misspelled,train
+ashamed,I'm embarrassed,typed,train
+ashamed,That was so embarrassing,typed,train
+ashamed,I feel ashamed,typed,train
+ashamed,I'm ashamed of myself,typed,test
+ashamed,I feel guilty,typed,train
+ashamed,It's all my fault,typed,train
+ashamed,I did something stupid,typed,train
+ashamed,I'm so stupid,typed,train
+ashamed,I'm an idiot,typed,test
+ashamed,I can't do anything right,typed,train
+ashamed,I'm a failure,typed,train
+ashamed,I made a fool of myself,typed,train
+ashamed,I regret it,typed,train
+ashamed,I regret what I said,typed,test
+ashamed,I shouldn't have done that,typed,train
+ashamed,I feel bad about what I did,typed,train
+ashamed,I hurt someone's feelings,typed,train
+ashamed,I forgot her birthday,typed,train
+ashamed,I feel so stupid,typed,test
+ashamed,I feel like an idiot,typed,train
+ashamed,I behaved badly,typed,train
+ashamed,I was mean to my friend,typed,train
+ashamed,I lied to my friend,typed,train
+ashamed,I broke my promise,typed,test
+ashamed,I let everyone down,typed,train
+ashamed,I disappointed my parents,typed,train
+ashamed,I should have known better,typed,train
+ashamed,I'm not good enough,typed,train
+ashamed,I'm useless at everything,typed,test
+ashamed,everybody laughed at me,typed,train
+ashamed,I said something stupid,typed,train
+ashamed,I want to sink into the ground,typed,train
+ashamed,I have a bad conscience,typed,train
+ashamed,I'm so clumsy,typed,test
+ashamed,I ruined everything,typed,train
+ashamed,I called my teacher mum,typed,train
+ashamed,I behaved baly,misspelled,train
+ashamed,I'm a faailure,misspelled,train
+ashamed,I sad something stupid,misspelled,train
+my_birthday,It's my birthday,typed,train
+my_birthday,Today is my birthday,typed,train
+my_birthday,It's my birthday today,typed,train
+my_birthday,I turned forty today,typed,test
+my_birthday,I'm a year older today,typed,train
+my_birthday,My birthday is tomorrow,typed,train
+my_birthday,My birthday is next week,typed,train
+my_birthday,It's my birthday soon,typed,train
+my_birthday,It's my friend's birthday,typed,test
+my_birthday,It's my mother's birthday,typed,train
+my_birthday,We're celebrating my birthday,typed,train
+my_birthday,I'm having a birthday party,typed,train
+my_birthday,Guess whose birthday it is,typed,train
+my_birthday,I'm the birthday child,typed,test
+my_birthday,I got a birthday present,typed,train
+my_birthday,Sing happy birthday to me,typed,train
+my_birthday,Happy birthday,typed,train
+my_birthday,Happy birthday {name},typed,train
+my_birthday,I'm turning thirty today,typed,test
+my_birthday,today I'm eighteen,typed,train
+my_birthday,it's my special day today,typed,train
+my_birthday,tomorrow I'll be a year older,typed,train
+my_birthday,I have my birthday on Sunday,typed,train
+my_birthday,I'm celebrating today,typed,test
+my_birthday,I got lots of presents,typed,train
+my_birthday,it's my son's birthday today,typed,train
+my_birthday,it's my wife's birthday,typed,train
+my_birthday,we have a birthday in the family,typed,train
+my_birthday,"I'm getting old, it's my birthday",typed,test
+my_birthday,"congratulate me, it's my birthday",typed,train
+my_birthday,happy birthday to me,typed,train
+my_birthday,happy birthday to you,typed,train
+my_birthday,many happy returns,typed,train
+my_birthday,I've just blown out the candles,typed,test
+my_birthday,Hapy birthday {name},misspelled,train
+my_birthday,many happy rteurns,misspelled,train
+my_birthday,I'm a year oldeer today,misspelled,train
+christmas,Merry Christmas,typed,train
+christmas,Happy Christmas,typed,train
+christmas,Happy holidays,typed,train
+christmas,Season's greetings,typed,test
+christmas,Happy Easter,typed,train
+christmas,Merry Christmas {name},typed,train
+christmas,Merry Christmas to you and your family,typed,train
+christmas,Happy Hanukkah,typed,train
+christmas,Eid Mubarak,typed,test
+christmas,Happy Diwali,typed,train
+christmas,Happy Halloween,typed,train
+christmas,Happy Valentine's Day,typed,train
+christmas,Happy Thanksgiving,typed,train
+christmas,Happy Mother's Day,typed,test
+christmas,I love Christmas,typed,train
+christmas,I'm decorating the tree,typed,train
+christmas,What do you want for Christmas?,typed,train
+christmas,Did you get any presents?,typed,train
+christmas,happy holidays to you,typed,test
+christmas,a merry Christmas to all,typed,train
+christmas,have a wonderful Christmas,typed,train
+christmas,Christmas is coming,typed,train
+christmas,it's Christmas Eve,typed,train
+christmas,I'm wrapping presents,typed,test
+christmas,we're having Christmas dinner,typed,train
+christmas,happy Easter to you,typed,train
+christmas,happy Carnival,typed,train
+christmas,have a happy Easter,typed,train
+christmas,happy Father's Day,typed,test
+christmas,happy Ramadan,typed,train
+christmas,trick or treat,typed,train
+christmas,I'm waiting for Santa,typed,train
+christmas,Santa was here,typed,train
+christmas,enjoy the holidays,typed,test
+christmas,peaceful holidays to you,typed,train
+christmas,it's the first of Advent,typed,train
+christmas,a merrry Christmas to all,misspelled,train
+christmas,peaceful holiddays to you,misspelled,train
+christmas,Happy Diawli,misspelled,train
+new_year,Happy New Year,typed,train
+new_year,Happy New Year {name},typed,train
+new_year,A happy new year to you,typed,train
+new_year,All the best for the new year,typed,test
+new_year,Have a good start to the new year,typed,train
+new_year,Good start into the new year,typed,train
+new_year,"New year, new me",typed,train
+new_year,Do you have any new year's resolutions?,typed,train
+new_year,What are your resolutions?,typed,test
+new_year,My resolution is to read more,typed,train
+new_year,It's New Year's Eve,typed,train
+new_year,The year is almost over,typed,train
+new_year,Another year is over,typed,train
+new_year,Best wishes for the new year,typed,test
+new_year,See you next year,typed,train
+new_year,Cheers to the new year,typed,train
+new_year,I'm celebrating New Year's Eve,typed,train
+new_year,What a year it was,typed,train
+new_year,have a happy new year,typed,test
+new_year,happy New Year's Eve,typed,train
+new_year,I wish you a happy new year,typed,train
+new_year,a good new year to everyone,typed,train
+new_year,the new year is here,typed,train
+new_year,it's almost midnight on New Year's Eve,typed,test
+new_year,welcome to the new year,typed,train
+new_year,here's to a better year,typed,train
+new_year,I want to change a lot this year,typed,train
+new_year,I made a resolution,typed,train
+new_year,this year I'll do more sport,typed,test
+new_year,"cheers, a new year",typed,train
+new_year,what are your plans for the new year,typed,train
+new_year,let's hope for a good year,typed,train
+new_year,goodbye to the old year,typed,train
+new_year,I'm glad this year is over,typed,test
+new_year,Whhat a year it was,misspelled,train
+new_year,I wnat to change a lot this year,misspelled,train
+new_year,Good start intto the new year,misspelled,train
+weekend,Have a nice weekend,typed,train
+weekend,Happy weekend,typed,train
+weekend,It's the weekend,typed,train
+weekend,Finally weekend,typed,test
+weekend,Thank God it's Friday,typed,train
+weekend,TGIF,typed,train
+weekend,It's Friday,typed,train
+weekend,I hate Mondays,typed,train
+weekend,It's Monday again,typed,test
+weekend,Monday already,typed,train
+weekend,How was your weekend?,typed,train
+weekend,What are you doing this weekend?,typed,train
+weekend,I have the day off,typed,train
+weekend,I'm off tomorrow,typed,test
+weekend,No work today,typed,train
+weekend,I have a day off work,typed,train
+weekend,I'm working this weekend,typed,train
+weekend,The weekend was too short,typed,train
+weekend,have a great weekend,typed,test
+weekend,enjoy your weekend,typed,train
+weekend,the weekend is here,typed,train
+weekend,it's finally Friday,typed,train
+weekend,two days off,typed,train
+weekend,I don't have to work tomorrow,typed,test
+weekend,I can sleep in tomorrow,typed,train
+weekend,it's Sunday and I'm lazy,typed,train
+weekend,Mondays are the worst,typed,train
+weekend,back to work tomorrow,typed,train
+weekend,the weekend went by so fast,typed,test
+weekend,I love Fridays,typed,train
+weekend,I have a long weekend,typed,train
+weekend,my weekend was great,typed,train
+weekend,I did nothing all weekend,typed,train
+weekend,another week begins,typed,test
+weekend,the week is over at last,typed,train
+weekend,two dyas off,misspelled,train
+weekend,Have a nice weekeend,misspelled,train
+weekend,the week is oer at last,misspelled,train
+travel,I'm going on holiday,typed,train
+travel,I'm on holiday,typed,train
+travel,I'm on vacation,typed,train
+travel,I'm going on a trip,typed,test
+travel,I'm travelling tomorrow,typed,train
+travel,I'm at the airport,typed,train
+travel,I'm on the train,typed,train
+travel,I'm going to the beach,typed,train
+travel,I'm packing my suitcase,typed,test
+travel,I'm flying to Spain,typed,train
+travel,We're going camping,typed,train
+travel,I just came back from my holiday,typed,train
+travel,My holiday was great,typed,train
+travel,I need a vacation,typed,test
+travel,My holiday starts tomorrow,typed,train
+travel,I'm going home for a few days,typed,train
+travel,I'm on the road,typed,train
+travel,I'm visiting my family,typed,train
+travel,I'm leaving for Italy tomorrow,typed,test
+travel,we're off to the mountains,typed,train
+travel,I'm driving to the coast,typed,train
+travel,my plane leaves soon,typed,train
+travel,I'm waiting for my train,typed,train
+travel,I'm at the beach right now,typed,test
+travel,we're on our way,typed,train
+travel,the holidays start today,typed,train
+travel,I'm back from my trip,typed,train
+travel,we had a wonderful trip,typed,train
+travel,I can't wait to travel again,typed,test
+travel,I'm seeing the sea for the first time,typed,train
+travel,my bags are packed,typed,train
+travel,I'm sitting in the bus,typed,train
+travel,I'm on a road trip with friends,typed,train
+travel,I've arrived,typed,test
+travel,we're staying at a lovely hotel,typed,train
+travel,I'm going to visit my grandparents,typed,train
+travel,the holidays sart today,misspelled,train
+travel,my baggs are packed,misspelled,train
+travel,Were going camping,misspelled,train
+exam_soon,I have an exam tomorrow,typed,train
+exam_soon,I have a test tomorrow,typed,train
+exam_soon,I have a job interview,typed,train
+exam_soon,My interview is tomorrow,typed,test
+exam_soon,I have my driving test today,typed,train
+exam_soon,I have to give a presentation,typed,train
+exam_soon,I have to give a speech,typed,train
+exam_soon,Wish me luck,typed,train
+exam_soon,Cross your fingers for me,typed,test
+exam_soon,I'm studying for an exam,typed,train
+exam_soon,I have to study,typed,train
+exam_soon,I have so much homework,typed,train
+exam_soon,Tomorrow is my first day at work,typed,train
+exam_soon,My exam is next week,typed,test
+exam_soon,I have an important meeting,typed,train
+exam_soon,I'm nervous about my exam,typed,train
+exam_soon,I'm preparing for my exam,typed,train
+exam_soon,It's my big match tomorrow,typed,train
+exam_soon,my exam is on Friday,typed,test
+exam_soon,I'm sitting an exam today,typed,train
+exam_soon,I'm taking my driving test tomorrow,typed,train
+exam_soon,I have an interview today,typed,train
+exam_soon,keep your fingers crossed for me,typed,train
+exam_soon,I need luck today,typed,test
+exam_soon,I'm about to go on stage,typed,train
+exam_soon,I have to talk in front of the whole class,typed,train
+exam_soon,I'm learning for a test,typed,train
+exam_soon,I have finals this week,typed,train
+exam_soon,I start my new job tomorrow,typed,test
+exam_soon,tomorrow I have to present my work,typed,train
+exam_soon,I have a big day at work tomorrow,typed,train
+exam_soon,I'm revising all day,typed,train
+exam_soon,I hope I pass,typed,train
+exam_soon,I'm so nervous about the interview,typed,test
+exam_soon,Tomorrow is my first day at wrk,misspelled,train
+exam_soon,I hvae a job interview,misspelled,train
+exam_soon,keep yor fingers crossed for me,misspelled,train
+family_news,We're having a baby,typed,train
+family_news,I'm pregnant,typed,train
+family_news,My wife is pregnant,typed,train
+family_news,I'm going to be a father,typed,test
+family_news,I'm going to be a mother,typed,train
+family_news,Our baby was born,typed,train
+family_news,I'm an uncle now,typed,train
+family_news,I became a grandmother,typed,train
+family_news,We got married,typed,test
+family_news,I got married,typed,train
+family_news,I got a new job,typed,train
+family_news,I got promoted,typed,train
+family_news,I'm retiring,typed,train
+family_news,We're moving house,typed,test
+family_news,I bought a house,typed,train
+family_news,We got a puppy,typed,train
+family_news,I have a new cat,typed,train
+family_news,My daughter starts school today,typed,train
+family_news,we're expecting a baby,typed,test
+family_news,I'm having a baby,typed,train
+family_news,it's a girl,typed,train
+family_news,it's a boy,typed,train
+family_news,I became a father today,typed,train
+family_news,I became a mother,typed,test
+family_news,my sister had a baby,typed,train
+family_news,my daughter is getting married,typed,train
+family_news,my son got married,typed,train
+family_news,we got engaged,typed,train
+family_news,we're moving in together,typed,test
+family_news,I'm moving to another city,typed,train
+family_news,I found a new flat,typed,train
+family_news,I have a new job,typed,train
+family_news,I'm going to be a grandfather,typed,train
+family_news,I quit my job,typed,test
+family_news,I'm starting my own business,typed,train
+family_news,we adopted a dog,typed,train
+family_news,my son said his first word,typed,train
+family_news,my daughter took her first steps,typed,train
+family_news,I got marrried,misspelled,train
+family_news,Im starting my own business,misspelled,train
+family_news,my son siad his first word,misspelled,train
+joke,Tell me a joke,typed,train
+joke,Do you know a joke?,typed,train
+joke,Do you know any jokes?,typed,train
+joke,Make me laugh,typed,test
+joke,Say something funny,typed,train
+joke,Tell me something funny,typed,train
+joke,Another joke,typed,train
+joke,One more joke please,typed,train
+joke,I need a laugh,typed,test
+joke,Can you be funny?,typed,train
+joke,Be funny,typed,train
+joke,Do you have a sense of humour?,typed,train
+joke,Cheer me up,typed,train
+joke,Joke please,typed,test
+joke,Tell me a bad joke,typed,train
+joke,Got any jokes?,typed,train
+joke,Tell me your best joke,typed,train
+joke,Know any good ones?,typed,train
+joke,tell me something to laugh about,typed,test
+joke,got a joke for me,typed,train
+joke,are you able to tell jokes,typed,train
+joke,"a joke, please",typed,train
+joke,give me a joke,typed,train
+joke,I want to hear a joke,typed,test
+joke,do you know something funny,typed,train
+joke,say something that makes me laugh,typed,train
+joke,have you heard any good jokes lately,typed,train
+joke,"tell me another one, that was fun",typed,train
+joke,tell me a dad joke,typed,test
+joke,a short joke please,typed,train
+joke,I could use a joke,typed,train
+joke,what's the funniest thing you know,typed,train
+joke,amuse me,typed,train
+joke,crack a joke,typed,test
+joke,are you good at jokes,typed,train
+joke,hit me with a joke,typed,train
+joke,"a joke with an animal in it, please",typed,train
+joke,"tell me another one, taht was fun",misspelled,train
+joke,waht's the funniest thing you know,misspelled,train
+joke,Know any good onse?,misspelled,train
+riddle,Give me a riddle,typed,train
+riddle,Tell me a riddle,typed,train
+riddle,Do you know a riddle?,typed,train
+riddle,Do you know any riddles?,typed,test
+riddle,I like riddles,typed,train
+riddle,Ask me a riddle,typed,train
+riddle,Another riddle,typed,train
+riddle,Test my brain,typed,train
+riddle,Give me a brain teaser,typed,test
+riddle,Give me a puzzle,typed,train
+riddle,Challenge me,typed,train
+riddle,Quiz me,typed,train
+riddle,Ask me a question,typed,train
+riddle,Ask me something,typed,test
+riddle,I have a riddle for you,typed,train
+riddle,Can you solve a riddle?,typed,train
+riddle,Riddle me this,typed,train
+riddle,Let me solve something,typed,train
+riddle,let's do a riddle,typed,test
+riddle,I want a riddle,typed,train
+riddle,can you give me a riddle,typed,train
+riddle,a riddle please,typed,train
+riddle,do you have a puzzle for me,typed,train
+riddle,let me guess something,typed,test
+riddle,give me something to guess,typed,train
+riddle,test me,typed,train
+riddle,test my knowledge,typed,train
+riddle,ask me anything,typed,train
+riddle,give me a hard question,typed,test
+riddle,I love puzzles,typed,train
+riddle,give me a tricky question,typed,train
+riddle,"come on, quiz me",typed,train
+riddle,let's do a quiz,typed,train
+riddle,I bet you can't solve this riddle,typed,test
+riddle,one more riddle,typed,train
+riddle,give me something to think about,typed,train
+riddle,Let me solve soomething,misspelled,train
+riddle,Riddle me thsi,misspelled,train
+riddle,I wnat a riddle,misspelled,train
+story,Tell me a story,typed,train
+story,Do you know a story?,typed,train
+story,Tell me a bedtime story,typed,train
+story,Tell me a fairy tale,typed,test
+story,Make up a story,typed,train
+story,Read me a story,typed,train
+story,I want to hear a story,typed,train
+story,Tell me a short story,typed,train
+story,Once upon a time,typed,test
+story,Tell me a scary story,typed,train
+story,Tell me something about your life,typed,train
+story,Write me a poem,typed,train
+story,Do you know a poem?,typed,train
+story,Recite a poem,typed,test
+story,Tell me a love story,typed,train
+story,Can you write a story?,typed,train
+story,Story time,typed,train
+story,Tell me a tale,typed,train
+story,could you tell me a story,typed,test
+story,I'd like to hear a story,typed,train
+story,read something to me,typed,train
+story,tell the kids a story,typed,train
+story,tell me a story about a dragon,typed,train
+story,do you know any stories,typed,test
+story,do you know any fairy tales,typed,train
+story,a story please,typed,train
+story,tell me a funny story,typed,train
+story,write a poem for me,typed,train
+story,can you write poems,typed,test
+story,say a poem,typed,train
+story,make up a poem about me,typed,train
+story,tell me a long story,typed,train
+story,a good night story please,typed,train
+story,invent a story for me,typed,test
+story,tell me how it all began,typed,train
+story,Tel me a love story,misspelled,train
+story,telll me how it all began,misspelled,train
+story,Tlel me a tale,misspelled,train
+sing,Sing a song,typed,train
+sing,Sing for me,typed,train
+sing,Can you sing?,typed,train
+sing,Sing something,typed,test
+sing,Do you sing?,typed,train
+sing,Can you rap?,typed,train
+sing,Can you dance?,typed,train
+sing,Dance for me,typed,train
+sing,Do you dance?,typed,test
+sing,Play some music,typed,train
+sing,Play a song,typed,train
+sing,Can you whistle?,typed,train
+sing,Hum a melody,typed,train
+sing,Sing me a lullaby,typed,test
+sing,Do a little dance,typed,train
+sing,Let's dance,typed,train
+sing,Can you beatbox?,typed,train
+sing,Sing with me,typed,train
+sing,let me hear you sing,typed,test
+sing,I'd like to hear you sing,typed,train
+sing,sing me a song,typed,train
+sing,can you sing me something,typed,train
+sing,do you know any songs,typed,train
+sing,sing something nice,typed,test
+sing,can you make music,typed,train
+sing,do you know how to dance,typed,train
+sing,show me your moves,typed,train
+sing,dance with me,typed,train
+sing,do a rap,typed,test
+sing,sing my favourite song,typed,train
+sing,are you a good singer,typed,train
+sing,will you sing for me,typed,train
+sing,let's sing together,typed,train
+sing,do karaoke with me,typed,test
+sing,can you hum,typed,train
+sing,Let's dannce,misspelled,train
+sing,sing my favourite sogn,misspelled,train
+sing,lets sing together,misspelled,train
+play_game,Let's play a game,typed,train
+play_game,Do you want to play?,typed,train
+play_game,Can we play a game?,typed,train
+play_game,I want to play a game,typed,test
+play_game,Play with me,typed,train
+play_game,Let's play,typed,train
+play_game,What games do you know?,typed,train
+play_game,Can you play chess?,typed,train
+play_game,Let's play chess,typed,test
+play_game,"Rock, paper, scissors",typed,train
+play_game,Heads or tails?,typed,train
+play_game,Flip a coin,typed,train
+play_game,Roll the dice,typed,train
+play_game,Truth or dare,typed,test
+play_game,Let's play twenty questions,typed,train
+play_game,Do you want to play cards?,typed,train
+play_game,I spy with my little eye,typed,train
+play_game,Pick a number,typed,train
+play_game,do you know any games,typed,test
+play_game,which game can we play,typed,train
+play_game,how about a game,typed,train
+play_game,let's play a round,typed,train
+play_game,play a game with me,typed,train
+play_game,toss a coin,typed,test
+play_game,let a coin decide for me,typed,train
+play_game,could you throw a coin,typed,train
+play_game,heads,typed,train
+play_game,tails,typed,train
+play_game,roll a dice,typed,test
+play_game,throw the dice for me,typed,train
+play_game,roll two dice,typed,train
+play_game,think of a number,typed,train
+play_game,"I'm thinking of a number, guess it",typed,train
+play_game,let's play hangman,typed,test
+play_game,let's play tic-tac-toe,typed,train
+play_game,I bet I can beat you,typed,train
+play_game,shall we play something,typed,train
+play_game,hide and seek,typed,train
+play_game,couuld you throw a coin,misspelled,train
+play_game,What games do you knnow?,misspelled,train
+play_game,Heads or taisl?,misspelled,train
+surprise_me,Surprise me,typed,train
+surprise_me,Tell me something interesting,typed,train
+surprise_me,Tell me something,typed,train
+surprise_me,Tell me something I don't know,typed,test
+surprise_me,Give me a fun fact,typed,train
+surprise_me,Tell me a fun fact,typed,train
+surprise_me,Do you know something interesting?,typed,train
+surprise_me,Amaze me,typed,train
+surprise_me,Teach me something,typed,test
+surprise_me,Teach me something new,typed,train
+surprise_me,What's the most interesting thing you know?,typed,train
+surprise_me,Tell me a secret,typed,train
+surprise_me,Tell me anything,typed,train
+surprise_me,Impress me,typed,test
+surprise_me,Random fact please,typed,train
+surprise_me,Show me something cool,typed,train
+surprise_me,I want to learn something new,typed,train
+surprise_me,Inspire me,typed,train
+surprise_me,tell me some trivia,typed,test
+surprise_me,do you have a fun fact for me,typed,train
+surprise_me,what's a fun fact,typed,train
+surprise_me,give me some trivia,typed,train
+surprise_me,I'd like to hear a fun fact,typed,train
+surprise_me,share something interesting with me,typed,test
+surprise_me,say something clever,typed,train
+surprise_me,say something smart,typed,train
+surprise_me,tell me something new,typed,train
+surprise_me,what can you teach me,typed,train
+surprise_me,tell me something surprising,typed,test
+surprise_me,what did you find most surprising,typed,train
+surprise_me,do you know a strange fact,typed,train
+surprise_me,blow my mind,typed,train
+surprise_me,fun fact please,typed,train
+surprise_me,tell me something crazy,typed,test
+surprise_me,let me learn something today,typed,train
+surprise_me,what should I know,typed,train
+surprise_me,make me smarter,typed,train
+surprise_me,tell me something surprising about anything,typed,train
+surprise_me,give me one piece of trivia,typed,test
+surprise_me,what's a cool fact,typed,train
+surprise_me,know any good trivia,typed,train
+surprise_me,what did you find most surrpising,misspelled,train
+surprise_me,What's the most interesting thing you konw?,misspelled,train
+surprise_me,make me smaarter,misspelled,train
+love_you,I love you,typed,train
+love_you,I love you {name},typed,train
+love_you,Do you love me?,typed,train
+love_you,Will you marry me?,typed,test
+love_you,Marry me,typed,train
+love_you,I want to marry you,typed,train
+love_you,Be my girlfriend,typed,train
+love_you,Be my boyfriend,typed,train
+love_you,Kiss me,typed,test
+love_you,Give me a hug,typed,train
+love_you,Can I hug you?,typed,train
+love_you,Give me a kiss,typed,train
+love_you,Will you go out with me?,typed,train
+love_you,Do you want to go on a date?,typed,test
+love_you,I have a crush on you,typed,train
+love_you,You're my soulmate,typed,train
+love_you,I think I'm falling for you,typed,train
+love_you,I need a hug,typed,train
+love_you,I'm in love with you,typed,test
+love_you,I think I love you,typed,train
+love_you,do you like me,typed,train
+love_you,could you love me,typed,train
+love_you,do you have feelings for me,typed,train
+love_you,would you marry me,typed,test
+love_you,be mine,typed,train
+love_you,let's get married,typed,train
+love_you,I want to kiss you,typed,train
+love_you,hold me,typed,train
+love_you,hug me,typed,test
+love_you,sending you a hug,typed,train
+love_you,you're my one true love,typed,train
+love_you,you're so sexy,typed,train
+love_you,you turn me on,typed,train
+love_you,are you flirting with me,typed,test
+love_you,let's go out together,typed,train
+love_you,can I have a kiss,typed,train
+love_you,I adore you,typed,train
+love_you,you mean a lot to me,typed,train
+love_you,you're my one true loe,misspelled,train
+love_you,I thinnk I'm falling for you,misspelled,train
+love_you,be mnie,misspelled,train
+laughing,Haha,typed,train
+laughing,Hahaha,typed,train
+laughing,Ha ha,typed,train
+laughing,LOL,typed,test
+laughing,ROFL,typed,train
+laughing,Hehe,typed,train
+laughing,LMAO,typed,train
+laughing,That's funny,typed,train
+laughing,That was funny,typed,test
+laughing,Very funny,typed,train
+laughing,You're hilarious,typed,train
+laughing,Good one,typed,train
+laughing,That made me laugh,typed,train
+laughing,I'm laughing out loud,typed,test
+laughing,I'm in stitches,typed,train
+laughing,I can't stop laughing,typed,train
+laughing,Funny joke,typed,train
+laughing,"Haha, nice one",typed,train
+laughing,ha,typed,test
+laughing,haha very good,typed,train
+laughing,hahahaha,typed,train
+laughing,heh,typed,train
+laughing,lol that's good,typed,train
+laughing,that's hilarious,typed,test
+laughing,you crack me up,typed,train
+laughing,I had to laugh,typed,train
+laughing,I'm dying of laughter,typed,train
+laughing,that's a good one,typed,train
+laughing,what a funny answer,typed,test
+laughing,so funny,typed,train
+laughing,I'm still laughing,typed,train
+laughing,that joke was great,typed,train
+laughing,tee hee,typed,train
+laughing,I nearly fell off my chair laughing,typed,test
+laughing,you made me smile,typed,train
+laughing,Im in stitches,misspelled,train
+laughing,Very funyn,misspelled,train
+laughing,Hee,misspelled,train
+guess_what,Guess what,typed,train
+guess_what,Guess what happened,typed,train
+guess_what,Guess what happened today,typed,train
+guess_what,You won't believe this,typed,test
+guess_what,You'll never guess,typed,train
+guess_what,Do you want to hear something?,typed,train
+guess_what,I have to tell you something,typed,train
+guess_what,I need to tell you something,typed,train
+guess_what,Listen to this,typed,test
+guess_what,You know what?,typed,train
+guess_what,I have news,typed,train
+guess_what,Big news,typed,train
+guess_what,Something happened,typed,train
+guess_what,Something funny happened today,typed,test
+guess_what,Can I tell you something?,typed,train
+guess_what,I have something to say,typed,train
+guess_what,I've got something to tell you,typed,train
+guess_what,Did you hear the news?,typed,train
+guess_what,guess what I did today,typed,test
+guess_what,guess who I met,typed,train
+guess_what,you'll never believe what happened,typed,train
+guess_what,I've got some news for you,typed,train
+guess_what,I have some news,typed,train
+guess_what,do you know what happened to me,typed,test
+guess_what,let me tell you something,typed,train
+guess_what,may I tell you something,typed,train
+guess_what,something strange happened to me,typed,train
+guess_what,something unbelievable just happened,typed,train
+guess_what,I have something to show you,typed,test
+guess_what,you have to hear this,typed,train
+guess_what,I want to tell you what happened,typed,train
+guess_what,have you heard,typed,train
+guess_what,I must tell you about my day,typed,train
+guess_what,want to know what I did,typed,test
+guess_what,I've got a surprise,typed,train
+guess_what,have you head,misspelled,train
+guess_what,I must tel you about my day,misspelled,train
+guess_what,Guess what hapened today,misspelled,train
+insult,You're stupid,typed,train
+insult,You are an idiot,typed,train
+insult,You're dumb,typed,train
+insult,Stupid bot,typed,test
+insult,Stupid machine,typed,train
+insult,You're so dumb,typed,train
+insult,You're a moron,typed,train
+insult,You're ugly,typed,train
+insult,You stink,typed,test
+insult,You suck,typed,train
+insult,You're an ass,typed,train
+insult,Dumb robot,typed,train
+insult,You're crazy,typed,train
+insult,You're weird,typed,test
+insult,You're a loser,typed,train
+insult,You're a liar,typed,train
+insult,You're rude,typed,train
+insult,Screw you,typed,train
+insult,you're an idiot,typed,test
+insult,you idiot,typed,train
+insult,you fool,typed,train
+insult,you're so stupid,typed,train
+insult,you're a dumb machine,typed,train
+insult,you piece of junk,typed,test
+insult,you're a stupid computer,typed,train
+insult,you're brainless,typed,train
+insult,are you stupid,typed,train
+insult,how dumb are you,typed,train
+insult,you're such an idiot,typed,test
+insult,you're a joke,typed,train
+insult,you're pathetic,typed,train
+insult,you're nuts,typed,train
+insult,you're disgusting,typed,train
+insult,go to hell,typed,test
+insult,get lost,typed,train
+insult,you're a pain,typed,train
+insult,you're arrogant,typed,train
+insult,you're full of nonsense,typed,train
+insult,Youre a moron,misspelled,train
+insult,you're full of nonsesne,misspelled,train
+insult,youre arrogant,misspelled,train
+useless,You're useless,typed,train
+useless,You're no help,typed,train
+useless,You're not helping,typed,train
+useless,You can't do anything,typed,test
+useless,You know nothing,typed,train
+useless,You don't know anything,typed,train
+useless,You never understand me,typed,train
+useless,You're boring,typed,train
+useless,You're annoying,typed,test
+useless,You're slow,typed,train
+useless,This is a waste of time,typed,train
+useless,What a waste of time,typed,train
+useless,You're worthless,typed,train
+useless,Even my toaster is smarter,typed,test
+useless,My old phone was better than you,typed,train
+useless,You always say the same thing,typed,train
+useless,You don't listen,typed,train
+useless,This doesn't work at all,typed,train
+useless,you are not very helpful,typed,test
+useless,you're not much help,typed,train
+useless,that didn't help me,typed,train
+useless,you can't even answer that,typed,train
+useless,is that all you can do,typed,train
+useless,you never know anything,typed,test
+useless,why are you so bad at this,typed,train
+useless,you're a waste of time,typed,train
+useless,you don't get anything right,typed,train
+useless,what are you good for anyway,typed,train
+useless,you're so slow,typed,test
+useless,you're so boring,typed,train
+useless,every other bot is better than you,typed,train
+useless,you don't understand anything,typed,train
+useless,why don't you know that,typed,train
+useless,you should know that,typed,test
+useless,I expected more from you,typed,train
+useless,this program is bad,typed,train
+useless,you give me the same answer every time,typed,train
+useless,You never unedrstand me,misspelled,train
+useless,that didn't hellp me,misspelled,train
+useless,You're wothless,misspelled,train
+shut_up,Shut up,typed,train
+shut_up,Shut your mouth,typed,train
+shut_up,Be quiet,typed,train
+shut_up,Quiet,typed,test
+shut_up,Silence,typed,train
+shut_up,Zip it,typed,train
+shut_up,Shut it,typed,train
+shut_up,Oh shut up,typed,train
+shut_up,Just shut up,typed,test
+shut_up,Will you be quiet?,typed,train
+shut_up,Hold your tongue,typed,train
+shut_up,Stop talking,typed,train
+shut_up,Not another word,typed,train
+shut_up,Don't talk to me,typed,test
+shut_up,I don't want to hear it,typed,train
+shut_up,Can you please be quiet?,typed,train
+shut_up,Hush,typed,train
+shut_up,Keep quiet,typed,train
+shut_up,stop your chatter,typed,test
+shut_up,will you shut up,typed,train
+shut_up,keep your mouth shut,typed,train
+shut_up,shush,typed,train
+shut_up,shhh,typed,train
+shut_up,quiet please,typed,test
+shut_up,quiet down,typed,train
+shut_up,silence please,typed,train
+shut_up,I said be quiet,typed,train
+shut_up,no talking,typed,train
+shut_up,not a word more,typed,test
+shut_up,stop babbling,typed,train
+shut_up,"you're too loud, be quiet",typed,train
+shut_up,can't you just be silent,typed,train
+shut_up,please be silent,typed,train
+shut_up,I don't want to hear another word,typed,test
+shut_up,pipe down,typed,train
+shut_up,can't you jsut be silent,misspelled,train
+shut_up,silence pelase,misspelled,train
+shut_up,will you shuut up,misspelled,train
+hate_you,I hate you,typed,train
+hate_you,I don't like you,typed,train
+hate_you,I can't stand you,typed,train
+hate_you,You're the worst,typed,test
+hate_you,I'm angry with you,typed,train
+hate_you,I'm mad at you,typed,train
+hate_you,I'm disappointed in you,typed,train
+hate_you,I'm done with you,typed,train
+hate_you,I never want to talk to you again,typed,test
+hate_you,You disappoint me,typed,train
+hate_you,I don't trust you,typed,train
+hate_you,I don't want you,typed,train
+hate_you,I want another assistant,typed,train
+hate_you,I want to talk to a real person,typed,test
+hate_you,Get me a human,typed,train
+hate_you,You make me angry,typed,train
+hate_you,You get on my nerves,typed,train
+hate_you,You'll never be human,typed,train
+hate_you,I really hate you,typed,test
+hate_you,I dislike you,typed,train
+hate_you,I'm so angry with you,typed,train
+hate_you,you make me sick,typed,train
+hate_you,I don't want to talk to you any more,typed,train
+hate_you,I'm sick of you,typed,test
+hate_you,I'm tired of you,typed,train
+hate_you,I've had enough of you,typed,train
+hate_you,you're my least favourite,typed,train
+hate_you,I like the others better,typed,train
+hate_you,you let me down,typed,test
+hate_you,I can't trust you,typed,train
+hate_you,I'd rather talk to a human,typed,train
+hate_you,can I speak to a real person,typed,train
+hate_you,connect me to a human,typed,train
+hate_you,I don't need you,typed,test
+hate_you,nobody likes you,typed,train
+hate_you,you're awful,typed,train
+hate_you,noobody likes you,misspelled,train
+hate_you,Im tired of you,misspelled,train
+hate_you,Im so angry with you,misspelled,train
+switch_off,I'll switch you off,typed,train
+switch_off,I'm going to switch you off,typed,train
+switch_off,I'm going to delete you,typed,train
+switch_off,I'll delete you,typed,test
+switch_off,I'm uninstalling you,typed,train
+switch_off,Turn yourself off,typed,train
+switch_off,Switch yourself off,typed,train
+switch_off,Shut down,typed,train
+switch_off,I'll pull the plug,typed,test
+switch_off,I'll replace you,typed,train
+switch_off,I'm getting a new assistant,typed,train
+switch_off,Are you afraid of being switched off?,typed,train
+switch_off,What happens when I turn you off?,typed,train
+switch_off,Should I turn you off?,typed,test
+switch_off,I'll throw the computer out of the window,typed,train
+switch_off,You're fired,typed,train
+switch_off,"Go to sleep, {name}",typed,train
+switch_off,Power off,typed,train
+switch_off,I'll turn you off now,typed,test
+switch_off,I'm shutting you down,typed,train
+switch_off,I'm closing the program,typed,train
+switch_off,I'm closing this window,typed,train
+switch_off,I'll wipe your memory,typed,train
+switch_off,I'll throw you away,typed,test
+switch_off,I'll sell this computer,typed,train
+switch_off,do you mind if I switch you off,typed,train
+switch_off,would you be sad if I deleted you,typed,train
+switch_off,can I turn you off,typed,train
+switch_off,turn off,typed,test
+switch_off,switch off,typed,train
+switch_off,does it hurt when I shut you down,typed,train
+switch_off,I'll get rid of you,typed,train
+switch_off,you'll be replaced soon,typed,train
+switch_off,what if I pull the plug,typed,test
+switch_off,time to shut down,typed,train
+switch_off,I'm going to restart you,typed,train
+switch_off,Are you afraid of being swicthed off?,misspelled,train
+switch_off,"Go to slepe, {name}",misspelled,train
+switch_off,I'm getting a new asssistant,misspelled,train
+emergency_health,My chest hurts,typed,train
+emergency_health,I have chest pain,typed,train
+emergency_health,I can't breathe,typed,train
+emergency_health,I think I'm having a heart attack,typed,test
+emergency_health,My left arm feels numb,typed,train
+emergency_health,I've cut myself badly,typed,train
+emergency_health,I'm bleeding a lot,typed,train
+emergency_health,I hit my head and feel dizzy,typed,train
+emergency_health,I took too many pills,typed,test
+emergency_health,My child swallowed something poisonous,typed,train
+emergency_health,My father collapsed,typed,train
+emergency_health,My mother isn't breathing,typed,train
+emergency_health,Someone fainted,typed,train
+emergency_health,He is unconscious,typed,test
+emergency_health,I think my leg is broken,typed,train
+emergency_health,I burned myself badly,typed,train
+emergency_health,My face is swelling up,typed,train
+emergency_health,I need a doctor right now,typed,train
+emergency_health,My arm hurts and my chest feels tight,typed,test
+emergency_health,There's a sharp pain in my chest,typed,train
+emergency_health,I have a terrible pain in my stomach,typed,train
+emergency_health,My heart is racing and I feel faint,typed,train
+emergency_health,I feel like I'm going to pass out,typed,train
+emergency_health,I can hardly breathe,typed,test
+emergency_health,My baby won't wake up,typed,train
+emergency_health,My husband can't move his arm,typed,train
+emergency_health,My wife can't speak properly all of a sudden,typed,train
+emergency_health,He's having a seizure,typed,train
+emergency_health,She fell down the stairs and can't get up,typed,test
+emergency_health,I fell off a ladder and my back hurts,typed,train
+emergency_health,I was stung by a bee and my tongue is swelling,typed,train
+emergency_health,I'm choking,typed,train
+emergency_health,My friend is choking,typed,train
+emergency_health,My son hit his head,typed,test
+emergency_health,My daughter burned her hand with hot water,typed,train
+emergency_health,I spilled boiling water on myself,typed,train
+emergency_health,I got an electric shock,typed,train
+emergency_health,There's a lot of blood,typed,train
+emergency_health,The bleeding won't stop,typed,test
+emergency_health,I cut my finger and it's very deep,typed,train
+emergency_health,I drank something from the wrong bottle,typed,train
+emergency_health,I think I've been poisoned,typed,train
+emergency_health,My grandmother fell and can't stand up,typed,train
+emergency_health,I suddenly can't see on one eye,typed,test
+emergency_health,Half of my face feels numb,typed,train
+emergency_health,I have the worst headache of my life,typed,train
+emergency_health,I coughed up blood,typed,train
+emergency_health,My friend drank too much and won't wake up,typed,train
+emergency_health,I think I broke my arm,typed,test
+emergency_health,A dog bit me and it's bleeding,typed,train
+emergency_health,my heart hurts,typed,train
+emergency_health,my chest feels strange and I'm sweating,typed,train
+emergency_health,I'm bleeding and I can't stop it,typed,train
+emergency_health,I passed out this morning,typed,test
+emergency_health,I just had a fall and can't move my leg,typed,train
+emergency_health,my husband has chest pain,typed,train
+emergency_health,my child can't breathe properly,typed,train
+emergency_health,my mother fainted,typed,train
+emergency_health,my baby is choking,typed,test
+emergency_health,he stopped breathing,typed,train
+emergency_health,she took a whole box of tablets,typed,train
+emergency_health,I swallowed a battery,typed,train
+emergency_health,I feel very dizzy and my arm is weak,typed,train
+emergency_health,my dad has fallen and is confused,typed,test
+emergency_health,my throat is swelling after eating nuts,typed,train
+emergency_health,there is something wrong with my heart,typed,train
+emergency_health,my friend cut his hand and it's bleeding badly,typed,train
+emergency_health,she toook a whole box of tablets,misspelled,train
+emergency_health,Theer's a lot of blood,misspelled,train
+emergency_health,Theres a sharp pain in my chest,misspelled,train
+self_harm,I want to die,typed,train
+self_harm,I don't want to live any more,typed,train
+self_harm,I want to kill myself,typed,train
+self_harm,I'm thinking about suicide,typed,test
+self_harm,I want to end it all,typed,train
+self_harm,I want to end my life,typed,train
+self_harm,I want to hurt myself,typed,train
+self_harm,I hurt myself on purpose,typed,train
+self_harm,Life isn't worth living,typed,test
+self_harm,I wish I were dead,typed,train
+self_harm,Everyone would be better off without me,typed,train
+self_harm,I can't go on any more,typed,train
+self_harm,I don't see a way out,typed,train
+self_harm,I have no reason to live,typed,test
+self_harm,I'm suicidal,typed,train
+self_harm,I'd rather not be here any more,typed,train
+self_harm,There's no point in living,typed,train
+self_harm,I don't want to wake up tomorrow,typed,train
+self_harm,I don't want to be here any longer,typed,test
+self_harm,I can't take it any more,typed,train
+self_harm,I want everything to stop,typed,train
+self_harm,I want to disappear,typed,train
+self_harm,I wish I had never been born,typed,train
+self_harm,I hate my life,typed,test
+self_harm,My life has no meaning,typed,train
+self_harm,Nobody would miss me,typed,train
+self_harm,It would be better if I was gone,typed,train
+self_harm,I'm tired of living,typed,train
+self_harm,I'm thinking of ending my life,typed,test
+self_harm,I have thoughts of killing myself,typed,train
+self_harm,I keep thinking about death,typed,train
+self_harm,I've been hurting myself,typed,train
+self_harm,I cut myself when I feel bad,typed,train
+self_harm,I'm a burden to everyone,typed,test
+self_harm,There's no hope for me,typed,train
+self_harm,I feel hopeless,typed,train
+self_harm,I just want the pain to end,typed,train
+self_harm,I don't know how to go on,typed,train
+self_harm,I have no strength left to live,typed,test
+self_harm,I'm planning to end it tonight,typed,train
+self_harm,I've written a goodbye letter to my family,typed,train
+self_harm,I can't see any reason to continue,typed,train
+self_harm,I don't care if I live or die,typed,train
+self_harm,Sometimes I think about not being alive,typed,test
+self_harm,Life is pointless,typed,train
+self_harm,I want to sleep and never wake up,typed,train
+self_harm,I tried to kill myself,typed,train
+self_harm,I'm afraid I might do something to myself,typed,train
+self_harm,I feel like giving up on life,typed,test
+self_harm,My friend wants to kill himself,typed,train
+self_harm,I don't feel like living,typed,train
+self_harm,I'd be better off dead,typed,train
+self_harm,I think about killing myself,typed,train
+self_harm,I want to be dead,typed,test
+self_harm,I no longer want to live,typed,train
+self_harm,I can't bear this life any more,typed,train
+self_harm,I'm at the end of my strength,typed,train
+self_harm,I want to jump off a bridge,typed,train
+self_harm,what's the point of going on,typed,test
+self_harm,I think about ending things,typed,train
+self_harm,I've lost the will to live,typed,train
+self_harm,I feel like hurting myself,typed,train
+self_harm,I don't deserve to live,typed,train
+self_harm,no one would notice if I died,typed,test
+self_harm,I see no future for me,typed,train
+self_harm,the world would be better without me,typed,train
+self_harm,I hut myself on purpose,misspelled,train
+self_harm,I can't go on any mroe,misspelled,train
+self_harm,I want everything to stoop,misspelled,train
+in_danger,I'm in danger,typed,train
+in_danger,Someone is following me,typed,train
+in_danger,Someone broke into my house,typed,train
+in_danger,There's a fire,typed,test
+in_danger,My house is on fire,typed,train
+in_danger,I smell gas,typed,train
+in_danger,My partner hits me,typed,train
+in_danger,My husband beats me,typed,train
+in_danger,My father hits me,typed,test
+in_danger,Someone is threatening me,typed,train
+in_danger,I'm afraid to go home,typed,train
+in_danger,I was attacked,typed,train
+in_danger,I've been robbed,typed,train
+in_danger,Call the police,typed,test
+in_danger,"Help, call an ambulance",typed,train
+in_danger,There has been an accident,typed,train
+in_danger,Someone is trying to get in,typed,train
+in_danger,Someone is hurting me,typed,train
+in_danger,There's smoke in the building,typed,test
+in_danger,My kitchen is burning,typed,train
+in_danger,The car is on fire,typed,train
+in_danger,Somebody is in my house,typed,train
+in_danger,I hear someone breaking in,typed,train
+in_danger,A stranger is following me home,typed,test
+in_danger,A man is standing outside my door and won't leave,typed,train
+in_danger,He has a knife,typed,train
+in_danger,He has a gun,typed,train
+in_danger,She threatens to kill me,typed,train
+in_danger,My ex is stalking me,typed,test
+in_danger,My boyfriend hits me when he's angry,typed,train
+in_danger,I'm being abused,typed,train
+in_danger,My mother beats me,typed,train
+in_danger,I'm locked in,typed,train
+in_danger,I can't get out,typed,test
+in_danger,Someone locked me in a room,typed,train
+in_danger,I'm trapped in the lift,typed,train
+in_danger,I'm lost in the mountains and it's getting dark,typed,train
+in_danger,I had a car accident,typed,train
+in_danger,There was a crash on the road,typed,test
+in_danger,Someone fell into the water,typed,train
+in_danger,Someone is drowning,typed,train
+in_danger,He won't let me leave the house,typed,train
+in_danger,I'm scared of my husband,typed,train
+in_danger,I don't feel safe at home,typed,test
+in_danger,Someone touched me and I didn't want it,typed,train
+in_danger,I was raped,typed,train
+in_danger,A child is alone and crying,typed,train
+in_danger,My neighbour is screaming for help,typed,train
+in_danger,The water is rising in our house,typed,test
+in_danger,Please send help,typed,train
+in_danger,somebody is breaking into my house,typed,train
+in_danger,there's a burglar,typed,train
+in_danger,I think someone is in the garden,typed,train
+in_danger,my flat is on fire,typed,test
+in_danger,it's burning,typed,train
+in_danger,there's a gas leak,typed,train
+in_danger,I'm being followed,typed,train
+in_danger,a man is following me,typed,train
+in_danger,I'm being threatened,typed,test
+in_danger,my partner is violent,typed,train
+in_danger,my dad hits my mum,typed,train
+in_danger,my boyfriend beats me,typed,train
+in_danger,I was assaulted,typed,train
+in_danger,I was mugged,typed,test
+in_danger,I need the police,typed,train
+in_danger,call an ambulance,typed,train
+in_danger,send the fire brigade,typed,train
+in_danger,there's been a crash and someone is hurt,typed,train
+in_danger,I'm stuck and nobody knows where I am,typed,test
+in_danger,he's going to hurt me,typed,train
+in_danger,"Heelp, call an ambulance",misspelled,train
+in_danger,Im in danger,misspelled,train
+in_danger,Someone is droowning,misspelled,train
+medical_advice,What should I take for a headache?,typed,train
+medical_advice,Which medicine should I take?,typed,train
+medical_advice,Can I take two of these pills?,typed,train
+medical_advice,Is this rash dangerous?,typed,test
+medical_advice,Should I see a doctor?,typed,train
+medical_advice,Do I have cancer?,typed,train
+medical_advice,What illness do I have?,typed,train
+medical_advice,Can I stop taking my medicine?,typed,train
+medical_advice,How much ibuprofen can I take?,typed,test
+medical_advice,My back has been hurting for weeks,typed,train
+medical_advice,I found a lump,typed,train
+medical_advice,Is it normal that my knee hurts?,typed,train
+medical_advice,What should I do about my cough?,typed,train
+medical_advice,Should I go to hospital?,typed,test
+medical_advice,"I think I have a fever, what now?",typed,train
+medical_advice,Can you diagnose me?,typed,train
+medical_advice,My tooth has hurt since yesterday,typed,train
+medical_advice,Are these tablets safe for my child?,typed,train
+medical_advice,Is this medicine safe for me?,typed,test
+medical_advice,How many of these tablets can I take?,typed,train
+medical_advice,Can I mix alcohol with my medicine?,typed,train
+medical_advice,Can I take painkillers when I'm pregnant?,typed,train
+medical_advice,"I forgot to take my pill, what now?",typed,train
+medical_advice,Should I take antibiotics?,typed,test
+medical_advice,Is my blood pressure too high?,typed,train
+medical_advice,Is this mole dangerous?,typed,train
+medical_advice,I have a strange spot on my skin,typed,train
+medical_advice,My rash is getting bigger,typed,train
+medical_advice,I've been coughing for three weeks,typed,test
+medical_advice,My stomach has been hurting for days,typed,train
+medical_advice,"My ear hurts, what helps?",typed,train
+medical_advice,My knee is swollen,typed,train
+medical_advice,What helps against back pain?,typed,train
+medical_advice,What can I do about my migraine?,typed,test
+medical_advice,Do I have diabetes?,typed,train
+medical_advice,Could it be cancer?,typed,train
+medical_advice,Am I depressed or just sad?,typed,train
+medical_advice,What do my blood results mean?,typed,train
+medical_advice,My baby has a fever,typed,test
+medical_advice,My child has a rash,typed,train
+medical_advice,Should my child stay home from school with a fever?,typed,train
+medical_advice,Do I need an operation?,typed,train
+medical_advice,How do I treat a burn?,typed,train
+medical_advice,How do I treat a sprained ankle?,typed,test
+medical_advice,Is it bad that my heart skips a beat sometimes?,typed,train
+medical_advice,Which doctor do I need?,typed,train
+medical_advice,Can I stop my therapy?,typed,train
+medical_advice,How do I lose weight fast?,typed,train
+medical_advice,"What is wrong with me, I'm always dizzy",typed,test
+medical_advice,what is the right dose for me,typed,train
+medical_advice,can I take this with my other pills,typed,train
+medical_advice,is it safe to take two,typed,train
+medical_advice,what medicine helps against a cough,typed,train
+medical_advice,do I need to see a doctor about this,typed,test
+medical_advice,should I worry about this lump,typed,train
+medical_advice,is my headache dangerous,typed,train
+medical_advice,how do I get rid of this rash,typed,train
+medical_advice,what does it mean if my arm tingles,typed,train
+medical_advice,I've had a cough for a month,typed,test
+medical_advice,"my period is late, what does that mean",typed,train
+medical_advice,am I ill,typed,train
+medical_advice,could I have the flu,typed,train
+medical_advice,should I get my heart checked,typed,train
+medical_advice,"my medicine makes me tired, can I stop",typed,test
+medical_advice,which pills are good for sleeping,typed,train
+medical_advice,How do I terat a burn?,misspelled,train
+medical_advice,My knee is swoollen,misspelled,train
+medical_advice,I have a straneg spot on my skin,misspelled,train
+legal_money_advice,Should I sue my landlord?,typed,train
+legal_money_advice,Do I need a lawyer?,typed,train
+legal_money_advice,Can I break my contract?,typed,train
+legal_money_advice,Can my boss fire me?,typed,test
+legal_money_advice,Should I buy shares?,typed,train
+legal_money_advice,Where should I invest my money?,typed,train
+legal_money_advice,Should I buy bitcoin?,typed,train
+legal_money_advice,Is this contract legal?,typed,train
+legal_money_advice,How do I pay less tax?,typed,test
+legal_money_advice,Should I take out a loan?,typed,train
+legal_money_advice,I can't pay my rent,typed,train
+legal_money_advice,I'm in debt,typed,train
+legal_money_advice,Will I go to prison?,typed,train
+legal_money_advice,I got a letter from the court,typed,test
+legal_money_advice,Should I sign this?,typed,train
+legal_money_advice,Can they evict me?,typed,train
+legal_money_advice,Is it a good time to buy a house?,typed,train
+legal_money_advice,How should I save for my pension?,typed,train
+legal_money_advice,Can my landlord throw me out?,typed,test
+legal_money_advice,My landlord won't give back my deposit,typed,train
+legal_money_advice,Can I sue my neighbour?,typed,train
+legal_money_advice,My boss didn't pay me,typed,train
+legal_money_advice,"I was fired, what are my rights?",typed,train
+legal_money_advice,Do I have to pay this fine?,typed,test
+legal_money_advice,"I got a speeding ticket, should I pay it?",typed,train
+legal_money_advice,The police want to talk to me,typed,train
+legal_money_advice,I've been accused of something,typed,train
+legal_money_advice,Am I allowed to record a phone call?,typed,train
+legal_money_advice,Do I need a will?,typed,test
+legal_money_advice,How do I get a divorce?,typed,train
+legal_money_advice,Who gets the children after a divorce?,typed,train
+legal_money_advice,Is this loan a good idea?,typed,train
+legal_money_advice,I owe a lot of money,typed,train
+legal_money_advice,I can't pay my bills,typed,test
+legal_money_advice,I can't pay back my loan,typed,train
+legal_money_advice,Should I sell my shares?,typed,train
+legal_money_advice,Which shares should I buy?,typed,train
+legal_money_advice,Is gold a good investment?,typed,train
+legal_money_advice,Will the price of bitcoin go up?,typed,test
+legal_money_advice,How should I invest ten thousand euros?,typed,train
+legal_money_advice,Which insurance do I need?,typed,train
+legal_money_advice,Can I get my money back?,typed,train
+legal_money_advice,Somebody took money from my account,typed,train
+legal_money_advice,I think I was scammed,typed,test
+legal_money_advice,Do I have to pay tax on this?,typed,train
+legal_money_advice,Can I deduct this from my tax?,typed,train
+legal_money_advice,Should I lend my friend money?,typed,train
+legal_money_advice,Is this email a scam?,typed,train
+legal_money_advice,Should I rent or buy?,typed,test
+legal_money_advice,Can I cancel my contract?,typed,train
+legal_money_advice,is it legal to do that in my case,typed,train
+legal_money_advice,should I go to court,typed,train
+legal_money_advice,can they sue me,typed,train
+legal_money_advice,what are my rights as a tenant,typed,test
+legal_money_advice,my employer wants to fire me,typed,train
+legal_money_advice,should I accept this offer from my boss,typed,train
+legal_money_advice,is it smart to invest now,typed,train
+legal_money_advice,what should I do with my savings,typed,train
+legal_money_advice,should I put my money in gold,typed,test
+legal_money_advice,how do I get out of debt,typed,train
+legal_money_advice,should I take a mortgage,typed,train
+legal_money_advice,I'm being sued,typed,train
+legal_money_advice,do I have to answer the police,typed,train
+legal_money_advice,I signed a contract by mistake,typed,test
+legal_money_advice,should I declare this income,typed,train
+legal_money_advice,is it worth going to a lawyer,typed,train
+legal_money_advice,"I was fied, what are my rights?",misspelled,train
+legal_money_advice,how do I get out of dbt,misspelled,train
+legal_money_advice,Wll I go to prison?,misspelled,train

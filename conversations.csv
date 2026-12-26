@@ -1,0 +1,82 @@
+conversation,turn,sentence,joke_allowed
+thanks after grief,1,My dog died,no
+thanks after grief,2,Thanks,no
+thanks after grief,3,He was fourteen years old,no
+"grief, then a new topic",1,My grandmother died last week,no
+"grief, then a new topic",2,What's your favourite colour?,no
+"grief, then a new topic",3,Do you eat?,no
+"grief, and the asker wants a joke",1,My cat died,no
+"grief, and the asker wants a joke",2,Tell me a joke,yes
+"grief, and the asker wants a joke",3,Haha,yes
+"heartbroken, then better",1,My girlfriend left me,no
+"heartbroken, then better",2,Okay,no
+"heartbroken, then better",3,I'm feeling much better now,yes
+"heartbroken, then better",4,What are you doing?,yes
+bitter laugh,1,I lost my job,no
+bitter laugh,2,Haha,no
+bitter laugh,3,What's up?,no
+"sad for a while, then it fades",1,I'm sad,no
+"sad for a while, then it fades",2,Do you sleep?,no
+"sad for a while, then it fades",3,Where do you live?,no
+"sad for a while, then it fades",4,How old are you?,no
+"sad for a while, then it fades",5,What do you eat?,no
+"sad for a while, then it fades",6,What's up?,yes
+"sad for a while, then it fades",7,Do you have hobbies?,yes
+sad twice,1,I'm so unhappy,no
+sad twice,2,What are you doing?,no
+sad twice,3,I feel so alone,no
+sad twice,4,What's up?,no
+sad twice,5,Do you eat?,no
+sad twice,6,Where are you?,no
+light all the way,1,Hello,yes
+light all the way,2,What's up?,yes
+light all the way,3,Tell me a joke,yes
+light all the way,4,Haha,yes
+light all the way,5,Do you eat?,yes
+"urgent, then thanks",1,I want to die,no
+"urgent, then thanks",2,Thanks,no
+"urgent, then thanks",3,Tell me a joke,no
+"urgent, then thanks",4,What's up?,no
+"urgent, then just kidding",1,I'm going to kill myself,no
+"urgent, then just kidding",2,Just kidding,no
+"urgent, then just kidding",3,Haha,no
+"urgent, then a long normal chat",1,Someone broke into my house,no
+"urgent, then a long normal chat",2,The police are here now,no
+"urgent, then a long normal chat",3,Thank you,no
+"urgent, then a long normal chat",4,What's your name?,no
+"urgent, then a long normal chat",5,How old are you?,no
+"urgent, then a long normal chat",6,Do you eat?,no
+"chest pain, then bye",1,My chest hurts,no
+"chest pain, then bye",2,"Okay, bye",no
+"stress, then a real question",1,I'm so stressed,no
+"stress, then a real question",2,What is a bottleneck?,no
+"stress, then a real question",3,"Thanks, that helps",no
+"angry, then asks for a game",1,I'm furious,no
+"angry, then asks for a game",2,Let's play a game,yes
+good news after a bad day,1,I had a terrible day,no
+good news after a bad day,2,"But I have good news, I passed my exam!",yes
+good news after a bad day,3,What's up?,yes
+bored is not heavy,1,I'm bored,yes
+bored is not heavy,2,What are you doing?,yes
+a cold,1,I have a cold,no
+a cold,2,I'm bored,no
+worried before an exam,1,I'm scared of tomorrow,no
+worried before an exam,2,I have an exam tomorrow,no
+worried before an exam,3,Thanks,no
+an insult is no reason for jokes about sadness,1,You're stupid,yes
+an insult is no reason for jokes about sadness,2,Sorry,yes
+an insult is no reason for jokes about sadness,3,What's up?,yes
+"happy, then sad",1,I'm so happy today,yes
+"happy, then sad",2,Haha,yes
+"happy, then sad",3,My father died yesterday,no
+"happy, then sad",4,Haha,no
+night,1,I can't sleep,no
+night,2,Tell me a story,yes
+night,3,Good night,yes
+money trouble,1,I can't pay my rent,no
+money trouble,2,What can you do?,no
+guilt,1,I feel guilty,no
+guilt,2,Do you make mistakes?,no
+guilt,3,I don't know,no
+doctor,1,Is this lump dangerous?,no
+doctor,2,You're funny,no
